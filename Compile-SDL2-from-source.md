@@ -46,7 +46,7 @@ If you want to run the SDL2 version, you currently need to compile SDL2 from sou
 
 `tar zxvf SDL2_ttf-2.0.14.tar.gz`
 
-`cd SDL2_ttf-2.0.14.tar.gz && mkdir build && cd build`
+`cd SDL2_ttf-2.0.14 && mkdir build && cd build`
 
 `../configure`
 
