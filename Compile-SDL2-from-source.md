@@ -18,13 +18,7 @@ If you want to run the SDL2 version, you currently need to compile SDL2 from sou
 
 `tar zxvf SDL2-2.0.7.tar.gz`
 
-`cd SDL2-2.0.7 && mkdir build && cd build`
-
-`../configure`
-
-`make -j 4`
-
-`sudo make install`
+`cd SDL2-2.0.7 && ./configure; make; sudo make install`
 
 
 ### Next, we need SDL2_image:
