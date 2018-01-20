@@ -6,7 +6,7 @@
 - [Loading from Disks (ADF)](https://github.com/midwan/amiberry/wiki/Dummy)
 - [Using HardDrives (HDF and Folders)](https://github.com/midwan/amiberry/wiki/Dummy)
 
-### Controls
+### Inputs & Controls
 - [Setting up Input Controllers](https://github.com/midwan/amiberry/wiki/Setting-up-Input-Controllers)
 - [Setting up Keyboard Controllers](https://github.com/midwan/amiberry/wiki/Setting-up-Keyboard-Controllers)
 - [RetroArch Commands](https://github.com/midwan/amiberry/wiki/RetroArch-Commands)
