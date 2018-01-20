@@ -48,4 +48,4 @@ RetroArch HotKey functions for SaveState Loading and Saving, and changing of the
 
 It is possible to choose which of the available RetroArch commands are used, by changing the option for each command in the Misc. Panel.
 
-These selections will be stored within any saves .uae file 
+These selections will be stored within any saved .uae file 
