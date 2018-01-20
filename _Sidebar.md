@@ -3,8 +3,8 @@
 - [Kickstart ROMs (BIOS)](https://github.com/midwan/amiberry/wiki/Dummy)
 
 ### Loading Amiga Programs
-- [Loading from Disks](https://github.com/midwan/amiberry/wiki/Dummy)
-- [Using HardDrives](https://github.com/midwan/amiberry/wiki/Dummy)
+- [Loading from Disks (ADF)](https://github.com/midwan/amiberry/wiki/Dummy)
+- [Using HardDrives (HDF and Folders)](https://github.com/midwan/amiberry/wiki/Dummy)
 
 ### Controls
 - [Setting up Input Controllers](https://github.com/midwan/amiberry/wiki/Setting-up-Input-Controllers)
