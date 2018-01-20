@@ -5,6 +5,8 @@ There are two options available for this purpose:
 - A standard USB or Bluetooth connected device, automatically detected by the host system
 - Remapping of keyboard controls (or a keyboard controller device, such as [Ultimarc's I-PAC devices](https://www.ultimarc.com/ipac.html)) to act as a controller.
 
+To use a keyboard controller as a joystick device, 
+
 You can use the controller for regular in-emulation play (mapped to any Amiga port, including the optional Parallel port input), as either a classic Amiga Joystick, or a CD32 controller, or you can customise your settings to allow keyboard controls to be mappe to the controller also. 
 
 The 'first' detected controller on the host system will also be able to navigate the Amiberry menus.
@@ -99,7 +101,7 @@ The following picture will help you associate the correct buttons with your cont
 ## Select the location your RetroArch controller map(s) from within Amiberry
 
 From the Amiberry GUI you should navigate to the Paths panel. 
-From here you will need to select the location where you .cfg file(s) have been stored. 
+From here you will need to select the location where your .cfg file(s) have been stored. 
 
 For RetroPie, you should select `/opt/retropie/configs/all/retroarch/autoconfig/`
 
@@ -114,6 +116,8 @@ The easiest way to verify if your RetroArch controller map has been recognised, 
 ![Custom Panel](http://ultimateamiga.co.uk/HostedProjects/RetroPieAmiga/guide/Amiberry_Menu13_CustomPanel.png)
 
 
-# Using a Keyboard Controller
+## Using the RetroArch HotKey, standard Commands and Control customisations
 
-Selecting the RetroArch.cfg - TBC
+It is possible to use the RetroArch settings for emulator quit, GUI/menu activation and emulation reset. More information on this can be found on the RetroArch commands page.
+
+You can also set game-specific control customisations, e.g. mapping individual keyboard keys to controller buttons. More information for this can be found on the Custom Controls page.
