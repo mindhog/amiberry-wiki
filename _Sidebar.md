@@ -1,9 +1,14 @@
 ### Getting Started
 - [First Installation](https://github.com/midwan/amiberry/wiki/First-Installation)
 - [Kickstart ROMs (BIOS)](https://github.com/midwan/amiberry/wiki/Dummy)
+
+### Loading Amiga Programs
+- [Loading from Disks](https://github.com/midwan/amiberry/wiki/Dummy)
+- [Using HardDrives](https://github.com/midwan/amiberry/wiki/Dummy)
+
+### Controls
 - [Setting up Input Controllers](https://github.com/midwan/amiberry/wiki/Setting-up-Input-Controllers)
 - [Setting up Keyboard Controllers](https://github.com/midwan/amiberry/wiki/Setting-up-Keyboard-Controllers)
 - [RetroArch Commands](https://github.com/midwan/amiberry/wiki/RetroArch-Commands)
 - [Customising Controls](https://github.com/midwan/amiberry/wiki/Customised-Controls)
-- [Loading from Disks](https://github.com/midwan/amiberry/wiki/Dummy)
-- [Using HardDrives](https://github.com/midwan/amiberry/wiki/Dummy)
+
