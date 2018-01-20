@@ -12,7 +12,8 @@ input_enable_hotkey_btn = "0"
 
 The available functions to use in combination with the HotKey are set in the Controller .cfg file with the following lines: (example values shown)
 
-```input_menu_toggle_btn = "12"
+```
+input_menu_toggle_btn = "12"
 input_reset_btn = "14"
 input_exit_emulator_btn = "3"
 ```
@@ -28,7 +29,7 @@ Additional functions can be mapped to unused or disables HotKey combinations, an
 - This button used here can also be used to quit the emulator whilst under the GUI/Menu environment.
 - By default, this option is enabled.
 
-### Menu Key
+### Menu Key - aka 'menu toggle'
 - This button, in combination with the HotKey, is used to return to the Amiberry GUI/Menu the emulator whilst running.
 - This button used here can also be used to return to emulation whilst under the GUI/Menu environment.
 - By default, this option is enabled.
