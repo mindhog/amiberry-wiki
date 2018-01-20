@@ -8,7 +8,7 @@ There are two options available for this purpose:
 
 # Using a Standard Controller
 
-Any controller which is currently picked up by the host system should be useable for use within Amiberry.
+Any controller which is currently picked up by the host system should be availble for use within Amiberry.
 
 If you want, you can verify that your controller is available by using the command `jstest` with the input number for your device by typing into a command prompt `jstest /dev/input/js0` 
 
