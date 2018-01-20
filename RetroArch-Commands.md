@@ -19,6 +19,7 @@ input_exit_emulator_btn = "3"
 
 It is common-place, although not mandatory, that the HotKey button is in the 'Select' button position on common controller layouts (Playstation, Nintendo etc), and often combined with 'Start' button to quit the emulator. (Creating the common START+SELECT quit option)
 
+Additional functions can be mapped to unused or disables HotKey combinations, and can be set by the using the [Customised Controls](https://github.com/midwan/amiberry/wiki/Customised-Controls) panel.
 
 ## Available HotKey Functions
 
@@ -40,6 +41,7 @@ It is common-place, although not mandatory, that the HotKey button is in the 'Se
 ## HotKey Functions not yet supported
 
 RetroArch HotKey functions for SaveState Loading and Saving, and changing of the current Save State Number are not presently supported by Amiberry.
+
 
 ## Enabling / Disabling the RetroArch Commands
 
