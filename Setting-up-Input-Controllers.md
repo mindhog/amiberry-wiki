@@ -5,7 +5,7 @@ There are two options available for this purpose:
 - A standard USB or Bluetooth connected device, automatically detected by the host system
 - Remapping of keyboard controls (or a keyboard controller device, such as [Ultimarc's I-PAC devices](https://www.ultimarc.com/ipac.html)) to act as a controller.
 
-To use a keyboard controller as a joystick device, 
+To use a keyboard controller as a joystick device, follow the guide at the [Setting up Keyboard Controllers](https://github.com/midwan/amiberry/wiki/Setting-up-Keyboard-Controllers) page
 
 You can use the controller for regular in-emulation play (mapped to any Amiga port, including the optional Parallel port input), as either a classic Amiga Joystick, or a CD32 controller, or you can customise your settings to allow keyboard controls to be mappe to the controller also. 
 
