@@ -21,13 +21,13 @@ This will display information regarding the first connected "joystick" device (i
 
 By default, Amiberry will assume that the "fire button" (aka 'Red' on the Amiga CD32 layout) is mapped to the button #0 of any connected device. The second button (aka 'Blue') will be on button #1 etc. 
 
-For some devices with smaller number of buttons, this may be acceptable. However, for some controllers this may not be ideal, for example where Sony's Playstation DS3 controller has the 'select' button as button #0.
+For some devices with smaller number of buttons, this may be acceptable. However, for some controllers this may not be ideal, for example where Sony's Playstation DS3 controller has the 'select' button as button #0. For these situations, a controller map will be required (see below.)
 
 
 
-## Create a controller map
+## Creating a controller map
 
-In order to ensure your controller is laid out appropriately, regardless of button numbering/ordering
+In order to ensure your controller is laid out appropriately, regardless of button numbering/ordering, 
 
 RetroArch controller maps (.cfg files) are simply plain text files which are used to associate any part of a device (buttons, axis etc)  - this means you will be able to get the same 
 
