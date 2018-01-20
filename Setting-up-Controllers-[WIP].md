@@ -98,7 +98,7 @@ The following picture will help you associate the correct buttons with your cont
 
 ## Select the location your RetroArch controller map(s) from within Amiberry
 
-Form the Amiberry GUI you should navigate to the Paths panel. 
+From the Amiberry GUI you should navigate to the Paths panel. 
 From here you will need to select the location where you .cfg file(s) have been stored. 
 
 For RetroPie, you should select `/opt/retropie/configs/all/retroarch/autoconfig/`
