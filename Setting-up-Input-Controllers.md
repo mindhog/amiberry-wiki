@@ -16,11 +16,11 @@ The 'first' detected controller on the host system will also be able to navigate
 
 Any controller which is currently picked up by the host system should be availble for use within Amiberry.
 
-If you want, you can verify that your controller is available on by using the commands such as `jstest` (or `sdl2-jstest`) with the input number for your device. E.g. by typing into a command prompt `jstest /dev/input/js0` 
+If you want, you can verify that your controller is available on the host system by using commands such as `jstest` (or `sdl-jstest` / `sdl2-jstest`) with the input number for your device. E.g. by typing into a command prompt `jstest /dev/input/js0` will produce an output showing basic device information, such as the name.
 
-This will display information regarding the first connected "joystick" device (i.e. a controller) and allow you to see the number of buttons, hats (often used for d-pads) and axis (thumbsticks and d-pads) available. 
+Additional information displayed  regarding the first connected "joystick" device (i.e. a controller) includes the number of buttons, hats (often used for d-pads) and axis (thumbsticks and d-pads) available, and whether or not they are presently being used.
 
-`jstest /dev/input/js1`  `jstest /dev/input/js2` etc can be used if you wish to perform the same check on additional devices. 
+Similar options for `jstest /dev/input/js1`  `jstest /dev/input/js2` etc can be used if you wish to perform the same check on additional devices. 
 
 [Click here](http://ultimateamiga.co.uk/HostedProjects/RetroPieAmiga/guide/Pi_jstest.png) to view an example output.
 
