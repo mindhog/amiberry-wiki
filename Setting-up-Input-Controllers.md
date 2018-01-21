@@ -42,7 +42,7 @@ If you are using a pre-packaged system, such as RetroPie, controller mapping, yo
 
 If you require the creation of your own `.cfg` file, or wish to use a layout specifically for Amiberry, you can create a file for this purpose with a plain text editor.
 
-You must name the file after the device, as it appears in the Amiberry Input Panel's Port drop-downs. If you are unable to read the whole of the name from here, you can used `jstest /dev/input/js0` (if using `sdl2-jstest` this is shown after `-p1name`) and append the file name with '.cfg' (you should ensure that any .txt extension is removed) for example, `Sony PLAYSTATION(R)3 Controller.cfg` would be the filename for a common Sony Playstation DS3 controller, and will mirror the support for this controller previously provided with UAE4ARM.
+You must name the file after the device, as it appears in the Amiberry Input Panel's Port drop-downs. If you are unable to read the whole of the name from here, you can used `jstest /dev/input/js0` (if using `sdl2-jstest` this is shown after `-p1name`) and append the file name with '.cfg' (you should ensure that any .txt extension is removed) for example, `Sony PLAYSTATION(R)3 Controller.cfg` is an example  filename for a common Sony Playstation DS3 controller, and will mirror the support for this controller previously provided with UAE4ARM. However, you should verify if this is correct for your specific controller (even if using a Sony PS3 controller) as this can differ depending on model number.
 
 If you are not using an existing RetroArch system build such as RetroPie, it is recommended you save the .cfg file to a `Controllers` sub-folder within Amiberry's installed location.
 
