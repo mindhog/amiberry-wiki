@@ -16,7 +16,7 @@ The 'first' detected controller on the host system will also be able to navigate
 
 Any controller which is currently picked up by the host system should be availble for use within Amiberry.
 
-If you want, you can verify that your controller is available by using the command `jstest` with the input number for your device by typing into a command prompt `jstest /dev/input/js0` 
+If you want, you can verify that your controller is available on by using the commands such as `jstest` (or `sdl2-jstest`) with the input number for your device. E.g. by typing into a command prompt `jstest /dev/input/js0` 
 
 This will display information regarding the first connected "joystick" device (i.e. a controller) and allow you to see the number of buttons, hats (often used for d-pads) and axis (thumbsticks and d-pads) available. 
 
@@ -42,7 +42,7 @@ If you are using a pre-packaged system, such as RetroPie, controller mapping, yo
 
 If you require the creation of your own `.cfg` file, or wish to use a layout specifically for Amiberry, you can create a file for this purpose with a plain text editor.
 
-You must name the file after the device, as it appears in `jstest /dev/input/js0` and append the file name with '.cfg' (you should ensure that any .txt extension is removed) for example, `Sony PLAYSTATION(R)3 Controller.cfg` would be the filename for a common Sony Playstation DS3 controller.
+You must name the file after the device, as it appears in the Amiberry Input Panel's Port drop-downs. If you are unable to read the whole of the name from here, you can used `jstest /dev/input/js0` (if using `sdl2-jstest` this is shown after `-p1name`) and append the file name with '.cfg' (you should ensure that any .txt extension is removed) for example, `Sony PLAYSTATION(R)3 Controller.cfg` would be the filename for a common Sony Playstation DS3 controller, and will mirror the support for this controller previously provided with UAE4ARM.
 
 If you are not using an existing RetroArch system build such as RetroPie, it is recommended you save the .cfg file to a `Controllers` sub-folder within Amiberry's installed location.
 
