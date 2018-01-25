@@ -2,6 +2,9 @@
 - [First Installation](https://github.com/midwan/amiberry/wiki/First-Installation)
 - [Kickstart ROMs (BIOS)](https://github.com/midwan/amiberry/wiki/Dummy)
 
+### Compiling from source
+- [Compile for Tinker board](https://github.com/midwan/amiberry/wiki/Compiling-for-the-Tinker-Board)
+
 ### Loading Amiga Programs
 - [Loading from Disks (ADF)](https://github.com/midwan/amiberry/wiki/Dummy)
 - [Using HardDrives (HDF and Folders)](https://github.com/midwan/amiberry/wiki/Dummy)
