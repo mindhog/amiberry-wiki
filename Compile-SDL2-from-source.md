@@ -20,7 +20,7 @@ If you want to run the SDL2 version, you currently need to compile SDL2 from sou
 
 `cd SDL2-2.0.7`
 
-`./configure --disable-video-rpi --disable-video-x11 --enable-video-kmsdrm; make -j $(nproc --all); sudo make install`
+`./configure --disable-video-rpi --enable-video-kmsdrm; make -j $(nproc --all); sudo make install`
 
 
 ### Next, we need SDL2_image:
