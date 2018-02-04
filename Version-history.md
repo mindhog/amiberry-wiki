@@ -1,4 +1,4 @@
-### v2.11 beta
+### v2.11
 * When the Rescan Paths button is pressed, update all relevant Panels and show a message when scanning is complete.
 * Refresh Custom Panel when changes in the Retroarch checkboxes are made.
 * Added Analog Axis remapping option
