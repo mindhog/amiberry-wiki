@@ -20,4 +20,4 @@ As a rule of thumb, you can follow the below guide to choose the right one for y
 - Depending on your platforms architecture (CPU, FPU, GPU), one of the existing SDL2 targets might work for you. You'll have to experiment a bit and see.
 
 ### If you want your platform added in the list of officially supported targets:
-- Send us a board for development and we can try to port Amiberry on it!
+- We'd be happy to have Amiberry running on as many devices as possible. Please donate a board for development and we can try to port Amiberry on it!
