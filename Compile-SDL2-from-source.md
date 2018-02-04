@@ -1,4 +1,6 @@
-If you want to run the SDL2 version, you currently need to compile SDL2 from source on the Raspberry Pi, to get support for launching full screen applications from the console. The version bundled with Stretch is not compiled with support for the "rpi" driver, so it only works under X11.
+If you want to run the SDL2 version, you currently need to compile SDL2 from source on the Raspberry Pi, to get support for launching full screen applications from the console. The version bundled with Stretch is not compiled with support for the "rpi" or "kmsdrm" backends, so it only works under X11.
+
+**Important note:** It's recommended that you use the "**fkms**" video driver on the RPI, to be able to use both the "**KMSDRM**" backend and "**Dispmanx**" at the same time. If you're still using the Legacy driver, it's probably better to stick to the **SDL1 + Dispmanx** version. If you have the **full KMS** Driver activated instead, then you cannot use any **Dispmanx** target since that is disabled with that video driver automatically.
 
 ### Follow these steps to download, compile and install SDL2 from source:
 
