@@ -1,3 +1,6 @@
+### v2.12
+* Minor update to fix GUI bug: Focus was not returned to some controls after calling Show Message.
+
 ### v2.11
 * When the Rescan Paths button is pressed, update all relevant Panels and show a message when scanning is complete.
 * Refresh Custom Panel when changes in the Retroarch checkboxes are made.
