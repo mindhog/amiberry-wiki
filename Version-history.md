@@ -1,4 +1,6 @@
 ### v2.11 beta
+* When the Rescan Paths button is pressed, update all relevant Panels and show a message when scanning is complete.
+* Refresh Custom Panel when changes in the Retroarch checkboxes are made.
 * Added Analog Axis remapping option
 * Added support for joystick Axis navigation in the GUI
 * Fixed bug where full screen was not cleared when starting emulation under SDL2 & Dispmanx
