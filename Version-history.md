@@ -1,0 +1,195 @@
+### v2.11 beta
+* Added Analog Axis remapping option
+* Added support for joystick Axis navigation in the GUI
+* Fixed bug where full screen was not cleared when starting emulation under SDL2 & Dispmanx
+* Fixed bug in GUI, where the Dropdown options in the Floppy Panel were not kept
+* Fixed for "rpi" backend in SDL2: start in Fullscreen mode by default, if we're not using the "x11" backend.
+* Added JIT FPU, removed Softfloat option
+* Added workaround for custom mouse pointer not showing in Mali GPUs (e.g. Tinkerboard, XU4, etc.)
+* Added Fullscreen mode, including a configurable toggle key. Useful when running under X11.
+* Added new CPU Speed option: Turbo mode.
+* Brought back the "Restart" button in the GUI, to restart the whole emulator and reset all settings.
+* Fine-tuned RPI chipset/CPU cycles for improved performance.
+* Fine-tuned Tinkerboard chipset/CPU cycles for improved performance.
+* Disabled Line Doubling by default, due to a performance hit with SDL2.
+* Minor internal bugfixes, cleanup and improvements
+
+### v2.10 beta
+* Added new target: ASUS Tinkerboard.
+* Fixed GUI bug where the screen was not always cleared before starting emulation.
+* Fixed GUI bug where the Add Directory Panel would not show the Directory Requester until a key was pressed.
+* Fixed GUI requesters not getting drawn until a key was pressed.
+* Fixed SDL2-Dispmanx build.
+* Fixed compiler error on older versions of GCC.
+* Updated emulation core from WinUAE 3.6.0.
+* No longer restarting Amiberry when selecting another option in Quickstart.
+* Improved contributors area and added more contributors in About panel.
+* Updated Makefile to detect changes to header files as well.
+* Fixed bug where Joystick fire buttons would not trigger when using Keyboard as Joystick mapping.
+* Fixed GUI bug where Quickstart dropdowns did not keep the selected value.
+* Fixed GUI bug where Quickstart checkbox status was not loaded when starting.
+* Fixed bug where P96 screenmodes would not show under emulation sometimes, in SDL1-Dispmanx target.
+* Fixed bug where the complete screen was not cleared if starting from the console directly into emulation, without the GUI.
+* Improved error logging in GUI.
+* Fixed bug where reading from a retroarch.cfg file could crash the emulator sometimes.
+* Added SDL2-Dispmanx targets for RPI2 and RPI1/Zero.
+
+### v2.9 beta
+* Fixed bug where Picasso modes were broken in RPI 1/Zero targets.
+* Added "Set Configuration" button in Quickstart panel, to apply the selected Quickstart setting on demand.
+* Improved GUI responsiveness.
+* Fixed bug where the Hide Idle Led status was changed in default prefs.
+* Fixed bug where JIT could be selected even with 68000 CPU (now only available if CPU is >68010).
+* Fixed bug where Quickstart could change the settings while we were emulating.
+* Removed "-mfloat-abi" option from Makefile, since the compiler can pick up the default setting for the platform.
+* Internal Cleanup of unused code.
+* Fixed Custom Panel would not get automatically updated if changes were made to the Input Panel.
+* Fixed bug where Quickstart config not being applied always.
+* Fixed bug where a config would not get loaded if we were already under emulation.
+* Fixed bug where the built-in default prefs would change the "Leds On Screen" checkbox status.
+* Fixed bug where some GUI dropdowns would not navigate properly with the keyboard/joystick.
+* Fixed bug where the checkbox status of "Hide Idle Led" was not saved/restored with the config.
+* Fixed bug where some areas of the GUI could not be navigated to with the keyboard/joystick.
+* Fixed bug in SDL1 where the GUI would not show until an event was triggered.
+* Fixed crash when compiling with GCC 7.x and -Ofast
+* Fixed bug using 100% CPU usage while in GUI.
+* Internal bugfixes, cleanup and improvements.
+
+### v2.8 beta
+* Added GCC Profiler options in Makefile.
+* Internal code cleanup in GUI.
+* Fixed GUI bug where you could not navigate to the Shutdown button using the keyboard/joystick.
+* Added Game Controller support in InGameMessage.
+* Fixed InGameMessage for SDL1.
+* Added more Event definitions and updated handling to match WinUAE.
+* Set default key for activating Action Replay/HRTMon to Pause/Break.
+* Fixed emulator would freeze if InGameMessage was requested on startup, before we initialized the screen.
+* Fixed SDL_SCANCODE_NONUSBACKSLASH mapping.
+* Fixed trailing for all paths, in case a slash character was missing.
+* Code cleanup and modernization.
+* Added support for SDL_SCANCODE_NONUSBACKSLASH key.
+* Fixed keyboard input recognition for SDL2.
+* Fixed NumPad comma detection for both SDL1 and SDL2 targets.
+* Use the same input detection method in the GUI for both SDL1 and SDL2.
+* Improved Caps Lock status detection and sync with host.
+* Removed unused code.
+* Added Templates for Github Pull Requests, Issues and Code of Conduct.
+* Check if the host resolution allows Line Doubling, before enabling it (to avoid crashes).
+* Added Correct Aspect Ratio calculation for all Dispmanx targets.
+* Fixed crash when exiting emulator in SDL2.
+* Added new target: SDL2+Dispmanx (RPI specific, best performance using SDL2).
+* Defined bswap_* to use the optimized assembly version internally.
+* SDL2: Use the surface's native pixel format, instead of manually specifying one.
+* SDL2: Graphics render code cleanup.
+* Always set next_synctime to zero when opening a screen.
+* Removed CAPSLOCK_DEBIAN_WORKAROUND from Makefile, as it's no longer needed.
+* SDL2 speed improvements and speedup.
+* SDL2: Improved refresh rate detection, fixed Idle time calculation and slightly improved performance
+* Brought back KEYINPUT_EVENT_* for controller mapping.
+* Use drawing thread in SDL2 as well.
+* Removed Pandora-specific code.
+* Added About Panel in GUI, with version and Contributors information.
+* Fixed bug where changes to Vertical Offset were not applied during runtime.
+* Fixed bug where UAEControl would request a Quit, but the emulator would freeze under SDL1.
+* Fixed incorrect initialization of jport struct.
+* Improved positioning and size of various GUI elements.
+* Added error checking when loading the GUI font.
+* Simplified Makefile further.
+* Fixed issues with navigating in some GUI panels.
+* Brought back the Vertical Offset option in Display Panel.
+* Fixed crash when pressing Up/Down in the GUI, due to incorrect check for Navigation.
+* Speed improvements: use optimized byteswap functions.
+* Fixed target-specific options that were saved even if they had no value.
+* Fixed JIT cache size being hardcoded in some places.
+* Fixed some config options not being recognized correctly as target-specific, while loading.
+* Fixed Config Panel did not highlight the last selected/loaded config entry when returning to the panel.
+* Improved Config Panel logic: single click to select config, double click to Load and Start it.
+* GUI layout improvements.
+* Fixed config got loaded and emulation restarted as soon as you click on an entry in the config panel.
+* Fixed 4:3 Ratio checkbox not being enabled/disabled correctly in the GUI, depending on config.
+* Code cleanup, corrections and modernization.
+* Fixed bug in SDL1 where bcm_deinit() and SDL_Quit() would be called twice.
+* Removed unused libraries and includes from Makefile.
+* GUI navigation improvements, only initialize game controller once.
+* Code cleanup in keyboard handling.
+* Removed unused code.
+* Fixed GUI textfield and dropdown heights for SDL1.
+* Removed obsolete Custom Controls options.
+* Fixed Help Text would not fit on screen if the resolution was set to 800 horizontal.
+* Fixed Android MAX_PATH references in SelectFile.
+* Fixed buffer overflow related crashes.
+* Fixed default resolution for CD32 (no more border cut-off) for Quickstart Panel.
+* Harmonized GUI color scheme across all panels.
+* Fixed incorrect sizing in Savestate Group windows.
+* GUI Layout fixes in all Panels.
+* Increased GUI font size to 15, to minimize scaling distortion.
+* Added Amiga Screen size sliders back to Display Panel, for SDL2.
+* Fixed max_uae_width/max_uae_height not being set after startup.
+* Removed Pandora-related code
+* Updated graphics drawing routines, SDL1-Dispmanx now uses a thread
+* Updated core emulation
+* Set Picasso mode refresh rate to 60Hz by default.
+
+* Merged SDL1 and SDL2 projects.
+* Updated Guisan to latest version, fixed bug #80.
+* Added new font for SDL2, "AmigaTopaz".
+* Added new experimental target: pine64.
+* Fixed crash when refreshing Input Panel in SDL2.
+* Fixed Guisan: Desktop GL headers were referenced instead of SDL_opengl.
+* Added Line Doubling mode for Interlace modes.
+* Renamed "uae4arm" strings to "Amiberry".
+* Fixed compiler warnings about string conversions.
+* Renamed pandora_* files to amiberry_* for those that are not Pandora-specific.
+* Fixed "libpng warning: iCCP: known incorrect sRGB profile"
+* Merged Dom's "Controller" fork.
+* Merged latest emulation core updates (2017-11-21) from TomB.
+* Moved compemu_prefs inside compemu_support, removed compemu_prefs
+* Fixed GUI typos
+* Fixed crash due to missing mode with WHDLoad
+* Added new target: ODROID XU4.
+* Merged Android port changes from Lubomyr's repo.
+* Fixed CD32 resolution was lower than normal.
+
+### v2.5 beta
+* Added profiler option in Makefile
+* Fixed vertical centering on non-Picasso screens.
+* Removed unused code.
+* Fixed incorrect colors in ECS screenmodes.
+* Fixed left mouse button not being recognized sometimes.
+* Fixed potential crash when opening P96 screens.
+* Fixed some more compiler warnings.
+* Fixed define RASPBERRY not being renamed to AMIBERRY in some areas.
+* Added missing quickstart.ico in the data/ folder.
+* Fixed crash in the Config Panel, when loading a config.
+* Merged latest changes from TomB (2017-09-22).
+
+
+
+### v2.1:
+* Added Line Doubling mode for Interlace resolutions
+* Added multi-threaded drawing routines to improve performance
+* Improved emulation accuracy
+* [SDL2] Added an option for choosing Scaling Method (for non-Picasso modes): Auto, Nearest Neighbor (pixelated) or Linear (smooth). Auto will automatically choose between the other two modes on the fly, depending on the Amiga resolution requested and if the native monitor resolution can display it as an exact multiple or not. This vastly improves the sharpness of the resulting image.
+* [SDL2] Improved image centering (for non-Picasso modes)
+* Ported to SDL2
+* Added more Picasso resolutions
+* Added NetBeans project
+* Added Visual Studio solution using VC++ for Linux
+* Fixed bugs related to video and audio glitches
+* Renamed folder structure according to the WinUAE standard
+* The emulator now changes screen resolution on the host dynamically instead of always scaling to the native one (improves performance a lot)
+* Added mapping option for keyboard key to Quit the emulator directly
+* Added mapping option for game controller button to a) Enter GUI and b) Quit the emulator
+* Added Shutdown button, to power off the (host) computer
+* Added Visual Studio solution (requires VisualGDB), so we can compile and debug from Windows PC
+* Fixed bugs and crashes in GUI keyboard navigation
+* Loading the Configuration file now respects the input settings
+* Removed Pandora specific keyboard shortcuts which caused crashes
+* Pi Zero / Pi 1 version now has full Picasso96 support (up to 1080p 24bit)
+* FullHD (1080p) resolution supported in Picasso96 mode on all Pi models
+* Code formatting and cleanup
+* Added support for custom functions assignable to keyboard LEDs (e.g. HD activity)
+* Pi 3 is now the default target if no Platform is specified
+* Optimizations for Pi 3 added
+* New target platform: Pi 3
+* Forked from Uae4Arm-rpi project
