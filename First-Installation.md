@@ -3,18 +3,17 @@
 * SDL1 (Raspberry Pi only!) or SDL2 (any platform)
 * SDL1: Legacy or FKMS driver (for Raspberry Pi)
 * SDL2: Any supported driver for your system (note: if you want to run it from the console on the Raspberry Pi, you need to compile SDL2 from source - see https://github.com/midwan/amiberry/wiki/Compile-SDL2-from-source)
-
-You have to provide your own Amiga Kickstart ROMs. You can use the encrypted Amiga Forever ones as well, if you include the "key.rom" file with them in the same directory.
+* You have to provide your own Amiga Kickstart ROMs. You can use the encrypted Amiga Forever ones as well, if you include the "key.rom" file with them in the same directory.
 
 ### Common required packages for all versions (use sudo apt-get install):
 
 `libxml2-dev libflac-dev libmpg123-dev libpng-dev libmpeg2-4-dev`
 
-If you want to run the **SDL1** version, you additionally need the following system packages (from a standard Jessie/Stretch system):
+* If you want to run the **SDL1** version, you _additionally_ need the following system packages (from a standard Jessie/Stretch system):
 
 `libsdl-dev libguichan-dev libsdl-ttf2.0-dev libsdl-gfx1.2-dev`
 
-If you want to run the **SDL2** version, you additionally need the `SDL2`, `SDL2_ttf` and `SDL2_image` packages compiled from source, as per the instructions in the relevant [Wiki](https://github.com/midwan/amiberry/wiki/Compile-SDL2-from-source) page.
+* If you want to run the **SDL2** version, you _additionally_ need the `SDL2`, `SDL2_ttf` and `SDL2_image` packages compiled from source, as per the instructions in the relevant [Wiki](https://github.com/midwan/amiberry/wiki/Compile-SDL2-from-source) page.
 
 # So many targets, which one should I pick?
 We have several targets available to cover different scenarios.
