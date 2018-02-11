@@ -1,4 +1,5 @@
 ### v2.13 beta (dev)
+* Fixed SDL1 numeric keypad Period key mapping.
 * Fixed SDL1 and SDL2 key mappings for Del/Help to match those of FS-UAE as a standard.
 * Fixed Key Repeat in SDL1.
 * Fixed #81: File requester list position would not center on previously selected file.
