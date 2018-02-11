@@ -8,7 +8,7 @@ If you want to run the SDL2 version on the Raspberry Pi, you currently need to c
 
 (Minimal requirements)
 
-`sudo apt-get install libgles2-mesa-dev libgbm-dev libudev-dev libasound2-dev liblzma-dev git build-essential`
+`sudo apt-get install libfreetype6-dev libgl1-mesa-dev libgles2-mesa-dev libgbm-dev libudev-dev libasound2-dev liblzma-dev git build-essential`
 
 (...or for the full list of requirements, also add the below)
 
