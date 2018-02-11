@@ -1,10 +1,13 @@
 ### v2.13 beta (dev)
-* Fixed compile for Raspberry Pi 1/Zero targets (note: no JIT FPU support for that platform)
-* Fixed bug in GUI, where the CD dropdown would not keep the value if you selected one from the history
-* Makefile: Added missing USE_SDLx defines for Android platform, removed unused SDL1-XU4 target
+* Added #130: support for IPF disk images (check relevant [Wiki article](https://github.com/midwan/amiberry/wiki/Enabling-IPF-support) for instructions).
+* Fixed #149: Targets XU4 and Tinkerboard crashed on startup after the JIT FPU improvements.
+* Fixed #229: Some configurable hotkeys would not work in SDL1.
+* Fixed compile for Raspberry Pi 1/Zero targets (**note:** no JIT FPU support for that platform).
+* Fixed bug in GUI, where the CD dropdown would not keep the value if you selected one from the history.
+* Makefile: Added missing USE_SDLx defines for Android platform, removed unused SDL1-XU4 target.
 * Fixed #233: If there were many (e.g. thousands) of config files in the directory, Amiberry would take a long time to show the GUI.
-* Added missing compiler defines for Android targets
-* Fixed #238: Autofire is now disabled by default
+* Added missing compiler defines for Android targets.
+* Fixed #238: Autofire is now disabled by default.
 * Fixed JIT FPU bugs (e.g. Starstruck demo corrupt graphics, etc).
 
 ### v2.12
