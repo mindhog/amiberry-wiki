@@ -1,4 +1,4 @@
-### v2.13 beta (dev)
+### v2.13
 * Fixed SDL1 numeric keypad Period key mapping.
 * Fixed SDL1 and SDL2 key mappings for Del/Help to match those of FS-UAE as a standard.
 * Fixed Key Repeat in SDL1.
