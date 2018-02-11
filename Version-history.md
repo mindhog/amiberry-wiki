@@ -1,4 +1,5 @@
 ### v2.13 beta (dev)
+* Fixed Key Repeat in SDL1.
 * Fixed #81: File requester list position would not center on previously selected file.
 * Added #130: support for IPF disk images (check relevant [Wiki article](https://github.com/midwan/amiberry/wiki/Enabling-IPF-support) for instructions).
 * Fixed #149: Targets XU4 and Tinkerboard crashed on startup after the JIT FPU improvements.
