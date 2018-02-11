@@ -1,11 +1,11 @@
 ### Getting Started
 - [First Installation](https://github.com/midwan/amiberry/wiki/First-Installation)
 - [Kickstart ROMs (BIOS)](https://github.com/midwan/amiberry/wiki/Dummy)
+- [Enabling IPF support (Optional)](https://github.com/midwan/amiberry/wiki/Enabling-IPF-support)
 
 ### Compiling from source
 - [Compile SDL2](https://github.com/midwan/amiberry/wiki/Compile-SDL2-from-source)
 - [Compile for Tinker board](https://github.com/midwan/amiberry/wiki/Compiling-for-the-Tinker-Board)
-- [Compile for Android](https://github.com/midwan/amiberry/wiki/Compiling-for-Android)
 
 ### Loading Amiga Programs
 - [Loading from Disks (ADF)](https://github.com/midwan/amiberry/wiki/Dummy)
