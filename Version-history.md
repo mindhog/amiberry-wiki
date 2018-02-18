@@ -1,3 +1,16 @@
+### v2.14 beta
+* Fixed bug #246: Dropdown controls regarding Floppy and CD drive were changed always to the last value entered on an update
+* Fixed some systems reporting no mouse during emulation (e.g. Tinkerboard, XU4)
+* Implemented ROXL and DIVL for JIT FPU
+* JIT performance enhancements
+* Fixed MOVE16 in JIT
+* Disabled known compiler warnings
+* Fixed bug reported in #234: Refresh rate for P96 mode would change from 60 to 50Hz if entering the GUI and going back
+* Fixed bug where you could not navigate to the CPU Turbo setting with the keyboard or controller
+* Fixed bug #239: Analog stick control in GUI would trigger repeated events
+* Fixed bug #244: Retroarch controller filename was not found if the controller name contained invalid characters
+* Fixes for #90, keyboard improvements and recognition of special keys for non-US keyboards
+
 ### v2.13
 * Fixed SDL1 numeric keypad Period key mapping.
 * Fixed SDL1 and SDL2 key mappings for Del/Help to match those of FS-UAE as a standard.
