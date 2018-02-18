@@ -1,4 +1,4 @@
-### v2.14 beta
+### v2.14
 * Fixed bug #246: Dropdown controls regarding Floppy and CD drive were changed always to the last value entered on an update
 * Fixed some systems reporting no mouse during emulation (e.g. Tinkerboard, XU4)
 * Implemented ROXL and DIVL for JIT FPU
