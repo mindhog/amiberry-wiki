@@ -48,8 +48,9 @@ If available, the `.whd` file will act as the source for hardware settings, and 
 ;Z3_RAM=16/32/64/128
 ;CLOCK=7/14/28/MAX
 ```
+**Note:** the above values are all commented out using the `;` character in from of each line!
 
-This layout is also used in the `<hardware>` tag within the XML file. The XML file can also contain an identified for games packages using it's SHA1 value and custom control options within the `<custom_controls>` tag. The latter follows the Amiberry .uae options format. E.g. `joyport2_amiberry_custom_none_south=Right Shift`
+This layout is also used in the `<hardware>` tag within the XML file. The XML file can also contain an identifier for games packages using it's SHA1 value and custom control options within the `<custom_controls>` tag. The latter follows the Amiberry .uae options format. E.g. `joyport2_amiberry_custom_none_south=Right Shift`
 
 When loading a game, if an equivalent .uae config  file for the game is found in the Configurations Path, this (and only this) will be used for the game's individual preferences. This allows the user to create bespoke configurations for individual games, which will not be erased when updating the XML/Database files.
 
