@@ -1,3 +1,24 @@
+### v2.18
+* Removed some unneeded files
+* Android platform updates
+* Moved the `guisan` library outside of `src` directory, updated references accordingly
+* Updated `guisan` with modernized syntax and code improvements
+* Fixed #259: Crash when trying to display a message about unsupported resolution mode (HighGFX)
+* Minor cleanup, code modernization and alignment in parts of custom.cpp
+* Fixed #265: Could not allocate more than 16MB of RTG RAM (you can now go up to 128MB, but only on SDL2 for now)
+* Renamed `guisan` to `guisan-dev` to fix Makefile refusing to build it
+* Fixed bug #271: The scroll bar would move to the last selected file always, even when manually trying to scroll elsewhere
+* Resync with TomB's sources, regarding ARMv6T2 improvements
+* VisualGDB updates
+* Fixed some clang warnings
+* Changed memory allocation routines to pure C/C++ for better portability
+* Allow custom-remappable controllers to be used as in normal "Mouse" mode (replaces mouse map)
+* JIT bugfixes, merged from TomB
+* Fixed #166: Reduced audio lag in games (e.g. Turrican 2)
+* Fixed inversed Parallel Port Joystick Axis mapping (port 2<->3)
+* Added new feature #283: WHDLoad booter direct within Amiberry
+* Fixed #287: CD32 - Eject CD, Insert new and Reset doesn't boot the new CD
+
 ### v2.14
 * Fixed bug #246: Dropdown controls regarding Floppy and CD drive were changed always to the last value entered on an update
 * Fixed some systems reporting no mouse during emulation (e.g. Tinkerboard, XU4)
