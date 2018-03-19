@@ -8,7 +8,7 @@ The following two directories must exist:
 
 The booter will automatically mount the HD booter and the game data to the emulated system for easy loading. It will also attempt to select appropriate settings for the game, based on the information available.
 
-The WHDLoad booter uses an A1200 Kickstart 3.1 rom and will search for availability of this rom in the kikcstarts path already selected on previous ROM scanning. **This is essential for the booter to work.**
+The WHDLoad booter uses an A1200 Kickstart 3.1 rom and will search for availability of this rom in the kickstarts path already selected on previous ROM scanning. **This is essential for the booter to work.**
 
 Where a game requires a slower CPU (e.g. 68000) the A600HD Kickstart 2.05 rom will be searched for and used if available, otherwise the system will revert to a 68020 ECS setup.
 
