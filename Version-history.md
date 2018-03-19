@@ -1,3 +1,6 @@
+### v2.18.1
+* Minor update to include a few missing empty directories from the `whdboot` folder
+
 ### v2.18
 * Removed some unneeded files
 * Android platform updates
