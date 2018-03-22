@@ -16,7 +16,7 @@ Where a game requires a slower CPU (e.g. 68000) the A600HD Kickstart 2.05 rom wi
 
 Some WHDLoad games require Kickstart files to be made available in `Devs/Kickstarts`. These files should either be manually copied to this location, or otherwise Amiberry will attempt to make 'symlinks' to these files if they are already available in the Kickstart paths location. 
 
-For maximum compatiibility it is recommended to have the following files, located in the position pointed to by the 'kickstart path' value, which can be set via the Paths panel.
+For maximum compatibility it is recommended to have the following files, located in the position pointed to by the 'kickstart path' value, which can be set via the Paths panel.
 
 Should you wish to create actual copies of these in `Devs/Kickstarts`, the renamed name is also stated below.
 
