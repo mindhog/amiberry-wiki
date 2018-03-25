@@ -1,10 +1,19 @@
 The WHDLoad AutoBooter is designed to allow games/demos installed via the WHDLoad system (www.whdload.de) to be loaded by Amiberry in a single-file format (e.g. a .ZIP or .LHA archive). The file should be specified from command line with the option `-autowhdload=<file>`
 
 **Requirements:**
+The following archive should exist: (provided with Amiberry) 
+- `whdboot/boot-data.zip`  must contain the Amiga WHDLoad Booter program.
 
-The following two directories must exist:
-- `whdboot/boot-data`  must contain the Amiga WHDLoad Booter program.
+However, an unpacked `whdboot/boot-data` folder may also be used.
+ 
+The following directories must exist:
 - `whdboot/game-data`  must contain game specific data which can improve the compatibility of an individual game.
+- `whdboot/save-data`  will contain game specific written information. this should contain the following sub-folders, which can be empty by default;
+
+  * Autoboots   (Will be written to by the Booter)
+  * Debugs      (Will be written to by the Booter)
+  * Savegames   (Will be written to by WHDLoad)
+  * Kickstarts  (Symlinks will be created here - see below)
 
 The booter will automatically mount the HD booter and the game data to the emulated system for easy loading. It will also attempt to select appropriate settings for the game, based on the information available.
 
@@ -14,7 +23,7 @@ Where a game requires a slower CPU (e.g. 68000) the A600HD Kickstart 2.05 rom wi
 
 **A note on WHDLoad Kickstart files**
 
-Some WHDLoad games require Kickstart files to be made available in `Devs/Kickstarts`. These files should either be manually copied to this location, or otherwise Amiberry will attempt to make 'symlinks' to these files if they are already available in the Kickstart paths location. 
+Some WHDLoad games require Kickstart files to be made available in `Devs:Kickstarts\`. These files should either be manually copied `save-data/Kickstarts`, or otherwise Amiberry will attempt to make 'symlinks'to these files if they are already available in the Kickstart paths location. 
 
 For maximum compatibility it is recommended to have the following files, located in the position pointed to by the 'kickstart path' value, which can be set via the Paths panel.
 
