@@ -1,3 +1,22 @@
+### v2.19
+* Added Line Doubling in the WHDLoad Autoboot options (use LINE_DOUBLING=TRUE) and improved symlinking of kickstart files
+* Fixed bug where P96 screens would always be calculated at 60Hz, instead of syncing to the monitor's refresh rate
+* Fixed crashes in some scenarios when setting RTG Memory to greater than 16MB (up to 128MB)
+* Set JIT FPU to Disabled by default, fixes CD32 Quickstart config having JIT FPU enabled, causing glitches in some games (e.g. Super Skidmarks could not select different cars)
+* Improved JIT and JIT FPU defaults: they are now both enabled by default in the A4000 Quickstart config, disabled on all others
+* JIT performance enhancements, implemented ROXR (merged from TomB)
+* Fixed bug where the vertical size would be incorrectly set to double the first time, if Line Doubling was enabled
+* Added Vero4k build support
+* Internal code cleanup
+* Changed default controller for mouse games on WHDLoad Booter from controller 1 to controller 2
+* Improved HDD Panel in GUI
+* Updated filesys.asm from latest WinUAE
+* Fixed #299: Autofire would not enable for real controllers, unless you changed to keyboard and back to a controller first
+
+### v2.18.2
+* Verified all WHDLoad booter files as AROS / Aminet sourced versions.
+* Allowed WHDLoad booter to have DH0: as a single ZIP archive.
+
 ### v2.18.1
 * Minor update to include a few missing empty directories from the `whdboot` folder
 
