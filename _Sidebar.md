@@ -3,6 +3,7 @@
 - [Kickstart ROMs (BIOS)](https://github.com/midwan/amiberry/wiki/Dummy)
 - [Enabling IPF support (Optional)](https://github.com/midwan/amiberry/wiki/Enabling-IPF-support)
 - [F.A.Q.](https://github.com/midwan/amiberry/wiki/FAQ)
+- [Version History](https://github.com/midwan/amiberry/wiki/Version-history)
 
 ### Compiling from source
 - [Compile SDL2](https://github.com/midwan/amiberry/wiki/Compile-SDL2-from-source)
