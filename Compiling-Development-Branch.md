@@ -85,8 +85,8 @@ To simply update the executable for a Raspberry Pi 3 on the RetroPie distributio
 
 ```
 cd ~/amiberry/amiberry-dev
-sudo rm /opt/retropie/emulators/amiberry/amiberry
-sudo cp amiberry-rpi3-dev /opt/retropie/emulators/amiberry/amiberry
+sudo rm /opt/retropie/emulators/amiberry/amiberry-rpi3-dev
+sudo cp amiberry-rpi3-sdl1 /opt/retropie/emulators/amiberry/amiberry-rpi3-sdl1
 ```
 
 You may also wish to remove the development folder once you have completed this process:
