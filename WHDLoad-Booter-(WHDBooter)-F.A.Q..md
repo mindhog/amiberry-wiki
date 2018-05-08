@@ -98,7 +98,7 @@ However, in built custom controls are also available in Amiberry.
 
 * https://github.com/midwan/amiberry/wiki/Customised-Controls
 
-## I am loading my games from the RetroPie ditribution. I click games in the listing but they don't load. Either I have a black screen or I am just seeing the Amiga Kickstart or Amiga DOS (blue) screen.
+## I am loading my games from the RetroPie distribution. I click games in the listing but they don't load. Either I have a black screen or I am just seeing the Amiga Kickstart or Amiga DOS (blue) screen.
 
 Please check that you are using a compatible pre-installed LHA file (and not, for example, a ZIP file).
 
