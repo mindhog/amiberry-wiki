@@ -46,3 +46,17 @@ Each archive must contain a single top-level folder, in which one or more .slave
 ## My WHDLoad package doesnt seem to be supported? I experience an error on load such as 'no slave file found' or 'archive contains multiple folders'
 
 THe booter has been designed for compatibility with the 'RetroPlay' pre-installed pacakges. Although other installed packages are available, this distribution contains every official WHDLoad slave to-date in a universal format. Unofficially produced packages may not follow the standardised format and therefore cannot be loaded by the booter. It may be advisable to request an official installer be created for the game if required. 
+
+## I want to get the latest updates for game settings. How can i update the XML data?
+
+PLease wait for the Amiberry game database to be released. A download feature will be added to the Amiberry menu.
+
+
+## I get an error on loading certain games about 'kick' files not being available. What does this mean?
+
+Certain games required specific Kickstart ROM(s) to be available from within the Amiga environment in order to aid compatibiltiy. Amiberry will create links to these files for the booter, by scanning the available files specified in your 'kickstarts' path (see the 'Paths' panel)
+
+You can read more information on which files are required / compatibile here:
+
+* https://github.com/midwan/amiberry/wiki/Kickstart-ROMs-(BIOS)
+* https://github.com/midwan/amiberry/wiki/WHDLoad-Auto-booting
