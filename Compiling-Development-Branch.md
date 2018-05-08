@@ -20,7 +20,7 @@ This does not create a local Git repository for Amiberry, and so this guide shou
 
 ## Dependency Install
 
-All required dependencies for compiling Amiberry can be installed with the following commands;
+All required dependencies for compiling the default SDL1 version of Amiberry can be installed with the following commands;
 
 ```
 sudo apt-get install libsdl1.2-dev
@@ -32,6 +32,8 @@ sudo apt-get install libflac-dev
 sudo apt-get install libmpg123-dev
 sudo apt-get install libmpeg2-4-dev
 ```
+
+If you wish to compile the SDL2 version of Amiberry, you will also need to  consult the seperate page for this topic; https://github.com/midwan/amiberry/wiki/Compile-SDL2-from-source
 
 ## Working Directory Setup
 
@@ -62,7 +64,9 @@ cd ~/amiberry/amiberry-dev
 sudo make -j 2
 ```
 
-**Note:** Amiberry will select the target executeable for your specific machine, and therefore you should take note of the named file which is created from the compile. For example:  `amiberry-rpi3-sdl1` will be created by-default when compiling for the Raspberry Pi 3 with no alternative target specified.
+**Note:** Amiberry will name it's  according to the target platform specified and therefore you should take note of the named file which is created from the compile. The default platform to compile for is the SDL1 version for the Pi 3. Any other platform should be specified with `PLATFORM=XYX` (Where XYZ is one of the available targets.)
+
+For example:  `amiberry-rpi3-sdl1` will be created by-default when compiling for the Raspberry Pi 3 with no alternative target specified.
 
 
 ## Moving the Executable and Data Files
