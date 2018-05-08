@@ -23,17 +23,23 @@ This does not create a local Git repository for Amiberry, and so this guide shou
 All required dependencies for compiling the default SDL1 version of Amiberry can be installed with the following commands;
 
 ```
-sudo apt-get install libsdl1.2-dev
-sudo apt-get install libguichan-dev
-sudo apt-get install libsdl-ttf2.0-dev
-sudo apt-get install libsdl-gfx1.2-dev
 sudo apt-get install libxml2-dev
 sudo apt-get install libflac-dev
 sudo apt-get install libmpg123-dev
 sudo apt-get install libmpeg2-4-dev
 ```
 
-If you wish to compile the SDL2 version of Amiberry, you will also need to  consult the seperate page for this topic; https://github.com/midwan/amiberry/wiki/Compile-SDL2-from-source
+For the default, SDL1 brnach of Amiberry, you will additionally need to install the following;
+
+```
+sudo apt-get install libsdl1.2-dev
+sudo apt-get install libguichan-dev
+sudo apt-get install libsdl-ttf2.0-dev
+sudo apt-get install libsdl-gfx1.2-dev
+```
+
+If you wish to compile the SDL2 version of Amiberry, you will instead need to consult the seperate page for this topic; https://github.com/midwan/amiberry/wiki/Compile-SDL2-from-source
+
 
 ## Working Directory Setup
 
