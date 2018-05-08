@@ -77,9 +77,56 @@ To specifiy which controller is used you will need to edit the `hostprefs.conf` 
 
 `joy1` should be selected to use the first available joystick on the system. Note however that selecting a controller that is not available to the syste (e.g. `joy3`) will cause Amiberry to revert to default settings. Either `mouse` or `joy1` can be selected on the `CONTROLLER_MOUSE_1` option depending on whether you prefer to use a real mouse or a controller for mouse-based games. 
 
+`joy0` should be used if you wish to use the emulated 'keyboard as joystick' controller.
+
 ## I have issues with the controller I have selected. I am able to access the Amiberry menu via 'F12' but cannot use START+SELECT to quit, or START+NORTH for the menu. 
 
 Please refer to the specific guidance on this Wiki for controller setups:
 
 * https://github.com/midwan/amiberry/wiki/Setting-up-Input-Controllers
 * https://github.com/midwan/amiberry/wiki/RetroArch-Commands
+
+## Can I set the game screen to retain a 4:3 aspect ratio?
+
+Yes - see hostprefs.
+
+## My favourite game EJ's Irish Adventure (or similar) requires the use of the keyboard for one or two buttons only, such as 'space' to open a door. Is there any way of mapping these to the other joypad buttons?
+
+One way would be to request the WHDLoad slave author removes 'keyboard dependency' from the game, with either 2 button or CD32 Pad control support. Request this via the Mantis Bugtracker (mantis.whdload.de) , and/or the WHDLoad.de info page for the individual game. (www.whdload.de).
+
+However, in built custom controls are also available in Amiberry. 
+
+* https://github.com/midwan/amiberry/wiki/Customised-Controls
+
+## I am loading my games from the RetroPie ditribution. I click games in the listing but they don't load. Either I have a black screen or I am just seeing the Amiga Kickstart or Amiga DOS (blue) screen.
+
+Please check that you are using a compatible pre-installed LHA file (and not, for example, a ZIP file).
+
+Also check that any ownership permissions have been reset on your files if you have copied directly onto your SD card.
+
+## I've heard it can solve some issues - How do I reset permissions on files?
+
+If using the RetroPie distribution, it does include an option for this in it's own settings/config menus called "Restore Ownership of /pi/roms" or similar.
+
+You can do this manually from the command line (i.e. via SSH, or from exiting RetroPie) with the following;
+
+`sudo chown -hR pi:pi /home/pi/RetroPie`
+
+
+## I have a game specific problem, such as graphics corruption or sound issues.
+
+There are various possible causes of these problems, but two menu panels from which these issues might be resolved - both are for the setup of Amiga being emulated (sadly even on the real hardware backwards compatibility was not great, although WHDLoad does a lot to level the playing field), and coupled with the accuracy of emulation for this often timing-sensitive machine, incorrect settings can cause issues with some games.
+
+Using F12 (or whatever key/button has been set for bring up the emulator menu) you should try some of the alternative settings in the CPU and Chipset menus to see if they can resolve the issue. If so, you should submit your changes to the online database so that they will filter into future XML files.
+
+If you remain unable to resolve issues/glitches, please report them via the 'issues' section of the Amiberry GitHub.
+
+## I have changed an individual game's settings with the emulator menu, how do i make sure these are reloaded next time i play the game?
+
+Simply save the .uae file from the Confirgurations panel of Amiberry, and this file (Created by matching the .uae file with the loaded .lha file) will automatically be set when you next load the game, bypassing any XML or .WHD stored settings.
+
+If you no longer require a setting file to be loaded, simply delete it using the Configurations panel also.
+
+## I cannot navigate the Amiberry GUI with my controller.
+
+Only the 'first' controller connected to the system, or the mouse or keyboard (cursors) are currently supported for menu navigation.
