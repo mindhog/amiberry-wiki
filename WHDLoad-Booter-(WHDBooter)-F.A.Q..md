@@ -6,13 +6,13 @@ This gives much higher compatibility for Amiga software, which can sometimes hav
 
 WHDLoad carries a number of benefits which make it ideal for an emulated game-playing environment, including:
 
-*     No disk-swapping required
-*     Considerably fast loading times
-*     Individual game bug-fixes
-*     Additional save support (including high-scores etc)
-*     Timing Fixes
-*     Additional controller support (CD32 or 2 button modes)
-*     Additional game features including palette fixes
+* No disk-swapping required
+* Considerably fast loading times
+* Individual game bug-fixes
+* Additional save support (including high-scores etc)
+* Timing Fixes
+* Additional controller support (CD32 or 2 button modes)
+* Additional game features including palette fixes
 
 
 WHDLoad performs these tasks by using game-data 'ripped' from the original disks, and a bespoke '.slave' file for each game, which contains game-specific code to appl patches on the original game in order to perform the above functions. Specific game slaves are more developed than others, and the full details of the functions of each are available via the WHDLoad project pages.
