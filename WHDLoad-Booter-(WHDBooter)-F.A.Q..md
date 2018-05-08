@@ -19,15 +19,6 @@ WHDLoad performs these tasks by using game-data 'ripped' from the original disks
 
 Further information on WHDLoad, and the individual game slaves (including regular updates) and main documentation and bug submission systems, is available from (www.whdload.de).
 
-## The WHDLoad Slave is out of date / A new WHDLoad install is available and not in the Downloads. When will you add it?
-
-This website no longer maintains or hosts any game data other than UAE Configuration files. It is advised you go back to the source of your data / pre-installed game to verify if an update is available.
-
-Maintaining the WHDLoad slave data is a long task. It has taken considerable to time to take the files loving committed to the wider Amiga community as RetroPlay's Pre-Installed WHDLoad packs and separate them into data packs suitable for this Project. This has involved the removal of re-named duplicates, other language versions and alternative versions and separating into individual packages, and has taken a lot of hours to reach it's present state.
-
-Since this was done with a single data-extraction of the pre-installed packages, it is known and accepted that not all provided configurations files will have been created with the most recent slave file, and that some new installs are not yet included. It is planned to improve this over time, and updated Configuration Files will be provided as soon as is realistically feasible - unfortunately there is little capacity in the existing development team at present to do this, and we are instead looking at a longer term solution that will provide users an easier route to updating files. As a result, we cannot put a time-scale on any update.
-
-The team would gladly take additional support in testing the addition of new slave files, and if you wish to contribute to this are of the project., please contact the team via our FaceBook Group.
 
 ## What is JST / JST HD install, and will you be adding support for those as well?
 
