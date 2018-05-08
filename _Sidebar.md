@@ -6,6 +6,7 @@
 - [Version History](https://github.com/midwan/amiberry/wiki/Version-history)
 
 ### Compiling from source
+- [Compile Development Branch](https://github.com/midwan/amiberry/wiki/Compiling-Development-Branch)
 - [Compile SDL2](https://github.com/midwan/amiberry/wiki/Compile-SDL2-from-source)
 - [Compile for Tinker board](https://github.com/midwan/amiberry/wiki/Compiling-for-the-Tinker-Board)
 
@@ -13,6 +14,7 @@
 - [Loading from Disks (ADF)](https://github.com/midwan/amiberry/wiki/Dummy)
 - [Using HardDrives (HDF and Folders)](https://github.com/midwan/amiberry/wiki/Dummy)
 - [WHDLoad auto-booting](https://github.com/midwan/amiberry/wiki/WHDLoad-Auto-booting)
+- [WHDBooter F.A.Q.](https://github.com/midwan/amiberry/wiki/WHDLoad-Booter-(WHDBooter)-F.A.Q.)
 
 ### Inputs & Controls
 - [Setting up Input Controllers](https://github.com/midwan/amiberry/wiki/Setting-up-Input-Controllers)
