@@ -1,6 +1,6 @@
 ### Getting Started
 - [First Installation](https://github.com/midwan/amiberry/wiki/First-Installation)
-- [Kickstart ROMs (BIOS)](https://github.com/midwan/amiberry/wiki/Dummy)
+- [Kickstart ROMs (BIOS)](https://github.com/midwan/amiberry/wiki/Kickstart-ROMs-(BIOS))
 - [Enabling IPF support (Optional)](https://github.com/midwan/amiberry/wiki/Enabling-IPF-support)
 - [F.A.Q.](https://github.com/midwan/amiberry/wiki/FAQ)
 - [Version History](https://github.com/midwan/amiberry/wiki/Version-history)
