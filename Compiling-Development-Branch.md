@@ -1,6 +1,9 @@
 Some users may wish to take advantage of the latest changes to Amiberry by compiling the latest development branch for testing new features. This brief guide will enable to do this as a one-time event through limited command line or SSH access. 
 
-**Disclaimer:** As the name suggests, the Development branch is in constant update, and as such is not a 'stable' release version. If you are uncomfortable with this process, or unable to revert your install to a previous working state, please do not attempt to install the development version, as this may contain bugs or issues which have yet to be resolved..
+**Disclaimer:** As the name suggests, the Development branch is in constant update, and as such is not a 'stable' release version. If you are uncomfortable with this process, or unable to revert your install to a previous working state, please do not attempt to install the development version, as this may contain bugs or issues which have yet to be resolved.
+
+Due to the general practice of code compiling being a requirement for development, Amiberry's developers will not provide support for compiling the development branch, but will gladly update this guide with any recommended changes.
+
 
 # Overview
 
