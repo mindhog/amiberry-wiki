@@ -45,11 +45,21 @@ Each archive must contain a single top-level folder, in which one or more .slave
 
 ## My WHDLoad package doesnt seem to be supported? I experience an error on load such as 'no slave file found' or 'archive contains multiple folders'
 
-THe booter has been designed for compatibility with the 'RetroPlay' pre-installed pacakges. Although other installed packages are available, this distribution contains every official WHDLoad slave to-date in a universal format. Unofficially produced packages may not follow the standardised format and therefore cannot be loaded by the booter. It may be advisable to request an official installer be created for the game if required. 
+The booter has been designed for compatibility with the 'RetroPlay' pre-installed pacakges. Although other installed packages are available, this distribution contains every official WHDLoad slave to-date in a universal format. Unofficially produced packages may not follow the standardised format and therefore cannot be loaded by the booter. It may be advisable to request an official installer be created for the game if required. 
 
 ## I want to get the latest updates for game settings. How can i update the XML data?
 
-PLease wait for the Amiberry game database to be released. A download feature will be added to the Amiberry menu.
+Please wait for the Amiberry game database to be released. A download feature will be added to the Amiberry menu.
+
+## I'd like to contribute to the wider Project with some game-specific fixes, game-name corrections, etc
+
+<jedi> That's good. You've taken your first step into a larger world. </jedi>
+
+This project is all about continuous improvement, and feedback from the users which will improve the experience for everyone is key to that. If you have tweeked or improved settings for any game, whether that be adding memory requirements, switching to 'mouse' control, or setting you have simply found that the name the game is spelt incorrectly, then you have something of value to contribute.
+
+Please watch-this-space for the upcoming Amiberry games database at: **http://whdload.rasterbar.xyz/**
+
+Thanks come from all of the developers for anyone who submits information in this way, and you may even find yourself on a Hall of Fame!
 
 
 ## I get an error on loading certain games about 'kick' files not being available. What does this mean?
@@ -60,3 +70,16 @@ You can read more information on which files are required / compatibile here:
 
 * https://github.com/midwan/amiberry/wiki/Kickstart-ROMs-(BIOS)
 * https://github.com/midwan/amiberry/wiki/WHDLoad-Auto-booting
+
+## I have issues with my controller not being correctly selected by-default on loading each game, and/or I would like to use a real mouse/specific controller for mouse games. How do I do this?
+
+To specifiy which controller is used you will need to edit the `hostprefs.conf` file as detailed here: https://github.com/midwan/amiberry/wiki/WHDLoad-Auto-booting
+
+`joy1` should be selected to use the first available joystick on the system. Note however that selecting a controller that is not available to the syste (e.g. `joy3`) will cause Amiberry to revert to default settings. Either `mouse` or `joy1` can be selected on the `CONTROLLER_MOUSE_1` option depending on whether you prefer to use a real mouse or a controller for mouse-based games. 
+
+## I have issues with the controller I have selected. I am able to access the Amiberry menu via 'F12' but cannot use START+SELECT to quit, or START+NORTH for the menu. 
+
+Please refer to the specific guidance on this Wiki for controller setups:
+
+* https://github.com/midwan/amiberry/wiki/Setting-up-Input-Controllers
+* https://github.com/midwan/amiberry/wiki/RetroArch-Commands
