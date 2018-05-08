@@ -12,7 +12,7 @@ The following steps will need to be performed
 4. - Compile the source
 5. - Copy the compiled executable to your Amiberry install location.
 
-# Dependency Install
+## Dependency Install
 
 All required dependencies for compiling Amiberry can be installed with the following commands;
 
@@ -27,11 +27,11 @@ sudo apt-get install libmpg123-dev
 sudo apt-get install libmpeg2-4-dev
 ```
 
-# Working Directory Setup
+## Working Directory Setup
 
-# Cloning Amiberry 
+## Cloning Amiberry 
 
-# Compiling the Source
+## Compiling the Source
 
-# Moving the Executable
+## Moving the Executable
 
