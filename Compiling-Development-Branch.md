@@ -1,16 +1,19 @@
-Some users may wish to take advantage of the latest changes to Amiberry by compiling the latest development branch for testing new features. This brief guide will enable to do this through limited command line or SSH access. 
+Some users may wish to take advantage of the latest changes to Amiberry by compiling the latest development branch for testing new features. This brief guide will enable to do this as a one-time event through limited command line or SSH access. 
 
 **Disclaimer:** As the name suggests, the Development branch is in constant update, and as such is not a 'stable' release version. If you are uncomfortable with this process, or unable to revert your install to a previous working state, please do not attempt to install the development version, as this may contain bugs or issues which have yet to be resolved..
 
 # Overview
 
-The following steps will need to be performed 
+The following steps will need to be performed:
 
-1. - Install the necessary dependencies for building Amiberry
-2. - Create a working directory for Amiberry 'dev' branch on your machine
-3. - Clone the GitHub repo to your working directory
-4. - Compile the source
-5. - Copy the compiled executable to your Amiberry install location.
+1. Install the necessary dependencies for building Amiberry
+2. Create a working directory for Amiberry 'dev' branch on your machine
+3. Download the GitHub repo to your working directory
+4. Compile the source
+5. Copy the compiled executable to your Amiberry install location.
+
+This does not create a local Git repository for Amiberry, and so this guide should not be used if you are looking to contribute to emulator development.
+
 
 ## Dependency Install
 
@@ -29,9 +32,53 @@ sudo apt-get install libmpeg2-4-dev
 
 ## Working Directory Setup
 
-## Cloning Amiberry 
+It is ideal to create a working folder for Amiberry from your home location;
+
+```
+cd ~
+mkdir amiberry
+cd amiberry
+```
+
+## Download Amiberry 
+
+The following lines will download the Amiberry source, unpack and remove the source archive:
+
+```
+cd ~/amiberry/
+sudo wget https://github.com/midwan/amiberry/archive/dev.zip
+sudo unzip dev.zip
+sudo rm dev.zip
+```
 
 ## Compiling the Source
 
-## Moving the Executable
+The following commands will then navigate to the unpacked Amiberry location and compile the executeable:
+```
+cd ~/amiberry/amiberry-dev
+sudo make -j 2
+```
 
+**Note:** Amiberry will select the target executeable for your specific machine, and therefore you should take note of the named file which is created from the compile. For example:  `amiberry-rpi3-sdl1` will be created by-default when compiling for the Raspberry Pi 3 with no alternative target specified.
+
+
+## Moving the Executable and Data Files
+
+You will need to move the contents of the directory (excluding the `src` folder) to your desired install location.
+
+Files within `whdboot` and `data` may have been changed, and although in many cases a simple executable swap will be fine, it is also possible that there are requirements in these folders which will need moving/updating.
+
+To simply update the executable for a Raspberry Pi 3 on the RetroPie distribution, you can perform the following operations:
+
+```
+cd ~/amiberry/amiberry-dev
+sudo rm /opt/retropie/emulators/amiberry/amiberry
+sudo cp amiberry-rpi3-dev /opt/retropie/emulators/amiberry/amiberry
+```
+
+You may also wish to remove the development folder once you have completed this process:
+
+```
+cd ~/amiberry/
+sudo rm -R amiberry-dev
+```
