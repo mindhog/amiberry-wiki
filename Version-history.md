@@ -1,3 +1,26 @@
+### v2.21
+* Added 32-bit surface support
+* Correct command line parameter argument check
+* Added support for Odroid-C1 target in the Makefile
+* Renamed SDL2-only targets in the Makefile for simplicity (Pine64 and Vero4K)
+* Fixed CPU arch flags for Odroid C1 target
+* Fixed #207 and #244: Property sanitize retroarch filename
+* Controller fixes, including fixes for DragonRise USB and inverted Axis support in retroarch.cfg files
+* Fixed WHDLoad booter when setting 68000 mode
+* WHDLoad booter updates: create symlink for Cloanto's rom.key if available, fixed missing "compatible CPU" option
+* Fixed lowres_set bug
+* Support standalone (single button) retroarch hotkeys for Quit/Menu/Reset (#327)
+* Fixed incorrect display of Status LEDs when using 32-bit P96 modes
+
+### v2.20 beta
+* WHDLoad booter code fixes and cleanup
+* Fixed issues with XML data collection
+* Fixed compiler warnings
+* Improved setting of WHDLoad default controls and added logging
+* Fixed XU4 target binary name (should not be -dev)
+* Fixed P96 modes would crash on XU4
+* Reverted last JIT improvements since they introduced a bug (segfault under certain conditions)
+
 ### v2.19
 * Added Line Doubling in the WHDLoad Autoboot options (use LINE_DOUBLING=TRUE) and improved symlinking of kickstart files
 * Fixed bug where P96 screens would always be calculated at 60Hz, instead of syncing to the monitor's refresh rate
