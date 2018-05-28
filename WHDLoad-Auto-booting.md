@@ -1,5 +1,7 @@
 The WHDLoad AutoBooter is designed to allow games/demos installed via the WHDLoad system (www.whdload.de) to be loaded by Amiberry in a single-file format (e.g. a .ZIP or .LHA archive). The file should be specified from command line with the option `-autowhdload=<file>`
 
+<br><br>
+
 **Requirements:**
 The following archive should exist: (provided with Amiberry) 
 - `whdboot/boot-data.zip`  must contain the Amiga WHDLoad Booter program.
@@ -21,6 +23,7 @@ The WHDLoad booter uses an A1200 Kickstart 3.1 rom and will search for availabil
 
 Where a game requires a slower CPU (e.g. 68000) the A600HD Kickstart 2.05 rom will be searched for and used if available, otherwise the system will revert to a 68020 ECS setup.
 
+<br><br>
 **A note on WHDLoad Kickstart files**
 
 Some WHDLoad games require Kickstart files to be made available in `Devs:Kickstarts\`. These files should either be manually copied `save-data/Kickstarts`, or otherwise Amiberry will attempt to make 'symlinks'to these files if they are already available in the Kickstart paths location. 
@@ -33,7 +36,9 @@ Should you wish to create actual copies of these in `Devs/Kickstarts`, the renam
 * Kickstart v1.3 rev 34.5 (1987)(Commodore)(A500-A1000-A2000-CDTV) - named: kick34005.A500
 * Kickstart v3.1 rev 40.68 (1993)(Commodore)(A1200).rom - named: kick40068.A1200
 
+The full list of compatibile / symlinked Kickstart files is detailed in the [Kickstart ROMS (BIOS)](https://github.com/midwan/amiberry/wiki/Kickstart-ROMs-(BIOS)) section of this Wiki.
 
+<br><br>
 **Game Specific Settings**
 
 The preferences from an individual game can be loaded in one of two ways; 
