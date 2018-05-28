@@ -49,7 +49,10 @@ Be sure to check the related areas of the Wiki for more information:  [Kickstart
 <img src="http://www.ultimateamiga.co.uk/HostedProjects/RetroPieAmiga/guide/Pi_BIOS_folder2.png" width="600px">
 
 _Example BIOS folder loaded with Kickstart ROMs, from OSX_
+
 <br>
+<br>
+
 Due to existing copyright on the Amiga Kickstart files we cannot provide a download link for this. However, Google is your friend. Please note that I have also been advised that the sold Amiga Forever kickstart files are encrypted and will not work with Amiberry unless the key file is also used.
 
 Some games also require certain kickstart roms (Kickstart 1.3 and Kickstart 3.1 in particular) to be copied to the DEVS: section of the booting drive.
