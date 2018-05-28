@@ -1,3 +1,11 @@
+###  The Guide...
+* [Step 1: Installing Amiberry](https://github.com/midwan/amiberry/wiki/Using-Amiberry-WHDBooter-with-RetroPie-(Step-1))
+* [Step 2: Install Kickstart Roms (aka Amiga BIOS files) files ](https://github.com/midwan/amiberry/wiki/Using-Amiberry-WHDBooter-with-RetroPie-(Step-2))
+* [Step 3: Install game data files](https://github.com/midwan/amiberry/wiki/Using-Amiberry-WHDBooter-with-RetroPie-(Step-3))
+* [Step 4: Tips and Trick on Running](https://github.com/midwan/amiberry/wiki/Using-Amiberry-WHDBooter-with-RetroPie-(Step-4))
+* [Step 5: Feedback and Improvements](https://github.com/midwan/amiberry/wiki/Using-Amiberry-WHDBooter-with-RetroPie-(Step-5))
+<br>
+
 ### Step 5: Feedback and Improvements
 
 With games up-and-running, the project can only improve with your feedback, and by giving the right feedback, we can improve the playing experience for everyone involved.
@@ -8,7 +16,7 @@ With games up-and-running, the project can only improve with your feedback, and 
 You will notice that the default screen size setting might not be the optimal (200px tall)... it would be great if every Amiga game used the same screen size, but they dont, and some will have too much 'black border' if the setting is too big, and some will get cropped if the setting is too low.
 
 Thankfully, Amiberry's WHDLoad booter is designed to read from a list of games, inside an XML file, that can overwrite the default values. An online database for settings, which is used to produce the XML files is located here:
-https://whdload.rasterbar.xyz
+**[https://whdload.rasterbar.xyz](https://whdload.rasterbar.xyz)**
 
 
 So if you identify a bunch of games that need 256 pixel screens, just contribute the preferred settings to the online database. This will then be used to populate future XML files for use with Amiberry.
