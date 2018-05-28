@@ -26,13 +26,13 @@ For maximum compatibilty, the following files are searched for:
 		<td width="300px"><b>Common Name</b><br></td>
 	</thead>
 	<tbody>
-<tr><td>kick33180.A500</td> <td>/opt/retropie/emulators/amiberry/kickstarts/Kickstart v1.2 rev 33.180 (1986)(Commodore)(A500-A1000-A2000).rom</td></tr>
-<tr><td>kick34005.A500</td> <td>/opt/retropie/emulators/amiberry/kickstarts/Kickstart v1.3 rev 34.5 (1987)(Commodore)(A500-A1000-A2000-CDTV).rom</td></tr>
-<tr><td>kick37175.A500</td>  <td>/opt/retropie/emulators/amiberry/kickstarts/Kickstart v2.04 rev 37.175 (1991)(Commodore)(A500+).rom</td></tr>
-<tr><td>kick39106.A1200</td>  <td>/opt/retropie/emulators/amiberry/kickstarts/Kickstart v3.0 rev 39.106 (1992)(Commodore)(A1200)[!].rom</td></tr>
-<tr><td>kick40063.A600</td>  <td>/opt/retropie/emulators/amiberry/kickstarts/Kickstart v3.1 rev 40.63 (1993)(Commodore)(A500-A600-A2000)[!].rom</td></tr>
-<tr><td>kick40068.A1200</td>  <td>/opt/retropie/emulators/amiberry/kickstarts/Kickstart v3.1 rev 40.68 (1993)(Commodore)(A1200).rom</td></tr>
-<tr><td>kick40068.A4000</td> <td>/opt/retropie/emulators/amiberry/kickstarts/Kickstart v3.1 rev 40.68 (1993)(Commodore)(A4000).rom</td></tr>
+<tr><td>kick33180.A500</td> <td>Kickstart v1.2 rev 33.180 (1986)(Commodore)(A500-A1000-A2000).rom</td></tr>
+<tr><td>kick34005.A500</td> <td>Kickstart v1.3 rev 34.5 (1987)(Commodore)(A500-A1000-A2000-CDTV).rom</td></tr>
+<tr><td>kick37175.A500</td>  <td>Kickstart v2.04 rev 37.175 (1991)(Commodore)(A500+).rom</td></tr>
+<tr><td>kick39106.A1200</td>  <td>Kickstart v3.0 rev 39.106 (1992)(Commodore)(A1200)[!].rom</td></tr>
+<tr><td>kick40063.A600</td>  <td>Kickstart v3.1 rev 40.63 (1993)(Commodore)(A500-A600-A2000)[!].rom</td></tr>
+<tr><td>kick40068.A1200</td>  <td>Kickstart v3.1 rev 40.68 (1993)(Commodore)(A1200).rom</td></tr>
+<tr><td>kick40068.A4000</td> <td>Kickstart v3.1 rev 40.68 (1993)(Commodore)(A4000).rom</td></tr>
 	</font></tbody>
 </table>
 
