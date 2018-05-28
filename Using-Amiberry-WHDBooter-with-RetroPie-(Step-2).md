@@ -1,4 +1,5 @@
-### Step 2: Install Kickstart Roms (aka Amiga BIOS files) files - these are essential
+### Step 2: Install Kickstart Roms (aka Amiga BIOS files) files 
+##These files are essential
 
 Firstly you must obtain and install a copy of the Amiga Kickstart Rom 3.1 (A1200 version) , which is the required amiga 'BIOS" (this is the more correct definition for 'rom' and should not be confused with game-data we will cover below.) This should be copied to:
 
@@ -51,6 +52,6 @@ If you encounter problems with Kickstart roms, such as 'red screen', you should 
 <br>
 <img src="http://www.ultimateamiga.co.uk/HostedProjects/RetroPieAmiga/guide/Amiberry_Menu01_Paths_Update2.png" width="600px">
 
-<br> 
+<br> <br> 
 
 Be sure to check the related areas of the Wiki for more information:  [Kickstart ROMs (BIOS)](https://github.com/midwan/amiberry/wiki/Kickstart-ROMs-(BIOS)) and the general [WHDLoad Auto Booter](https://github.com/midwan/amiberry/wiki/WHDLoad-Auto-booting) page.
