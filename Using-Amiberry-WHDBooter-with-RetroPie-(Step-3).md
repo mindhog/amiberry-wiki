@@ -1,4 +1,4 @@
-### Step 2: Install game data files
+### Step 3: Install game data files
 
 
 Files supported by the Amiberry WHDLoad booter are the 'pre-installed' WHDLoad games. The most common of these are those which are distributed as "Retroplay's WHD Games"
