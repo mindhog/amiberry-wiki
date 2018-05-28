@@ -40,3 +40,5 @@ Firstly you must obtain and install a copy of the Amiga Kickstart Rom 3.1 (A1200
   `/home/pi/RetroPie/BIOS/`
 
 You can use your usual method to transfer files for this, with the BIOS folder being available via FTP/SMB etc
+
+Be sure to check the related areas of the Wiki for more information:  [Kickstart ROMs (BIOS)](https://github.com/midwan/amiberry/wiki/Kickstart-ROMs-(BIOS)) and 
