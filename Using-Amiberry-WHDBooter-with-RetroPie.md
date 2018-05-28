@@ -48,7 +48,7 @@ Be sure to check the related areas of the Wiki for more information:  [Kickstart
 <img src="http://www.ultimateamiga.co.uk/HostedProjects/RetroPieAmiga/guide/Pi_BIOS_folder2.png" width="600px">
 
 _Example BIOS folder loaded with Kickstart ROMs, from OSX_
-
+<br>
 Due to existing copyright on the Amiga Kickstart files we cannot provide a download link for this. However, Google is your friend. Please note that I have also been advised that the sold Amiga Forever kickstart files are encrypted and will not work with Amiberry unless the key file is also used.
 
 Some games also require certain kickstart roms (Kickstart 1.3 and Kickstart 3.1 in particular) to be copied to the DEVS: section of the booting drive.
@@ -57,10 +57,12 @@ Some games also require certain kickstart roms (Kickstart 1.3 and Kickstart 3.1 
 
   `/opt/retropie/configs/amiga/amiberry/whdboot/save-data/Kickstarts/`
 
+<br>
+
 The following links will be automatically created where possible. It is recommended you use this list as the 'base' requirement for Kickstart files.
 
 For maximum compatibilty, the following files are searched for:
-
+<br>
 <table class="table table-striped table-bordered">
 	<tbody>
 		<td width="10"><b>Symlink Name </b><br></td>
@@ -71,6 +73,7 @@ For maximum compatibilty, the following files are searched for:
 	</font></tbody>
 </table>
 
-An example of successfully symlinked files, shown from command line is below:
-
+<br>
 <img src="http://www.ultimateamiga.co.uk/HostedProjects/RetroPieAmiga/guide/Pi_BIOS_folder2.png" width="600px">
+
+_An example of successfully symlinked files, shown from command line._
