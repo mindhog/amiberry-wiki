@@ -1,0 +1,25 @@
+### Step 2: Install game data files
+
+
+Files supported by the Amiberry WHDLoad booter are the 'pre-installed' WHDLoad games. The most common of these are those which are distributed as "Retroplay's WHD Games"
+
+You are going to need place your game files into the roms section of RetroPie. These should be in the 'LHA' format, which is essential an Amiga ZIP file.
+
+  `/home/pi/RetroPie/roms/`
+
+
+The .lha files here should be placed directly into:
+
+  `/home/pi/RetroPie/roms/amiga`
+
+<img src="http://www.ultimateamiga.co.uk/HostedProjects/RetroPieAmiga/guide/Pi_roms_amiga_folder2.png" width="600px">
+
+<br>
+
+### A word of Note:
+
+When copying across files directly onto memory cards, it is recommended to ensure the ownership permissions have been retained. RetroPie itself includes an option for this in it's own settings/config menus called "Restore Ownership of /pi/roms" or similar.
+
+You can do this manually from the command line with the following;
+
+  `sudo chown -hR pi:pi /home/pi/RetroPie`
