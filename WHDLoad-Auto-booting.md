@@ -1,7 +1,6 @@
 The WHDLoad AutoBooter is designed to allow games/demos installed via the WHDLoad system (www.whdload.de) to be loaded by Amiberry in a single-file format (e.g. a .ZIP or .LHA archive). The file should be specified from command line with the option `-autowhdload=<file>`
 
-<br><br>
-
+<br>
 **Requirements:**
 The following archive should exist: (provided with Amiberry) 
 - `whdboot/boot-data.zip`  must contain the Amiga WHDLoad Booter program.
@@ -71,6 +70,7 @@ This layout is also used in the `<hardware>` tag within the XML file. The XML fi
 
 When loading a game, if an equivalent .uae config  file for the game is found in the Configurations Path, this (and only this) will be used for the game's individual preferences. This allows the user to create bespoke configurations for individual games, which will not be erased when updating the XML/Database files.
 
+<br><br>
 **Host Specific Settings**
 
 In the file `whdboot/hostprefs.conf` you can specify a number of options to be used as the defaults when running a game in this way. These relate to general Amiberry settings. These are generally used to decide what controller or non-game specific settings you would like applied to the game on loading. Examples are given (although commented out) in the provided file.
