@@ -43,6 +43,13 @@ For maximum compatibilty, the following files are searched for:
 </table>
 
 <br>
-<img src="http://www.ultimateamiga.co.uk/HostedProjects/RetroPieAmiga/guide/Pi_BIOS_folder2.png" width="600px">
+<img src="http://www.ultimateamiga.co.uk/HostedProjects/RetroPieAmiga/guide/Pi_kickstarts_sylinked.png" width="600px">
 
 _An example of successfully symlinked files, shown from command line._
+
+<br>
+
+If you encounter problems with Kickstart roms, such as 'red screen', you should ensure your 'System ROMS' folder path in Amiberry is set to the correct location, as shown in the following picture, and follow the setting of this by clicking the 'Scan' button.
+
+<br>
+<img src="http://www.ultimateamiga.co.uk/HostedProjects/RetroPieAmiga/guide/Amiberry_Menu01_Paths_Update2.png" width="600px">
