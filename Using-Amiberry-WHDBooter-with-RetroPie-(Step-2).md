@@ -1,12 +1,15 @@
 ### Step 2: Install Kickstart Roms (aka Amiga BIOS files) files 
 #### These files are essential
 
-Firstly you must obtain and install a copy of the Amiga Kickstart Rom 3.1 (A1200 version) , which is the required amiga 'BIOS" (this is the more correct definition for 'rom' and should not be confused with game-data we will cover below.) This should be copied to:
+Firstly you must obtain and install a copy of the **Amiga Kickstart Rom 3.1 (A1200 version)**, which is the required amiga 'BIOS" (this is the more correct definition for 'rom' and should not be confused with game-data we will cover below.) This should be copied to:
 
   `/home/pi/RetroPie/BIOS/`
 
-You can use your usual method to transfer files for this, with the BIOS folder being available via FTP/SMB etc
-<Br>
+You can use your usual method to transfer files for this, with the BIOS folder being available via FTP/SMB etc.
+
+**Be aware tha A600 or A4000 or other Kickstart 3.1 Roms will not work!**
+
+<Br><Br>
 
 <img src="http://www.ultimateamiga.co.uk/HostedProjects/RetroPieAmiga/guide/Pi_BIOS_folder2.png" width="600px">
 
