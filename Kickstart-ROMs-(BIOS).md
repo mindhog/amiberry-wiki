@@ -22,7 +22,7 @@ For maximum compatibilty, the following files are searched for:
 <table class="table table-striped table-bordered">
 	<tbody>
 		<td width="10"><b>Symlink Name </b><br></td>
-		<td width="300px"><b>Common Name</b><br></td>
+		<td width="500px"><b>Common Name</b><br></td>
 
 <tr><td>kick33180.A500</td> <td>Kickstart v1.2 rev 33.180 (1986)(Commodore)(A500-A1000-A2000).rom</td></tr>
 <tr><td>kick34005.A500</td> <td>Kickstart v1.3 rev 34.5 (1987)(Commodore)(A500-A1000-A2000-CDTV).rom</td></tr>
