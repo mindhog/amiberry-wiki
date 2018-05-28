@@ -11,7 +11,8 @@ FileName
 * Kickstart v3.1 rev 40.60 (1993)(Commodore)(CD32).rom 	 	 	1e62d4a5
 * CD32 Extended-ROM rev 40.60 (1993)(Commodore)(CD32).rom 	 	87746be2
 
-
+<br>
+<br>
 
 ## Kickstart files for the WHDLoad AutoBooter
 
