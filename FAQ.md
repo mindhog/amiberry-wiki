@@ -10,3 +10,7 @@
 **Q:** My game runs too fast, what can I do?
 
 **A:** Run the Whdload versions and Switch on “wait for blitter” and this should fix the speed issue on many games.
+
+**Q:** I've got a question about the WHDLoad booter...
+
+**A:** Please refer to the specific FAQ for this: [WHDLoad Booter F.A.Q](https://github.com/midwan/amiberry/wiki/WHDLoad-Booter-(WHDBooter)-F.A.Q.)
