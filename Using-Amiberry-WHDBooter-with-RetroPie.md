@@ -1,5 +1,14 @@
 # A Gudie to using the Amiberry WHDLoad Booter with RetroPie
 
+Many of us already enjoy playing RetroGames via the Raspberry Pi, and this has led us to want to improve the experience. 
+
+Any shared game system like RetroPie needs that "one click to play" experience, that the Console generation crave, and this is an attempt to bring that to RetroPie .... We would like to remove the need to create game-specific/individual configs (.uae files) for every game, whilst the commonplace 'ADF' (Amiga Disk File) also results in original game bugs, diskswapping and limited improvement, where instead WHDLoad offers a better 'all in' experience. 
+
+Through clever use of a simple loader, internal Amiberry trickery and games in the WHDLoad installed format, we have put together a method for running WHDLoad installed amiga games directly from the RetroPie menu.
+
+This guide is provided as a step-by-step guide to using the Amiberry WHDLoad Booter Solution with RetroPie in an attempt to achieve this.
+
+
 ##  Installation and Setup Guide
 How It Works:
 
