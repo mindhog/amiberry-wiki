@@ -4,7 +4,7 @@ The WHDLoad AutoBooter is a program that has been created for 'seeking out' a WH
 
 <Br>
 
-####Setting host-specific settings (e.g. default controller choice)
+#### Setting host-specific settings (e.g. default controller choice)
 The 'hostprefs' file is a text file from which default settings for the WHDload booted will be loaded. On RetroPie this is located in the following location:
 
   `/opt/retropie/configs/amiga/amiberry/whdboot/hostprefs.conf`
@@ -31,7 +31,7 @@ If there are options available (e.g. trainers) but they are not under the "WHDLo
 
 <Br>
 
-####Trouble-shooting
+#### Trouble-shooting
 
 If you run into trouble at this point (games not appearing to load), and if you are using an uncompresseed, manually installed WHDBooter, you can try removing / deleting the following file:
 
