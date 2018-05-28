@@ -1,7 +1,9 @@
 The WHDLoad AutoBooter is designed to allow games/demos installed via the WHDLoad system (www.whdload.de) to be loaded by Amiberry in a single-file format (e.g. a .ZIP or .LHA archive). The file should be specified from command line with the option `-autowhdload=<file>`
 
 <br>
-**Requirements:**
+
+**Requirements:
+
 The following archive should exist: (provided with Amiberry) 
 - `whdboot/boot-data.zip`  must contain the Amiga WHDLoad Booter program.
 
