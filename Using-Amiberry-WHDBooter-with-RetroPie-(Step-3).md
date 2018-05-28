@@ -13,6 +13,7 @@ The .lha files here should be placed directly into:
   `/home/pi/RetroPie/roms/amiga`
 
 <img src="http://www.ultimateamiga.co.uk/HostedProjects/RetroPieAmiga/guide/Pi_roms_amiga_folder2.png" width="600px">
+
 _An example of LHA games installed on RetroPie, via OSX_
 
 
