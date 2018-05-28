@@ -23,7 +23,6 @@ You will require RetroPie for this project. For alternative distributions, paths
 Since you must use Amiberry for this project, you can do this simply from updating your RetroPie scripts and installing Amiberry as as additional package *from source* and set it as your default Amiga emulator, and you can then skip the rest of this step. This is shown in the pictures below.
 
 <table>
-
 <tr>
 <td><img src="http://ultimateamiga.co.uk/HostedProjects/RetroPieAmiga/guide/RetroPie_1.png" width="400px"></img></td>
 <td><img src="http://ultimateamiga.co.uk/HostedProjects/RetroPieAmiga/guide/RetroPie_2.png" width="400px"></img></td>
@@ -32,5 +31,12 @@ Since you must use Amiberry for this project, you can do this simply from updati
 <td><img src="http://ultimateamiga.co.uk/HostedProjects/RetroPieAmiga/guide/RetroPie_3.png" width="400px"></img></td>
 <td><img src="http://ultimateamiga.co.uk/HostedProjects/RetroPieAmiga/guide/RetroPie_4.png" width="400px"></img></td>
 </tr>
-
 </table>
+
+### Step 2: Install Kickstart Roms (aka Amiga BIOS files) files - these are essential
+
+Firstly you must obtain and install a copy of the Amiga Kickstart Rom 3.1 (A1200 version) , which is the required amiga 'BIOS" (this is the more correct definition for 'rom' and should not be confused with game-data we will cover below.) This should be copied to:
+
+  `/home/pi/RetroPie/BIOS/`
+
+You can use your usual method to transfer files for this, with the BIOS folder being available via FTP/SMB etc
