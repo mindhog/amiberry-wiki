@@ -2,7 +2,7 @@ The WHDLoad AutoBooter is designed to allow games/demos installed via the WHDLoa
 
 <br>
 
-### Requirements:
+### Emulator Requirements
 
 The following archive should exist: (provided with Amiberry) 
 - `whdboot/boot-data.zip`  must contain the Amiga WHDLoad Booter program.
