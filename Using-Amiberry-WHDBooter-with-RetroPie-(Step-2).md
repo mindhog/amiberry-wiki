@@ -7,9 +7,7 @@ Firstly you must obtain and install a copy of the Amiga Kickstart Rom 3.1 (A1200
   `/home/pi/RetroPie/BIOS/`
 
 You can use your usual method to transfer files for this, with the BIOS folder being available via FTP/SMB etc
-
-Be sure to check the related areas of the Wiki for more information:  [Kickstart ROMs (BIOS)](https://github.com/midwan/amiberry/wiki/Kickstart-ROMs-(BIOS)) and the general [WHDLoad Auto Booter](https://github.com/midwan/amiberry/wiki/WHDLoad-Auto-booting) page.
-
+<Br>
 
 <img src="http://www.ultimateamiga.co.uk/HostedProjects/RetroPieAmiga/guide/Pi_BIOS_folder2.png" width="600px">
 
@@ -47,9 +45,14 @@ For maximum compatibilty, the following files are searched for:
 
 _An example of successfully symlinked files, shown from command line._
 
+
 <br>
 
 If you encounter problems with Kickstart roms, such as 'red screen', you should ensure your 'System ROMS' folder path in Amiberry is set to the correct location, as shown in the following picture, and follow the setting of this by clicking the 'Scan' button.
 
 <br>
 <img src="http://www.ultimateamiga.co.uk/HostedProjects/RetroPieAmiga/guide/Amiberry_Menu01_Paths_Update2.png" width="600px">
+
+<br> 
+
+Be sure to check the related areas of the Wiki for more information:  [Kickstart ROMs (BIOS)](https://github.com/midwan/amiberry/wiki/Kickstart-ROMs-(BIOS)) and the general [WHDLoad Auto Booter](https://github.com/midwan/amiberry/wiki/WHDLoad-Auto-booting) page.
