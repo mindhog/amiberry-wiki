@@ -1,3 +1,8 @@
+### v2.22 beta (`dev`)
+* Fixed #330: On-Screen LEDs would not show correctly in HighRes modes
+* Updated On-Screen LEDs from latest WinUAE sources
+* Updated Blitter functions from latest WinUAE sources, fixed #326
+
 ### v2.21
 * Added 32-bit surface support
 * Correct command line parameter argument check
