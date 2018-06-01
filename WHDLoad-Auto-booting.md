@@ -66,6 +66,7 @@ If available, the `.whd` file will act as the source for hardware settings, and 
 ;CPU_COMPATIBLE=TRUE
 ;SCREEN_HEIGHT=216
 ;SCREEN_Y_OFFSET=10
+;LINE_DOUBLING=TRUE
 ;NTSC=TRUE
 ;SPRITES=NONE/PLAYFIELD/SPRITES/FULL
 ;FAST_RAM=1/2/4/8
