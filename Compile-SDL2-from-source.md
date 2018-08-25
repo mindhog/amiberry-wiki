@@ -16,11 +16,11 @@ If you want to run the SDL2 version on the Raspberry Pi, you currently need to c
 
 `cd ~`
 
-`wget https://www.libsdl.org/release/SDL2-2.0.7.tar.gz`
+`wget https://www.libsdl.org/release/SDL2-2.0.8.tar.gz`
 
-`tar zxvf SDL2-2.0.7.tar.gz`
+`tar zxvf SDL2-2.0.8.tar.gz`
 
-`cd SDL2-2.0.7`
+`cd SDL2-2.0.8`
 
 `./configure --disable-video-rpi --enable-video-kmsdrm; make -j $(nproc --all); sudo make install`
 
