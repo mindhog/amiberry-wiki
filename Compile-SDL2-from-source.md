@@ -29,11 +29,11 @@ If you want to run the SDL2 version on the Raspberry Pi, you currently need to c
 
 `cd ~`
 
-`wget https://www.libsdl.org/projects/SDL_image/release/SDL2_image-2.0.2.tar.gz`
+`wget https://www.libsdl.org/projects/SDL_image/release/SDL2_image-2.0.3.tar.gz`
 
-`tar zxvf SDL2_image-2.0.2.tar.gz`
+`tar zxvf SDL2_image-2.0.3.tar.gz`
 
-`cd SDL2_image-2.0.2 && mkdir build && cd build`
+`cd SDL2_image-2.0.3 && mkdir build && cd build`
 
 `../configure`
 
