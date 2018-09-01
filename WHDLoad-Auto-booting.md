@@ -52,6 +52,8 @@ The preferences from an individual game can be loaded in one of two ways;
 - From the `whdload_db.xml` file
 - From a file named equivalent to the selected file, with the extension changed to `.whd` e.g. `Infection_v1.0.whd` would accompany booting of the file `Infection_v1.0.lha`
 
+The `.whd` file should be placed in the same location as the `whdload_db.xml` file.
+
 If available, the `.whd` file will act as the source for hardware settings, and will take priority over the XML settings. However, this is not stored in the standard .uae file format and is instead specified using the following format;
 
 ```
