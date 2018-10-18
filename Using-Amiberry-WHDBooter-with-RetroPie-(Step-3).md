@@ -11,7 +11,7 @@
 
 Files supported by the Amiberry WHDLoad booter are the 'pre-installed' WHDLoad games. The most common of these are those which are distributed as "Retroplay's WHD Games"
 
-You are going to need place your game files into the roms section of RetroPie. These should be in the 'LHA' format, which is essential an Amiga ZIP file.
+You are going to need place your game files into the roms section of RetroPie. These should be in the 'LHA' format, which is an Amiga compression format.
 
   `/home/pi/RetroPie/roms/`
 
