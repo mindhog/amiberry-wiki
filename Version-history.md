@@ -1,4 +1,12 @@
-### v2.22 beta (`dev`)
+### v2.24 beta2
+* Fixed #374: Added support for the new Kickstart ROM 3.1.4 (A1200)
+* Fixed #372: incorrect color rendering in 64-color screens after v2.19
+* Improved mouse handling under Windowed (X11) mode
+* Fixed #353: HAM mode would not render colors correctly
+* Fixed #314: Md5sum crashes or exits with JIT enabled
+* Re-implemented ROXR support for JIT, after bugfixes
+* Added OrangePi PC target in Makefile
+* Fixed #351: Create Hardfile didn't work as expected
 * Fixed #330: On-Screen LEDs would not show correctly in HighRes modes
 * Updated On-Screen LEDs from latest WinUAE sources
 * Updated Blitter functions from latest WinUAE sources, fixed #326
