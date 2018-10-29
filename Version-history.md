@@ -1,4 +1,5 @@
-### v2.24 beta2
+### v2.24 beta3
+* Fixed #375: WHDBooter no longer worked with A1200 configs after new Quickstart models
 * Fixed #374: Added support for the new Kickstart ROM 3.1.4 (A1200)
 * Fixed #372: incorrect color rendering in 64-color screens after v2.19
 * Improved mouse handling under Windowed (X11) mode
