@@ -1,6 +1,6 @@
-If you want to run the SDL2 version on the Raspberry Pi, you currently need to compile SDL2 from source in order to get support for launching full screen applications from the console. The version bundled with Stretch is not compiled with support for the "kmsdrm" backend, so it only works under X11.
+If you want to run the SDL2 version on the Raspberry Pi, you currently need to compile SDL2 from source in order to get support for launching full screen applications from the console. Unfortunately, the version bundled with Stretch is not compiled with support for the "kmsdrm" backend, so it only works under X11 (which may be fine for you, but keep in mind that you'll have lower performance).
 
-**Important note:** It's recommended that you use the "**fkms**" video driver on the RPI, to be able to use both the "**KMSDRM**" backend and "**Dispmanx**" at the same time. If you're still using the Legacy driver, it's probably better to stick to the **SDL1 + Dispmanx** version. If you have the **full KMS** Driver activated instead, then you cannot use any **Dispmanx** target since that is disabled with that video driver automatically.
+**Important note:** It's recommended that you use the "**fkms**" video driver on the RPI, to be able to use both the "**KMSDRM**" backend and "**Dispmanx**" at the same time. If you're still using the Legacy driver, it's probably better to stick to the **SDL1 + Dispmanx** version. If you have the **full KMS** Driver activated instead, then you cannot use any **Dispmanx** target since that is disabled with that video driver automatically. Currently, the best-performing version on the RPI, is using the DispmanX back-end (either with SDL1 or SDL2).
 
 ### Follow these steps to download, compile and install SDL2 from source:
 
@@ -16,11 +16,11 @@ If you want to run the SDL2 version on the Raspberry Pi, you currently need to c
 
 `cd ~`
 
-`wget https://www.libsdl.org/release/SDL2-2.0.8.tar.gz`
+`wget https://www.libsdl.org/release/SDL2-2.0.9.tar.gz`
 
-`tar zxvf SDL2-2.0.8.tar.gz`
+`tar zxvf SDL2-2.0.9.tar.gz`
 
-`cd SDL2-2.0.8`
+`cd SDL2-2.0.9`
 
 `./configure --disable-video-rpi --enable-video-kmsdrm; make -j $(nproc --all); sudo make install`
 
@@ -29,17 +29,13 @@ If you want to run the SDL2 version on the Raspberry Pi, you currently need to c
 
 `cd ~`
 
-`wget https://www.libsdl.org/projects/SDL_image/release/SDL2_image-2.0.3.tar.gz`
+`wget https://www.libsdl.org/projects/SDL_image/release/SDL2_image-2.0.4.tar.gz`
 
-`tar zxvf SDL2_image-2.0.3.tar.gz`
+`tar zxvf SDL2_image-2.0.4.tar.gz`
 
-`cd SDL2_image-2.0.3 && mkdir build && cd build`
+`cd SDL2_image-2.0.4 && mkdir build && cd build`
 
-`../configure`
-
-`make -j $(nproc --all)`
-
-`sudo make install`
+`../configure; make -j $(nproc --all); sudo make install`
 
 
 ### ...and SDL2_ttf:
@@ -52,8 +48,4 @@ If you want to run the SDL2 version on the Raspberry Pi, you currently need to c
 
 `cd SDL2_ttf-2.0.14 && mkdir build && cd build`
 
-`../configure`
-
-`make -j $(nproc --all)`
-
-`sudo make install`
+`../configure; make -j $(nproc --all); sudo make install`
