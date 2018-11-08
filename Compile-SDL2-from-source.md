@@ -38,7 +38,7 @@ Currently, the best-performing version on the RPI, is one using the DispmanX bac
 
 `cd SDL2_image-2.0.4`
 
-`../configure; make -j $(nproc); sudo make install-strip`
+`./configure; make -j $(nproc); sudo make install-strip`
 
 
 ### ...and SDL2_ttf:
@@ -51,4 +51,4 @@ Currently, the best-performing version on the RPI, is one using the DispmanX bac
 
 `cd SDL2_ttf-2.0.14`
 
-`../configure; make -j $(nproc); sudo make install-strip`
+`./configure; make -j $(nproc); sudo make install-strip`
