@@ -26,9 +26,8 @@ Currently, the best-performing version on the RPI, is one using the DispmanX bac
 
 `cd SDL2-2.0.9`
 
-`./configure --disable-video-rpi --enable-video-kmsdrm; make -j $(nproc --all); sudo make install`
-
-
+`./configure --enable-video-kmsdrm --disable-video-opengl --disable-video-x11 --disable-video-rpi && make -j$(nproc) && make install DESTDIR=$(pwd)/dest && find dest \( -name '*.a' -o -name '*.la' \) -delete && find dest -name '*.so*' -exec strip {} \; && sudo cp -a dest/usr/local /usr
+`
 ### Next, we need SDL2_image:
 
 `cd ~`
@@ -37,9 +36,9 @@ Currently, the best-performing version on the RPI, is one using the DispmanX bac
 
 `tar zxvf SDL2_image-2.0.4.tar.gz`
 
-`cd SDL2_image-2.0.4 && mkdir build && cd build`
+`cd SDL2_image-2.0.4`
 
-`../configure; make -j $(nproc --all); sudo make install`
+`../configure; make -j $(nproc); sudo make install-strip`
 
 
 ### ...and SDL2_ttf:
@@ -50,6 +49,6 @@ Currently, the best-performing version on the RPI, is one using the DispmanX bac
 
 `tar zxvf SDL2_ttf-2.0.14.tar.gz`
 
-`cd SDL2_ttf-2.0.14 && mkdir build && cd build`
+`cd SDL2_ttf-2.0.14`
 
-`../configure; make -j $(nproc --all); sudo make install`
+`../configure; make -j $(nproc); sudo make install-strip`
