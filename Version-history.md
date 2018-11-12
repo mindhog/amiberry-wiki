@@ -1,4 +1,9 @@
-### v2.24 beta3
+### v2.24 beta5
+* Added RockPro64 in Makefile targets
+* Fixed #376: Current version was many times slower than v2.19
+* Simplified Makefile further
+* Added support for Kickstart 3.1.4 (A3000)
+* Fixed #374: Fixed incorrect checksums for Walker 3.2 Kickstart ROM
 * Fixed #375: WHDBooter no longer worked with A1200 configs after new Quickstart models
 * Fixed #374: Added support for the new Kickstart ROM 3.1.4 (A1200)
 * Fixed #372: incorrect color rendering in 64-color screens after v2.19
