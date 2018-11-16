@@ -7,41 +7,38 @@ https://dl.armbian.com/tinkerboard/Debian_stretch_next.7z
 * It's also tested and works well with the ROTT (RetroPie On The Tinkerboard) image, which is based on TinkerOS:
 https://www.tinkerboarding.co.uk/forum/thread-522-page-15.html
 
-* Any kernel that supports the Mali GPU userspace drivers should work, check if you've got /dev/mali0.
+* Any kernel that supports the Mali GPU userspace drivers should work, check if you've got `/dev/mali0`.
 
-* You need 5v 3A power, or 5.25v 2.5A, probably best hooked directly to the 5v GPIO header on the tinkerboard. Also, it's highly recommended that you use some sort of active cooling, to avoid throttling down due to high temperatures. Do not try to overclock if you don't have extra power.
+* You need 5v 3A power, or 5.25v 2.5A, probably best hooked directly to the 5v GPIO header on the Tinker board. Also, it's highly recommended that you use some sort of active cooling, to avoid throttling down due to high temperatures. Do not try to overclock if you don't have extra power.
 
 ***
 
 ### Compiling
-* If you're using the ROTT image, you can use the built-in RetroPie option to install Amiberry and skip these steps.
+**Note:** If you're using the ROTT image, you can use the built-in RetroPie option to install Amiberry and skip these steps.
 * Download SDL2, SDL2_ttf and SDL2_image (latest version should work)
 * Download `libmali-rk-dev_1.6-1_armhf.deb` and `libmali-rk-midgard-t76x-r14p0-r0p0-wayland_1.6-1_armhf.deb` from https://github.com/rockchip-linux/rk-rootfs-build/tree/master/packages/armhf/libmali
 * Make sure that you have uncommented all the deb-src in `/etc/apt/sources.list`, then do a `apt-update` and `apt dist-upgrade` (and reboot)
-* Install build dependencies for SDL2 and Amiberry: 
-`apt build-dep libsdl2 libsdl2-ttf libsdl2-image` , `apt remove -y libsdl2* --purge` and `apt install libgbm-dev libxml2-dev libflac-dev libmpg123-dev libmpeg2-4-dev`
-* Install the libmali packages: 
+* Install build dependencies for SDL2: <br/>
+`apt build-dep libsdl2 libsdl2-ttf libsdl2-image`<br/>
+`apt remove -y libsdl2* --purge` <br/>
+* Install dependencies for Amiberry: <br/>
+`apt install libgbm-dev libxml2-dev libflac-dev libmpg123-dev libmpeg2-4-dev`
+* Install the libmali packages you downloaded earlier: <br/>
 `dpkg -i libmali-rk-dev_1.6-1_armhf.deb libmali-rk-midgard-t76x-r14p0-r0p0-wayland_1.6-1_armhf.deb`
-* Unpack SDL2* in /tmp to speed up compilation
-* Enter SDL2 source directory and compile it like this: 
-
+* Enter SDL2 source directory and compile it like this: <br/>
 `./configure --enable-video-kmsdrm --disable-video-opengl --disable-video-x11 && \`<br/>
 `make -j4 && \`<br/>
-`make install DESTDIR=$(pwd)/dest && \`<br/>
-`find dest \( -name '*.a' -o -name '*.la' \) -delete && \`<br/>
-`find dest -name '*.so*' -exec strip {} \; && \`<br/>
-`sudo cp -a dest/usr/local /usr`<br/>
+`sudo make install` <br/>
 
-* Do this for both SDL2_ttf and SDL2_image
+* Do this for both SDL2_ttf and SDL2_image <br/>
+`./configure && make -j4 && sudo make install` <br/>
 
-`./configure && make -j4 && make install-strip DESTDIR=$(pwd)/dest && \`<br/>
-`find dest \( -name '*.a' -o -name '*.la' \) -delete && \ `<br/>
-`sudo cp -a dest/usr/local /usr `<br/>
-
-
-* Clone this repo: `git clone https://github.com/midwan/amiberry`
-* Go in the amiberry directory: `cd amiberry`
-* Compile the Tinkerboard target: `make -j6 PLATFORM=tinker`
+* Clone this repo: <br/>
+`git clone https://github.com/midwan/amiberry` <br/>
+* Go in the amiberry directory: <br/>
+`cd amiberry` <br/>
+* Compile the Tinkerboard target: <br/>
+`make -j6 PLATFORM=tinker` <br/>
 * You'll find the executable in the same directory once compilation is finished
 
 ***
