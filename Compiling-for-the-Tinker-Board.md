@@ -16,9 +16,9 @@ https://www.tinkerboarding.co.uk/forum/thread-522-page-15.html
 ### Compiling
 * If you're using the ROTT image, you can use the built-in RetroPie option to install Amiberry and skip these steps.
 * Download SDL2, SDL2_ttf and SDL2_image (latest version should work)
-* Download libmali-rk-dev_1.6-1_armhf.deb and libmali-rk-midgard-t76x-r14p0-r0p0-wayland_1.6-1_armhf.deb from https://github.com/rockchip-linux/rk-rootfs-build/tree/master/packages/armhf/libmali
-* Make sure that you have uncommented all the deb-src in /etc/apt/sources.list, then do a apt-update and apt dist-upgrade (and reboot)
-* Install build dependencies for SDL2 and amiberry: 
+* Download `libmali-rk-dev_1.6-1_armhf.deb` and `libmali-rk-midgard-t76x-r14p0-r0p0-wayland_1.6-1_armhf.deb` from https://github.com/rockchip-linux/rk-rootfs-build/tree/master/packages/armhf/libmali
+* Make sure that you have uncommented all the deb-src in `/etc/apt/sources.list`, then do a `apt-update` and `apt dist-upgrade` (and reboot)
+* Install build dependencies for SDL2 and Amiberry: 
 `apt build-dep libsdl2 libsdl2-ttf libsdl2-image` , `apt remove -y libsdl2* --purge` and `apt install libgbm-dev libxml2-dev libflac-dev libmpg123-dev libmpeg2-4-dev`
 * Install the libmali packages: 
 `dpkg -i libmali-rk-dev_1.6-1_armhf.deb libmali-rk-midgard-t76x-r14p0-r0p0-wayland_1.6-1_armhf.deb`
