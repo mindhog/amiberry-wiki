@@ -1,4 +1,5 @@
 ### v2.24 beta5
+* Fixed #382: Chipset options would not always get saved to the config file
 * Added RockPro64 in Makefile targets
 * Fixed #376: Current version was many times slower than v2.19
 * Simplified Makefile further
