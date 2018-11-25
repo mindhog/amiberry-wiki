@@ -1,4 +1,7 @@
-### v2.24 beta6
+### v2.24 beta7
+* Fixed #338: Incorrect LED colors under 32-bit screens
+* Fixed on-screen LEDs would no longer flicker when a P96 screen was opened
+* Improved on-screen LED brightness control
 * Fixed #370: Frameskip would no longer skip frames
 * Improved line drawing speed (now on-par with v2.19)
 * Fixed #382: Chipset options would not always get saved to the config file
