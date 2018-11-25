@@ -1,4 +1,6 @@
-### v2.24 beta5
+### v2.24 beta6
+* Fixed #370: Frameskip would no longer skip frames
+* Improved line drawing speed (now on-par with v2.19)
 * Fixed #382: Chipset options would not always get saved to the config file
 * Added RockPro64 in Makefile targets
 * Fixed #376: Current version was many times slower than v2.19
