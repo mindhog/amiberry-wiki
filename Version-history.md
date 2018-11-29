@@ -1,4 +1,5 @@
-### v2.24 beta7
+### v2.24 beta8
+* Fixed #335: Line Doubling behaved differently depending on resolution
 * Fixed #338: Incorrect LED colors under 32-bit screens
 * Fixed on-screen LEDs would no longer flicker when a P96 screen was opened
 * Improved on-screen LED brightness control
