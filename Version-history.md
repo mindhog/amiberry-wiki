@@ -1,4 +1,5 @@
-### v2.24 beta8
+### v2.24 beta10
+* Added Scanlines support, configurable from the Display panel in the GUI
 * Fixed #335: Line Doubling behaved differently depending on resolution
 * Fixed #338: Incorrect LED colors under 32-bit screens
 * Fixed on-screen LEDs would no longer flicker when a P96 screen was opened
