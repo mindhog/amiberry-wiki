@@ -4,7 +4,7 @@ If you want to run the SDL2 version on the Raspberry Pi, you currently need to c
 
 It's recommended that you use the "**fkms**" video driver on the RPI, to be able to use both the "**KMSDRM**" backend and "**Dispmanx**" at the same time. If you're still using the Legacy driver, it's probably better to stick to the **SDL1 + Dispmanx** version. If you have the **full KMS** Driver activated instead, then you cannot use any **Dispmanx** target since that is disabled with that video driver automatically. 
 
-Currently, the best-performing version on the RPI, is one using the DispmanX back-end (either with SDL1 or SDL2).
+Currently, the best-performing version on the RPI, is one using the DispmanX back-end with SDL2 (configured for KMSDRM).
 
 ### Follow these steps to download, compile and install SDL2 from source:
 
@@ -21,7 +21,7 @@ Currently, the best-performing version on the RPI, is one using the DispmanX bac
 
 
 `cd ~ ` <br />
-`wget https://www.libsdl.org/release/SDL2-2.0.9.tar.gz` <br />
+`wget https://libsdl.org/release/SDL2-2.0.9.tar.gz` <br />
 `tar zxvf SDL2-2.0.9.tar.gz` <br />
 `cd SDL2-2.0.9` <br />
 `./configure --enable-video-kmsdrm --disable-video-opengl --disable-video-x11 --disable-video-rpi &&` <br/>
@@ -34,7 +34,7 @@ Currently, the best-performing version on the RPI, is one using the DispmanX bac
 ### Next, we need SDL2_image:
 
 `cd ~` <br />
-`wget https://www.libsdl.org/projects/SDL_image/release/SDL2_image-2.0.4.tar.gz` <br />
+`wget https://libsdl.org/projects/SDL_image/release/SDL2_image-2.0.4.tar.gz` <br />
 `tar zxvf SDL2_image-2.0.4.tar.gz`<br />
 `cd SDL2_image-2.0.4`<br />
 `./configure && make -j $(nproc) && `<br />
@@ -44,7 +44,7 @@ Currently, the best-performing version on the RPI, is one using the DispmanX bac
 ### ...and SDL2_ttf:
 
 `cd ~` <br />
-`wget https://www.libsdl.org/projects/SDL_ttf/release/SDL2_ttf-2.0.14.tar.gz` <br />
+`wget https://libsdl.org/projects/SDL_ttf/release/SDL2_ttf-2.0.14.tar.gz` <br />
 `tar zxvf SDL2_ttf-2.0.14.tar.gz` <br />
 `cd SDL2_ttf-2.0.14` <br />
 `./configure && make -j $(nproc) && `<br />
