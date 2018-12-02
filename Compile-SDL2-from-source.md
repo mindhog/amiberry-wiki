@@ -37,12 +37,17 @@ Currently, the best-performing version on the RPI, is one using the DispmanX bac
 `wget https://www.libsdl.org/projects/SDL_image/release/SDL2_image-2.0.4.tar.gz` <br />
 `tar zxvf SDL2_image-2.0.4.tar.gz`<br />
 `cd SDL2_image-2.0.4`<br />
-`./configure && make -j $(nproc) && sudo make install-strip`<br />
-
+`./configure && make -j $(nproc) && `<br />
+`make install-strip DESTDIR=$(pwd)/dest && `<br/>
+`find dest \( -name '*.a' -o -name '*.la' \) -delete && `<br />
+`sudo cp -a dest/usr/local /usr`
 ### ...and SDL2_ttf:
 
 `cd ~` <br />
 `wget https://www.libsdl.org/projects/SDL_ttf/release/SDL2_ttf-2.0.14.tar.gz` <br />
 `tar zxvf SDL2_ttf-2.0.14.tar.gz` <br />
 `cd SDL2_ttf-2.0.14` <br />
-`./configure && make -j $(nproc) && sudo make install-strip`
+`./configure && make -j $(nproc) && `<br />
+`make install-strip DESTDIR=$(pwd)/dest && `<br/>
+`find dest \( -name '*.a' -o -name '*.la' \) -delete && `<br />
+`sudo cp -a dest/usr/local /usr`
