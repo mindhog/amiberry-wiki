@@ -21,7 +21,7 @@ Then follow these steps to download and configure SDL2:
 mkdir projects && cd projects
 hg clone https://hg.libsdl.org/SDL
 cd SDL
-./configure --enable-video-kmsdrm --disable-video-vulkan --disable-video-opengl --disable-video-x11 --disable-video-wayland
+./configure --enable-video-kmsdrm --disable-video-opengl --disable-video-x11
 make -j4 && sudo make install
 ```
 
