@@ -6,9 +6,9 @@
 - [Version History](https://github.com/midwan/amiberry/wiki/Version-history)
 
 ### Compiling from source
-- [Compile Development Branch](https://github.com/midwan/amiberry/wiki/Compiling-Development-Branch)
 - [Compile SDL2](https://github.com/midwan/amiberry/wiki/Compile-SDL2-from-source)
 - [Compile for Tinker board](https://github.com/midwan/amiberry/wiki/Compiling-for-the-Tinker-Board)
+- [Compile for RockPro64](https://github.com/midwan/amiberry/wiki/Compile-for-RockPro64)
 
 ### Loading Amiga Programs
 - [Loading from Disks (ADF)](https://github.com/midwan/amiberry/wiki/Dummy)
