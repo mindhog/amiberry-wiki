@@ -46,5 +46,5 @@ Ready! Now you can clone Amiberry and compile it:
 cd ~/projects
 git clone https://github.com/midwan/amiberry
 cd amiberry
-make -j4 PLATFORM=tinker
+make -j4 PLATFORM=rockpro64
 ```
