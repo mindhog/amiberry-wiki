@@ -29,11 +29,17 @@ and reboot
 `dpkg -i libmali-rk-dev_1.6-1_armhf.deb libmali-rk-midgard-t76x-r14p0-r0p0-wayland_1.6-1_armhf.deb`
 * Enter SDL2 source directory and compile it like this: <br/>
 `./configure --enable-video-kmsdrm --disable-video-opengl --disable-video-x11 && \`<br/>
-`make -j4 && \`<br/>
-`sudo make install` <br/>
+`make -j$(nproc) && `<br/>
+`make install DESTDIR=$(pwd)/dest && `<br/>
+`find dest \( -name '*.a' -o -name '*.la' \) -delete && `<br />
+`find dest -name '*.so*' -exec strip {} \; && `<br />
+`sudo cp -a dest/usr/local /usr`
 
 * Do this for both SDL2_ttf and SDL2_image <br/>
-`./configure && make -j4 && sudo make install` <br/>
+`./configure && make -j $(nproc) && `<br />
+`make install-strip DESTDIR=$(pwd)/dest && `<br/>
+`find dest \( -name '*.a' -o -name '*.la' \) -delete && `<br />
+`sudo cp -a dest/usr/local /usr`
 
 * Clone this repo: <br/>
 `git clone https://github.com/midwan/amiberry` <br/>
