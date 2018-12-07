@@ -31,6 +31,7 @@ cd ~/projects
 wget https://libsdl.org/projects/SDL_image/release/SDL2_image-2.0.4.tar.gz
 tar zxvf SDL2_image-2.0.4.tar.gz
 cd SDL2_image-2.0.4
+./configure
 make -j4 && sudo make install
 ```
 Then we need to do the same for SDL2-ttf:
@@ -39,6 +40,7 @@ cd ~/projects
 wget https://libsdl.org/projects/SDL_ttf/release/SDL2_ttf-2.0.14.tar.gz
 tar zxvf SDL2_ttf-2.0.14.tar.gz
 cd SDL2_ttf-2.0.14
+./configure
 make -j4 && sudo make install
 ```
 Ready! Now you can clone Amiberry and compile it:
