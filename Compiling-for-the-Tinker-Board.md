@@ -30,16 +30,11 @@ and reboot
 * Enter SDL2 source directory and compile it like this: <br/>
 `./configure --enable-video-kmsdrm --disable-video-opengl --disable-video-x11 && \`<br/>
 `make -j$(nproc) && `<br/>
-`make install DESTDIR=$(pwd)/dest && `<br/>
-`find dest \( -name '*.a' -o -name '*.la' \) -delete && `<br />
-`find dest -name '*.so*' -exec strip {} \; && `<br />
-`sudo cp -a dest/usr/local /usr`
+`sudo make install`<br/>
 
 * Do this for both SDL2_ttf and SDL2_image <br/>
 `./configure && make -j $(nproc) && `<br />
-`make install-strip DESTDIR=$(pwd)/dest && `<br/>
-`find dest \( -name '*.a' -o -name '*.la' \) -delete && `<br />
-`sudo cp -a dest/usr/local /usr`
+`sudo make install`<br/>
 
 * Clone this repo: <br/>
 `git clone https://github.com/midwan/amiberry` <br/>
