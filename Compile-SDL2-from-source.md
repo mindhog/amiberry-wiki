@@ -26,10 +26,7 @@ Currently, the best-performing version on the RPI, is one using the DispmanX bac
 `cd SDL2-2.0.9` <br />
 `./configure --enable-video-kmsdrm --disable-video-opengl --disable-video-x11 --disable-video-rpi &&` <br/>
 `make -j$(nproc) && `<br/>
-`make install DESTDIR=$(pwd)/dest && `<br/>
-`find dest \( -name '*.a' -o -name '*.la' \) -delete && `<br />
-`find dest -name '*.so*' -exec strip {} \; && `<br />
-`sudo cp -a dest/usr/local /usr`
+`sudo make install`<br/>
 
 ### Next, we need SDL2_image:
 
@@ -38,9 +35,8 @@ Currently, the best-performing version on the RPI, is one using the DispmanX bac
 `tar zxvf SDL2_image-2.0.4.tar.gz`<br />
 `cd SDL2_image-2.0.4`<br />
 `./configure && make -j $(nproc) && `<br />
-`make install-strip DESTDIR=$(pwd)/dest && `<br/>
-`find dest \( -name '*.a' -o -name '*.la' \) -delete && `<br />
-`sudo cp -a dest/usr/local /usr`
+`sudo make install`<br/>
+
 ### ...and SDL2_ttf:
 
 `cd ~` <br />
@@ -48,6 +44,4 @@ Currently, the best-performing version on the RPI, is one using the DispmanX bac
 `tar zxvf SDL2_ttf-2.0.14.tar.gz` <br />
 `cd SDL2_ttf-2.0.14` <br />
 `./configure && make -j $(nproc) && `<br />
-`make install-strip DESTDIR=$(pwd)/dest && `<br/>
-`find dest \( -name '*.a' -o -name '*.la' \) -delete && `<br />
-`sudo cp -a dest/usr/local /usr`
+`sudo make install`<br/>
