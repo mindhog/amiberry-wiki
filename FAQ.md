@@ -2,7 +2,7 @@
 
 **Q: I have thousands of Config files in my installation, and Amiberry takes a long time to display the GUI.**
 
-**A:** The default behavior is to scan the list of config files, open each one and get the Description in order to populate the list in the GUI. If you have many such files, the process can take a longer time than desired. To bypass this behavior, you can make a change in the `adfdir.conf` file, contained in the `conf` directory:
+**A:** The default behavior is to scan the list of config files, open each one and get the Description in order to populate the list in the GUI. If you have many such files, the process can take a longer time than desired. To bypass this behavior, you can make a change in the `amiberry.conf` file, contained in the `conf` directory:
 - Open the file, and look for the line `read_config_descriptions`.
 - Change the value of that line to `no` and save the file again.
 - Restart the emulator for the changes to take effect.
@@ -22,3 +22,11 @@
 **Q: Audio is noticable distorted when playing back with USB audio device instead of 3.5mm audio jack**
 
 **A:** Check if you're using a [GPIO kernel](https://github.com/recalbox/mk_arcade_joystick_rpi/issues/67) module, which imposes some latency. Normally there shouldn't be any difference in audio latency from Amiberry, regardless if you're using the 3.5mm audio jack, HDMI-out, or a USB audio card.
+
+**Q: Can I enable Scanlines by default for all games?**
+
+**A:** Yes, with v2.24 onwards a new feature was added, you can make a change in the `amiberry.conf` file, contained in the `conf` directory:
+- Open the file, and look for the line `scanlines_by_default`.
+- Change the value of that line to `yes` and save the file again.
+- Restart the emulator for the changes to take effect.
+Note: Scanlines requires that Line Doubling is also enabled, which will cause a performance hit, since double the amount of lines will have to be drawn on-screen. Also, if your vertical resolution is not enough to display scanlines, this option will have no effect (it will revert back to no scanlines automatically).
