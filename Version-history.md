@@ -1,4 +1,5 @@
 ### v2.24 beta12
+* Added global scanlines_by_default (yes/no) option in "amiberry.conf" to control the default behavior
 * Replaced cflag "WITH_LOGGING" with the "write_logfile" option in the new "amiberry.conf" file. You can now enable logging without recompiling the emulator.
 * Renamed "adfdir.conf" to "amiberry.conf". The old file will be renamed on startup if found
 * Avoid some potential buffer overflow situations
