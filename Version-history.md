@@ -1,4 +1,33 @@
-### v2.24 beta10
+### v2.24 beta12
+* Replaced cflag "WITH_LOGGING" with the "write_logfile" option in the new "amiberry.conf" file. You can now enable logging without recompiling the emulator.
+* Renamed "adfdir.conf" to "amiberry.conf". The old file will be renamed on startup if found
+* Avoid some potential buffer overflow situations
+* Undefine _WIN32 if it was already defined (get rid of warnings in Visual Studio)
+* Fixed missing external reference if OS_WITHOUT_MEMORY_MANAGEMENT was defined (e.g. PSTV)
+* Fixed double type definitions
+* Added initial support for PSVita/PSP2/PSTV (Work in progress, not finished yet)
+* Changed references to strcasecmp() and strncasecmp() to their SDL equivalents for portability
+* Removed unused references from blitops
+* Code cleanup #393
+* Makefile improvements
+* Fixed -march compiler option for Odroid XU4
+* Updated default P96 modeflags to RGBFF_R5G5B5PC for 16-bit screens
+* Cleanup Line Mode options when closing the panel
+* Added support for Kickstart ROM 3.1.4 (A500/A2000)
+* Updated Makefile: Default target is now RPI3-SDL2-Dispmanx
+* Added RockPro64 target in VSLinux project
+* Renamed "TINKER" define to "FASTERCYCLES"
+* Updated filesys.asm and filesys_bootrom from latest WinUAE 4.1.x
+* Updated P96 code from latest WinUAE 4.1.x
+* Removed unused code from gfxutil class
+* Removed tracing calls from P96 code
+* Added hardfile options when creating new HDF
+* Fixed EditFilesysVirtual would call hardfile_media_change instead of filesys_media_change
+* Fixed #39: AmigaOS3.9 installer would throw errors if JIT was enabled
+* Minor improvements and cleanup in CPU, FPU and JIT code
+* Fixed picasso96.cpp would fail to compile if WITH_LOGGING was enabled
+* Fixed #385: Display panel did not show the Line Mode options in the right position under SDL1
+* Fixed #384: Build would fail for SDL1 targets due to missing SDL include path
 * Added Scanlines support, configurable from the Display panel in the GUI
 * Fixed #335: Line Doubling behaved differently depending on resolution
 * Fixed #338: Incorrect LED colors under 32-bit screens
