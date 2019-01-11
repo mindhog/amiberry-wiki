@@ -41,4 +41,4 @@ Note: Scanlines requires that Line Doubling is also enabled, which will cause a 
 
 **Q: Are HDFs with multiple partitions and custom Filesystems (e.g. PFS) supported?**
 
-**A:** Yes, you can use HDFs with RDB and multiple partitions, even if they were formatted using PFS. Just remember to place the Filesystem handler you're using (e.g. `FastFileSystem` or `pfs3aio`) in the `kickstarts` directory, along with your Kickstart ROMs. Then add your HDF as normal, and Amiberry will automaticall look for it there and attempt to mount the partitions during startup.
+**A:** Yes, you can use HDFs with RDB and multiple partitions, even if they were formatted using PFS. If you use a custom filesystem without RDB mode HDFs, just remember to place the Filesystem handler you're using (e.g. `FastFileSystem` or `pfs3aio`) in the `kickstarts` directory, along with your Kickstart ROMs. Then add your HDF as normal, and Amiberry will automaticall look for it there and attempt to mount the partitions during startup.
