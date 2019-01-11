@@ -2,7 +2,7 @@
 
 **Q: I have thousands of Config files in my installation, and Amiberry takes a long time to display the GUI.**
 
-**A:** The default behavior is to scan the list of config files, open each one and get the Description in order to populate the list in the GUI. If you have many such files, the process can take a longer time than desired. To bypass this behavior, you can make a change in the `amiberry.conf` file, contained in the `conf` directory:
+**A:** The default behavior is to scan the list of config files, open each one and get the Description in order to populate the list in the GUI. If you have many such files, the process can take a longer time than desired. To bypass this behavior, you can make a change in the `conf/amiberry.conf` file:
 - Open the file, and look for the line `read_config_descriptions`.
 - Change the value of that line to `no` and save the file again.
 - Restart the emulator for the changes to take effect.
@@ -33,7 +33,7 @@ A new file named `amiberry_log.txt` will be created in the same location the emu
 
 **Q: Can I enable Scanlines by default for all games?**
 
-**A:** Yes, with v2.24 onwards a new feature was added, you can make a change in the `amiberry.conf` file, contained in the `conf` directory:
+**A:** Yes, with v2.24 onwards a new feature was added, you can make a change in the `conf/amiberry.conf` file:
 - Open the file, and look for the line `scanlines_by_default`.
 - Change the value of that line to `yes` and save the file again.
 - Restart the emulator for the changes to take effect.
