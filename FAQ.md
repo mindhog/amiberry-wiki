@@ -23,6 +23,14 @@
 
 **A:** Check if you're using a [GPIO kernel](https://github.com/recalbox/mk_arcade_joystick_rpi/issues/67) module, which imposes some latency. Normally there shouldn't be any difference in audio latency from Amiberry, regardless if you're using the 3.5mm audio jack, HDMI-out, or a USB audio card.
 
+**Q: Can I enable logging in Amiberry?**
+
+**A:** Logging can be enabled by changing a value in the `conf/amiberry.conf` file:
+- Open the file, and look for the line `write_logfile`.
+- Change the value of that line to `yes` and save the file again.
+- Restart the emulator for the changes to take effect.
+A new file named `amiberry_log.txt` will be created in the same location the emulator was started from.
+
 **Q: Can I enable Scanlines by default for all games?**
 
 **A:** Yes, with v2.24 onwards a new feature was added, you can make a change in the `amiberry.conf` file, contained in the `conf` directory:
