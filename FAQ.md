@@ -38,3 +38,7 @@ A new file named `amiberry_log.txt` will be created in the same location the emu
 - Change the value of that line to `yes` and save the file again.
 - Restart the emulator for the changes to take effect.
 Note: Scanlines requires that Line Doubling is also enabled, which will cause a performance hit, since double the amount of lines will have to be drawn on-screen. Also, if your vertical resolution is not enough to display scanlines, this option will have no effect (it will revert back to no scanlines automatically).
+
+**Q: Are HDFs with multiple partitions and custom Filesystems (e.g. PFS) supported?**
+
+**A:** Yes, you can use HDFs with RDB and multiple partitions, even if they were formatted using PFS. Just remember to place the Filesystem handler you're using (e.g. `FastFileSystem` or `pfs3aio`) in the `kickstarts` directory, along with your Kickstart ROMs. Then add your HDF as normal, and Amiberry will automaticall look for it there and attempt to mount the partitions during startup.
