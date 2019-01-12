@@ -1,4 +1,6 @@
 ### v2.24 beta13
+* Updated WHDLoad DB with latest version
+* Added support for HDFs larger than 2GB - fixes #20
 * Moved Timing settings to "amiberry.conf" (for configuring Chipset vs CPU cycles)
 * Added global scanlines_by_default (yes/no) option in "amiberry.conf" to control the default behavior
 * Replaced cflag "WITH_LOGGING" with the "write_logfile" option in the new "amiberry.conf" file. You can now enable logging without recompiling the emulator.
