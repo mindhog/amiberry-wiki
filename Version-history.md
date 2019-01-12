@@ -1,4 +1,5 @@
 ### v2.24 beta13
+* Updated drawing routines from latest WinUAE 4.1.x
 * Updated WHDLoad DB with latest version
 * Added support for HDFs larger than 2GB - fixes #20
 * Moved Timing settings to "amiberry.conf" (for configuring Chipset vs CPU cycles)
