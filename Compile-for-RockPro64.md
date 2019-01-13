@@ -50,3 +50,8 @@ git clone https://github.com/midwan/amiberry
 cd amiberry
 make -j4 PLATFORM=rockpro64
 ```
+
+If you get any errors about the display driver, try running 
+```
+sudo /usr/lib/arm-linux-gnueabihf/install_mali.sh
+```
