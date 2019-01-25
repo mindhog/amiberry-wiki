@@ -1,29 +1,29 @@
 # Frequently Asked Questions
 
-**Q: I have thousands of Config files in my installation, and Amiberry takes a long time to display the GUI.**
+### **Q: I have thousands of Config files in my installation, and Amiberry takes a long time to display the GUI.**
 
 **A:** The default behavior is to scan the list of config files, open each one and get the Description in order to populate the list in the GUI. If you have many such files, the process can take a longer time than desired. To bypass this behavior, you can make a change in the `conf/amiberry.conf` file:
 - Open the file, and look for the line `read_config_descriptions`.
 - Change the value of that line to `no` and save the file again.
 - Restart the emulator for the changes to take effect.
 
-**Q: My game runs too fast, what can I do?**
+### **Q: My game runs too fast, what can I do?**
 
 **A:** Run the Whdload versions and Switch on “wait for blitter” and this should fix the speed issue on many games.
 
-**Q: I've got a question about the WHDLoad booter...**
+### **Q: I've got a question about the WHDLoad booter...**
 
 **A:** Please refer to the specific FAQ for this: [WHDLoad Booter F.A.Q](https://github.com/midwan/amiberry/wiki/WHDLoad-Booter-(WHDBooter)-F.A.Q.)
 
-**Q: Amibery v2.19 was faster in benchmarks, when using JIT and Fastest Possible/Turbo mode, than the latest version!**
+### **Q: Amibery v2.19 was faster in benchmarks, when using JIT and Fastest Possible/Turbo mode, than the latest version!**
 
 **A:** The reason for this change is that we implemented more instructions in the JIT engine, in versions of Amiberry after v2.19. Those instructions were not implemented in older versions, and they were instead empty "no-op" placeholders. So of course, benchmarks run faster since those instructions were not doing any actual work in the background. However, with these implementations we improved compatibility in several areas (e.g. 3D Raytracing software) which had issues before.
 
-**Q: Audio is noticable distorted when playing back with USB audio device instead of 3.5mm audio jack**
+### **Q: Audio is noticable distorted when playing back with USB audio device instead of 3.5mm audio jack**
 
 **A:** Check if you're using a [GPIO kernel](https://github.com/recalbox/mk_arcade_joystick_rpi/issues/67) module, which imposes some latency. Normally there shouldn't be any difference in audio latency from Amiberry, regardless if you're using the 3.5mm audio jack, HDMI-out, or a USB audio card.
 
-**Q: Can I enable logging in Amiberry?**
+### **Q: Can I enable logging in Amiberry?**
 
 **A:** Logging can be enabled by changing a value in the `conf/amiberry.conf` file:
 - Open the file, and look for the line `write_logfile`.
@@ -31,7 +31,7 @@
 - Restart the emulator for the changes to take effect.
 A new file named `amiberry_log.txt` will be created in the same location the emulator was started from.
 
-**Q: Can I enable Scanlines by default for all games?**
+### **Q: Can I enable Scanlines by default for all games?**
 
 **A:** Yes, with v2.24 onwards a new feature was added, you can make a change in the `conf/amiberry.conf` file:
 - Open the file, and look for the line `scanlines_by_default`.
@@ -39,6 +39,10 @@ A new file named `amiberry_log.txt` will be created in the same location the emu
 - Restart the emulator for the changes to take effect.
 Note: Scanlines requires that Line Doubling is also enabled, which will cause a performance hit, since double the amount of lines will have to be drawn on-screen. Also, if your vertical resolution is not enough to display scanlines, this option will have no effect (it will revert back to no scanlines automatically).
 
-**Q: Are HDFs with multiple partitions and custom Filesystems (e.g. PFS) supported?**
+### **Q: Are HDFs with multiple partitions and custom Filesystems (e.g. PFS) supported?**
 
 **A:** Yes, you can use HDFs with RDB and multiple partitions, even if they were formatted using PFS. If you use a custom filesystem without RDB mode HDFs, just remember to place the Filesystem handler you're using (e.g. `FastFileSystem` or `pfs3aio`) in the `kickstarts` directory, along with your Kickstart ROMs. Then add your HDF as normal, and Amiberry will automaticall look for it there and attempt to mount the partitions during startup.
+
+### **Q: When the emulator starts up, I get a few warning messages (MESA-LOADER: failed to retrieve device information) on the console. Is this a problem?**
+
+**A:** This is due to a known bug in libdrm (https://bugs.launchpad.net/raspbian/+bug/1656930). It's harmless and you can ignore it.
