@@ -1,3 +1,18 @@
+## vNext
+* Implemented missing SBTC_RELEASESTRPTR in bsdsocket.library
+* Silenced compiler warnings when compiling with GCC's -Wsign-compare
+* Filesys and CD Image handling bug fixes
+* Made sure FPU type is set at FPU Reset
+* Hardfile updates from WinUAE
+* Implemented Emulation Pause handling - Fixes #414
+* Fixed compiler warnings/errors in writelog - Fixes #419
+* Removed some unused code in P96
+* Fixed some potential buffer overflow scenarios
+* Fixed trying to access memory after it was freed
+* WHDLoad and Autobooter update: Big performance improvements during startup
+* Rescan Paths button now recreates ROM symlinks also
+* Added new command-line option that handles `.lha` and `.cue` files for Autobooter: `-autoload=<path-to-file>` 
+
 ### v2.24
 * Updated drawing routines from latest WinUAE 4.1.x
 * Updated WHDLoad DB with latest version
