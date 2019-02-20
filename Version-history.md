@@ -1,4 +1,4 @@
-### v2.24 beta13
+### v2.24
 * Updated drawing routines from latest WinUAE 4.1.x
 * Updated WHDLoad DB with latest version
 * Added support for HDFs larger than 2GB - fixes #20
