@@ -1,4 +1,4 @@
-## vNext
+## v2.25
 * Implemented missing SBTC_RELEASESTRPTR in bsdsocket.library
 * Silenced compiler warnings when compiling with GCC's -Wsign-compare
 * Filesys and CD Image handling bug fixes
