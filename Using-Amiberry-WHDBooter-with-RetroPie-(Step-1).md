@@ -27,6 +27,8 @@ Since you must use Amiberry for this project, you can do this simply from updati
 </table>
 
 <br>
+Wait for install to complete.
+
 Following this, the Amiga system and a base 'Launch Amiberry' option will be available from the RetroPie/EmulationStation menu.
 
 # Steps
