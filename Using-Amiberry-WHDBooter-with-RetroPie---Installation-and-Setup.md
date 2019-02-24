@@ -1,4 +1,6 @@
 ###  The Guide...
+
+* [Step 0: Installing  of Retropie](https://github.com/midwan/amiberry/wiki/Using-Amiberry-WHDBooter-with-RetroPie---Installation-and-Setup)
 * [Step 1: Installing Amiberry](https://github.com/midwan/amiberry/wiki/Using-Amiberry-WHDBooter-with-RetroPie-(Step-1))
 * [Step 2: Install Kickstart Roms (aka Amiga BIOS files) files ](https://github.com/midwan/amiberry/wiki/Using-Amiberry-WHDBooter-with-RetroPie-(Step-2))
 * [Step 3: Install game data files](https://github.com/midwan/amiberry/wiki/Using-Amiberry-WHDBooter-with-RetroPie-(Step-3))
