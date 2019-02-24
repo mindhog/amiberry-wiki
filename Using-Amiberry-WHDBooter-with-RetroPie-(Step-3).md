@@ -9,7 +9,7 @@
 ### Step 3: Install game data files
 
 
-Files supported by the Amiberry WHDLoad booter are the 'pre-installed' WHDLoad games. The most common of these are those which are distributed as "Retroplay's WHD Games"
+Files supported by the Amiberry WHDLoad booter are the 'pre-installed' WHDLoad games. The most common of these are those which are distributed as "[Retroplay's WHD Games](https://www.google.com/search?q="Retroplay+whd+uploads")"
 
 You are going to need place your game files into the roms section of RetroPie. These should be in the 'LHA' format, which is an Amiga compression format.
 
