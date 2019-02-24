@@ -1,5 +1,6 @@
 ### Getting Started
 - [First Installation](https://github.com/midwan/amiberry/wiki/First-Installation)
+- [RetroPie Installation](https://github.com/midwan/amiberry/wiki/Using-Amiberry-with-RetroPie---Installation-and-Setup)
 - [Kickstart ROMs (BIOS)](https://github.com/midwan/amiberry/wiki/Kickstart-ROMs-(BIOS))
 - [Enabling IPF support (Optional)](https://github.com/midwan/amiberry/wiki/Enabling-IPF-support)
 - [F.A.Q.](https://github.com/midwan/amiberry/wiki/FAQ)
