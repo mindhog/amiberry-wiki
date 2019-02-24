@@ -8,7 +8,11 @@
 
 ### Step 4: Tips and Trick on Running (Using Amiberry's WHDLoad AutoBooter)
 
-The WHDLoad AutoBooter is a program that has been created for 'seeking out' a WHDLoad Slave file, and generating a script from which to automatically load the game on future loading of the same game. This system is designed to work without any user input being required.
+The WHDLoad AutoBooter uses a seperately maintained database file, in XML format to provide Amiberry with the necessary details to generating a script which will automatically load the game on future loading of the same game. This system is designed to work without any user input being required.
+
+However, compatiility issues, or improved settings for indiviual games (either for selected control methods, or to improve compatibilty/performace) should be raised as an 'Issues' on the Amiberry GitHub page.
+
+Amiberry users are encouraged to regularly use the "Update WHDLoad Database/XML" function which is located in the 'Paths' panel to ensure that any files they are using are included within the database, with the most recently submitted improvements.
 
 <Br>
 
@@ -22,20 +26,12 @@ You can edit this file from the CONFIGS Samba mount in similar method to the BIO
 
 #### Additional WHDLoad Booter Tips & Tricks
 
-On first load, you will see a display whilst it 'hunts' the slave file and path. If it is found OK, then an 'AutoBoot' file will be generated for future use. This allows the .slave file to be pre-selected, and as a result you will not see the booter on next load.
+On first load, the loaded will take from the XML file the slave file and path. An 'AutoBoot' file will be generated for future use. This allows the .slave file to be pre-selected. 
 
-Following this scan you will see the standard WHDLoad file information. So you know who to thank for this game now running from HardDrive. From this point you can just wait, and expect the game to load.
+The created autoboot file is contained within `/whdboot/save-data/Autoboots/` which is available via the `CONFIGS` samba share on Retropie, or located on the MicroSD card via `/opt/retropie/emulators/amiga/`. 
 
-<img src="http://www.ultimateamiga.co.uk/HostedProjects/RetroPieAmiga/guide/WHDBoot_1.png" width="400px">
-<img src="http://www.ultimateamiga.co.uk/HostedProjects/RetroPieAmiga/guide/WHDBoot_2.png" width="400px">
+This file can be manually changed to either select an alternative .slave file within the archive (if multiple slaves are present) or to add CUSTOM options for trainers/improvements etc. Details of game specific CUSTOM options should be foudn from [www.whdload.de](www.whdload.de)
 
-
-However, during waiting, you may have noticed a line at the bottom about additional options. These are only present on some games , but can be used to change WHDLoad configuration options where they are available. You can tell this from looking at the game's page on www.whdload.de ... for example: http://whdload.de/games/NewZealandStory.html and under the section; "WHDLoad Slave information: Configuration" - can can see if there is information there, which the WHDLoad booter will pick up automatically.
-
-If there are options available (e.g. trainers) but they are not under the "WHDLoad Slave information: Configuration", let me know, as they can be added manually.
-
-<img src="http://www.ultimateamiga.co.uk/HostedProjects/RetroPieAmiga/guide/WHDBoot_3.png" width="400px">
-<img src="http://www.ultimateamiga.co.uk/HostedProjects/RetroPieAmiga/guide/WHDLoadDe_SlaveInfo.png" width="400px">
 
 <Br>
 
