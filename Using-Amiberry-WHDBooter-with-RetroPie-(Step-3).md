@@ -27,6 +27,23 @@ _An example of LHA games installed on RetroPie, via OSX_
 
 <br>
 
+### Running / Testing Games:
+
+You will need to restart EmulationStation for newly added game to appear within you gamelist. 
+
+When booting a game, if you are presented with the following AmigaDOS error; 
+
+```
+	WHDLoad: Unknown Command
+	WHDLoad failed return code 10
+```
+
+Press F12 or the Retroarch-Menu combo (e.g. hotkey+triange) to enter the Amiberry menu
+	- Select: Paths (panel)
+	- Select: "Update WHDLoad Database/XML" (whilst connected to the internet)
+
+THis should resolve any issues with missing booter files.
+
 ### A word of Note:
 
 When copying across files directly onto memory cards, it is recommended to ensure the ownership permissions have been retained. RetroPie itself includes an option for this in it's own settings/config menus called "Restore Ownership of /pi/roms" or similar.
