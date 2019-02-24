@@ -9,12 +9,16 @@ Through clever use of a simple loader, internal Amiberry trickery and games in t
 This guide is provided as a step-by-step guide to using the Amiberry WHDLoad Booter Solution with RetroPie in an attempt to achieve this.
 <br>
 
-###  Installation and Setup Guide
-How It Works:
+###  Installation and Setup Guide / Requirements
+* Retropie 4.4 or later ([Download ](https://retropie.org.uk/download/)
+* Internet Connection
+* Amiga Kickstart (BIOS) files
+* Pre-installed WHDLoad games in the .lha format. 
 
-- An installation of the latest version Amiberry to RetroPie
-- Amiga Kickstart (BIOS) files
-- Pre-installed WHDLoad games in the .lha format. 
+### Assumptions
+- This guide assumes you are looking for the quickest/easiest route of running hassle-free games on RetroPie.
+- It is also assumed that you have access to the necessary Kickstart (BIOS) files for the Amiga, and games
+- This guide therefore uses the[WHDLoad Booter method](https://github.com/midwan/amiberry/wiki/WHDLoad-Auto-booting) for game-loading, using the .LHA file format. 
 
 ###  Following Steps...
 
