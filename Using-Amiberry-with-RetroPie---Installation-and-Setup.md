@@ -18,7 +18,7 @@ This guide is provided as a step-by-step guide to using the Amiberry WHDLoad Boo
 ### Assumptions
 - This guide assumes you are looking for the quickest/easiest route of running hassle-free games on RetroPie.
 - It is also assumed that you have access to the necessary Kickstart (BIOS) files for the Amiga, and games
-- This guide therefore uses the[WHDLoad Booter method](https://github.com/midwan/amiberry/wiki/WHDLoad-Auto-booting) for game-loading, using the .LHA file format. 
+- This guide therefore uses the [WHDLoad Booter method](https://github.com/midwan/amiberry/wiki/WHDLoad-Auto-booting) for game loading, using the .LHA file format. 
 
 ###  Following Steps...
 
