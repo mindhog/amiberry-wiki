@@ -37,8 +37,4 @@ This file can be manually changed to either select an alternative .slave file wi
 
 #### Trouble-shooting
 
-If you run into trouble at this point (games not appearing to load), and if you are using an uncompresseed, manually installed WHDBooter, you can try removing / deleting the following file:
-
-  `/home/pi/RetroPie/amiga/whdboot/boot-data/Devs/system-configuration`
-
-This will make Amiga DOS visible again, and you can report any errors seen via the group.
+If you run into trouble at this point (games not appearing to load) Amiga DOS should notifiy of any issues, or otherwise a bug report file may be provided within the `whdboot/save-data` folder mentioned above, and you can report any errors seen via the group.
