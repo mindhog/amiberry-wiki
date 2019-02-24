@@ -15,7 +15,11 @@ Firstly you must obtain and install a copy of the **Amiga Kickstart Rom 3.1 (A12
 
 You can use your usual method to transfer files for this, with the BIOS folder being available via FTP/SMB etc.
 
+The method for tranferring BIOS files is the same as transferring game ROMs for other systems, with the exception of using the BIOS folders. Please refer to [https://github.com/RetroPie/RetroPie-Setup/wiki/Transferring-Roms](the RetroPie guides here.)
+
 **Be aware tha A600 or A4000 or other Kickstart 3.1 Roms will not work!**
+
+
 
 <Br><Br>
 
@@ -30,7 +34,7 @@ Due to existing copyright on the Amiga Kickstart files we cannot provide a downl
 
 Some games also require certain kickstart roms (Kickstart 1.3 and Kickstart 3.1 in particular) to be copied to the DEVS: section of the booting drive.
 
-**Amiberry will automatically create symlinks for these files from your BIOS folder if available** so you do not need to do anything other than provide the files. It is therefore suggested you make as many kickstart files as possible available for use. Symlinks are created in the Amiberry WHDBoot configs section of RetroPie;
+**Amiberry will automatically create symlinks for these files from your BIOS folder if available** so you do not need to do anything other than provide the files within your BIOS folder, or any alternative Kickstarts folder you may have set manually. It is therefore recommended you make as many kickstart files as possible available for use. Symlinks are created in the Amiberry WHDBoot configs section of RetroPie;
 
   `/opt/retropie/configs/amiga/amiberry/whdboot/save-data/Kickstarts/`
 
@@ -38,7 +42,7 @@ Some games also require certain kickstart roms (Kickstart 1.3 and Kickstart 3.1 
 
 The following links will be automatically created where possible. It is recommended you use this list as the 'base' requirement for Kickstart files.
 
-For maximum compatibilty, the following files are searched for:
+To improve compatibilty, the following files are searched for:
 <br>
 <table class="table table-striped table-bordered">
 	<tbody>
@@ -55,14 +59,24 @@ For maximum compatibilty, the following files are searched for:
 
 _An example of successfully symlinked files, shown from command line._
 
+It is strongly advised that you include all of the following Kickstart files in your BIOS or Kickstarts folder. 
 
+	- Kickstart v1.2 rev 33.180 (A5000
+	- Kickstart 1.3 34.005 (A500)  *
+	- Kickstart 2.05 rev 37.300 (A600)
+	- Kickstart 3.1 rev 40.63 (A500)
+	- Kickstart 3.1 rev 40.68 (A1200) *
+	- Kickstart 3.1 rev 40.68 (A4000) *
+	- Kickstart 3.1 rev 40.60 (CD32) *
+	- CD32 Extended Kickstart Rom  rev 40.60 (CD32) *
 <br>
 
-If you encounter problems with Kickstart roms, such as 'red screen', you should ensure your 'System ROMS' folder path in Amiberry is set to the correct location, as shown in the following picture, and follow the setting of this by clicking the 'Scan' button.
+If you encounter problems with Kickstart roms, such as 'red screen' or if the system appears to default to the freely provided 'AROS' roms, you should ensure your 'System ROMS' folder path in Amiberry is set to the correct location, as shown in the following picture, and follow the setting of this by clicking the 'Rescan Paths' button.
 
 <br>
 <img src="http://www.ultimateamiga.co.uk/HostedProjects/RetroPieAmiga/guide/Amiberry_Menu01_Paths_Update2.png" width="600px">
 
 <br> <br> 
+
 
 Be sure to check the related areas of the Wiki for more information:  [Kickstart ROMs (BIOS)](https://github.com/midwan/amiberry/wiki/Kickstart-ROMs-(BIOS)) and the general [WHDLoad Auto Booter](https://github.com/midwan/amiberry/wiki/WHDLoad-Auto-booting) page.
