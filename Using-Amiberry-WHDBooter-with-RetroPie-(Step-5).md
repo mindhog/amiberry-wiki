@@ -15,8 +15,10 @@ With games up-and-running, the project can only improve with your feedback, and 
 
 You will notice that the default screen size setting might not be the optimal (200px tall)... it would be great if every Amiga game used the same screen size, but they dont, and some will have too much 'black border' if the setting is too big, and some will get cropped if the setting is too low.
 
-Thankfully, Amiberry's WHDLoad booter is designed to read from a list of games, inside an XML file, that can overwrite the default values. An online database for settings, which is used to produce the XML files is located here:
-**[https://whdload.rasterbar.xyz](https://whdload.rasterbar.xyz)**
+Thankfully, Amiberry's WHDLoad booter is designed to read from a list of games, inside an XML file, that can overwrite the default values. An online system for scanning files and applying settings, which is used to produce the XML files is located here:
+**[Amiberry XML Builder.](https://github.com/HoraceAndTheSpider/Amiberry-XML-Builder)** 
+
+If you are inserested in providing a backup for this system, please contact the author. 
 
 
 So if you identify a bunch of games that need 256 pixel screens, just contribute the preferred settings to the online database. This will then be used to populate future XML files for use with Amiberry.
