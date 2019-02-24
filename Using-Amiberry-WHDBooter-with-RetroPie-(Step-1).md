@@ -6,6 +6,7 @@
 * [Step 5: Feedback and Improvements](https://github.com/midwan/amiberry/wiki/Using-Amiberry-WHDBooter-with-RetroPie-(Step-5))
 <br>
 
+
 ### Step 1: Install the Amiberry Emulator
 
 You will require RetroPie for this project. For alternative distributions, paths may differ.
@@ -26,6 +27,7 @@ Since you must use Amiberry for this project, you can do this simply from updati
 </table>
 
 <br>
+Following this, the Amiga system and a base 'Launch Amiberry' option will be available from the RetroPie/EmulationStation menu.
 
 # Steps
 - Open: Retropie Setup from the RetroPie menu in EmulationStation
@@ -43,4 +45,3 @@ Since you must use Amiberry for this project, you can do this simply from updati
 	- Check that Amiga/+Start Amiberry is now present.
 	- If not, please repeat the above, or refer to help via the [RetroPie Forums](https://retropie.org.uk/forum/)
 
-Following this, the Amiga system and a base 'Launch Amiberry' option will be available from the RetroPie/EmulationStation menu.
