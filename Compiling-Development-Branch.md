@@ -29,7 +29,7 @@ sudo apt-get install libmpg123-dev
 sudo apt-get install libmpeg2-4-dev
 ```
 
-For the default, SDL1 version of Amiberry, you will additionally need to install the following;
+For the SDL1 version of Amiberry, you will additionally need to install the following;
 
 ```
 sudo apt-get install libsdl1.2-dev
