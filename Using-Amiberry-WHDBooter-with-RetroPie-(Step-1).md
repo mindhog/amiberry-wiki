@@ -15,16 +15,7 @@ Since you must use Amiberry for this project, you can do this simply from updati
 
 # Picture Guide
 
-<table>
-<tr>
-<td><img src="http://ultimateamiga.co.uk/HostedProjects/RetroPieAmiga/guide/RetroPie_1.png" width="400px"></img></td>
-<td><img src="http://ultimateamiga.co.uk/HostedProjects/RetroPieAmiga/guide/RetroPie_2.png" width="400px"></img></td>
-</tr>
-<tr>
-<td><img src="http://ultimateamiga.co.uk/HostedProjects/RetroPieAmiga/guide/RetroPie_3.png" width="400px"></img></td>
-<td><img src="http://ultimateamiga.co.uk/HostedProjects/RetroPieAmiga/guide/RetroPie_4.png" width="400px"></img></td>
-</tr>
-</table>
+![](https://github.com/midwan/amiberry/blob/master/docs/resources/rp-install.gif)
 
 <br>
 Wait for install to complete.
