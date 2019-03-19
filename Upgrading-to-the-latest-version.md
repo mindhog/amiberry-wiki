@@ -13,6 +13,8 @@ Updates are automatically applied when you run `dietpi-update`.
 ***
 
 ### Amibian (up to v1.4)
+You can either use the binary ZIP archive in the release (https://github.com/midwan/amiberry/releases), or compile the latest from source.
+
 Amibian already includes a clone of this repo, under `~/amibian/amiberry/amiberry`. You can upgrade to the latest version by following these steps:
 - `cd amibian/amiberry/amiberry`
 - `git fetch`
