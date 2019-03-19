@@ -2,6 +2,7 @@ Depending on what distro you're running on, Amiberry can be upgraded to the late
 
 ### RetroPie
 Use the included `RetroPie-Setup` tool and find Amiberry under the "Optional" packages.
+
 You can use either "Update from binary" or "Update from source" to get the latest version.
 Please note that "Update from binary" will get you a binary version that the RetroPie team has compiled, so we have no control over that. "Update from source" will take longer, but will always get you the most recent version straight from this repository.
 ***
