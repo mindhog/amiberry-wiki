@@ -10,7 +10,7 @@ Use the included `dietpi-software` tool to find Amiberry for a first installatio
 Updates are automatically applied when you run `dietpi-update`.
 
 ### Amibian (up to v1.4)
-Amibian already includes a clone of this repo, under `/amibian/amiberry/amiberry`. You can upgrade to the latest version by following these steps:
+Amibian already includes a clone of this repo, under `~/amibian/amiberry/amiberry`. You can upgrade to the latest version by following these steps:
 - `cd amibian/amiberry/amiberry`
 - `git fetch`
 - clear out a file that shouldn't be there: `rm CMakeLists.txt`
