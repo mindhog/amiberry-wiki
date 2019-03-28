@@ -36,7 +36,7 @@ Each archive must contain a single top-level folder, in which one or more .slave
 
 ## My WHDLoad package doesnt seem to be supported? I experience an error on load such as 'no slave file found' or 'archive contains multiple folders'
 
-The booter has been designed for compatibility with the 'RetroPlay' pre-installed pacakges. Although other installed packages are available, this distribution contains every official WHDLoad slave to-date in a universal format. Unofficially produced packages may not follow the standardised format and therefore cannot be loaded by the booter. It may be advisable to request an official installer be created for the game if required. 
+The booter has been designed for compatibility with the 'RetroPlay' pre-installed packages. Although other installed packages are available, this distribution contains every official WHDLoad slave to-date in a universal format. Unofficially produced packages may not follow the standardised format and therefore cannot be loaded by the booter. It may be advisable to request an official installer be created for the game if required. 
 
 ## I want to get the latest updates for game settings. How can i update the XML data?
 
