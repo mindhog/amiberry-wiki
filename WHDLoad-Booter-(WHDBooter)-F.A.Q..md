@@ -118,6 +118,8 @@ Simply save the .uae file from the Confirgurations panel of Amiberry, and this f
 
 If you no longer require a setting file to be loaded, simply delete it using the Configurations panel also.
 
+Please note that `.whd` configuration files are considered deprecated and are no longer supported.
+
 ## I cannot navigate the Amiberry GUI with my controller.
 
 Only the 'first' controller connected to the system, or the mouse or keyboard (cursors) are currently supported for menu navigation.
