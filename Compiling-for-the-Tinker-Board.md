@@ -65,12 +65,11 @@ and reboot
 edit `/etc/pulseaudio/default.pa`
 
 Add at the end of the file
-`load-module module-alsa-sink device=hw:0,2 sink_name=tinker_output` <br />
+`load-module module-alsa-sink device=hw:1,2 sink_name=tinker_output` <br />
 `set-default-sink 1`
 
 Reboot or restart pulseaudio
-`pulseaudio -k` or <br />
-`pulseaudio --start`
+`pulseaudio -k && pulseaudio --start`
 
 Test sound with (change volume with alsamixer)
 `speaker-test -c2`
