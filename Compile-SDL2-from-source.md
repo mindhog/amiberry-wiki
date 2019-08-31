@@ -21,9 +21,9 @@ Currently, the best-performing version on the RPI, is one using the DispmanX bac
 
 
 `cd ~ ` <br />
-`wget https://libsdl.org/release/SDL2-2.0.9.tar.gz` <br />
-`tar zxvf SDL2-2.0.9.tar.gz` <br />
-`cd SDL2-2.0.9` <br />
+`wget https://libsdl.org/release/SDL2-2.0.10.tar.gz` <br />
+`tar zxvf SDL2-2.0.10.tar.gz` <br />
+`cd SDL2-2.0.10` <br />
 `./configure --enable-video-kmsdrm --disable-video-opengl --disable-video-x11 --disable-video-rpi &&` <br/>
 `make -j$(nproc) && `<br/>
 `sudo make install`<br/>
