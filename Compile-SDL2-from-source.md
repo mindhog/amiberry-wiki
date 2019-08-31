@@ -1,3 +1,10 @@
+**Note - If you are running on Raspbian Buster Desktop**
+
+The instructions below are no longer needed with the latest version of **Raspbian Buster**, if you are running under the full Desktop. You can just install the SDL2 packages from the official repository in that case, using the following:
+```
+sudo apt install libsdl2-dev libsdl2-ttf-dev libsdl2-image-dev
+```
+
 If you want to run the SDL2 version on the Raspberry Pi, you currently need to compile SDL2 from source in order to get support for launching full screen applications from the console. Unfortunately, the version bundled with Stretch is not compiled with support for the "kmsdrm" backend, so it only works under X11 (which may be fine for you, but keep in mind that you'll have lower performance).
 
 **Important note:** 
