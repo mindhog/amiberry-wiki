@@ -41,7 +41,7 @@ and reboot
 * Go in the amiberry directory: <br/>
 `cd amiberry` <br/>
 * Compile the Tinkerboard target: <br/>
-`make -j6 PLATFORM=tinker` <br/>
+`make -j6 PLATFORM=RK3288` <br/>
 * You'll find the executable in the same directory once compilation is finished
 
 ***
@@ -52,7 +52,7 @@ and reboot
 * Fetch the latest update history: `git fetch`
 * Pull in the latest changes: `git pull`
 * Cleanup any previously compiled objects `make clean`
-* Compile the Tinkerboard target: `make -j6 PLATFORM=tinker`
+* Compile the Tinkerboard target: `make -j6 PLATFORM=RK3288`
 * You'll find the executable in the same directory once compilation is finished
 
 ***
