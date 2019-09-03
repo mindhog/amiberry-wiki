@@ -48,7 +48,7 @@ Ready! Now you can clone Amiberry and compile it:
 cd ~/projects
 git clone https://github.com/midwan/amiberry
 cd amiberry
-make -j4 PLATFORM=rockpro64
+make -j4 PLATFORM=RK3399
 ```
 
 If you get any errors about the display driver, try running 
