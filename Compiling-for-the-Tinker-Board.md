@@ -14,7 +14,7 @@ https://www.tinkerboarding.co.uk/forum/thread-522-page-15.html
 ### Compiling
 **Note:** If you're using the ROTT image, you can use the built-in RetroPie option to install Amiberry and skip these steps.
 * Download SDL2, SDL2_ttf and SDL2_image (latest version should work)
-* Download `libmali-rk-dev*.deb` and `libmali-rk-midgard-t76x-r14p0-r0p0*armhf.deb` from https://github.com/rockchip-linux/rk-rootfs-build/tree/master/packages/armhf/libmali
+* Download `libmali-rk-dev*.deb` from https://github.com/rockchip-linux/rk-rootfs-build/tree/master/packages/armhf/libmali and `https://github.com/rockchip-linux/rk-rootfs-build/raw/76352044c05c139f197dba5fe37903233408de72/packages/armhf/libmali/libmali-rk-midgard-t76x-r14p0-r0p0_1.7-1_armhf.deb`
 * Make sure that you have uncommented all the deb-src in `/etc/apt/sources.list`, then do:
 ```
 apt-update && apt dist-upgrade
