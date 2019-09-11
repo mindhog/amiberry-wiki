@@ -1,3 +1,33 @@
+## Current `dev` beta
+* Updated from latest WinUAE sources
+* Updated JIT engine from latest TomB's changes
+* Support for RPI4 (both 32-bit and 64-bit)
+* New 64-bit targets for various platforms
+* WHDLoad booter updates and bugfixes
+* Removed unused files
+* Fixed #456: Don't try to open the GUI before parsing the command line
+* Fixed #460: Mouse wheel didn't work under emulation
+* Fixed Middle Mouse button support
+* AXIS/Dpad controls bugfix #480
+* Screen Width/CD32 specific changes #485
+* Fixed #492: Initialize Joysticks earlier under SDL2
+* Added more targets in the Makefile #500
+* Updated Guisan toolkit to the latest version
+* Fixed Hardfile would get added from GUI even if no HDF was detected
+* Fixed incorrect text rendering in some areas of the GUI #496
+* Reorganized GUI buttons #439
+* Changed Frameskip function to mirror that of WinUAE's #504
+* Added a default `amiberry.conf` file #440
+* Various Android platform updates
+* Fixed Rockchip platforms crash during emulation start
+* Removed custom cursor in GUI when using MALI GPUs
+* Added platform sun8i #510
+* Fixed undefined behavior while freeing allocated RTG RAM
+* Fixed several compiler warnings
+* Fixed Fullscreen option would not be honored when changing some options in the Display Panel
+* Small optimizations for speed improvements
+
+
 ## v2.25
 * Implemented missing SBTC_RELEASESTRPTR in bsdsocket.library
 * Silenced compiler warnings when compiling with GCC's -Wsign-compare
@@ -13,7 +43,7 @@
 * Rescan Paths button now recreates ROM symlinks also
 * Added new command-line option that handles `.lha` and `.cue` files for Autobooter: `-autoload=<path-to-file>` 
 
-### v2.24
+## v2.24
 * Updated drawing routines from latest WinUAE 4.1.x
 * Updated WHDLoad DB with latest version
 * Added support for HDFs larger than 2GB - fixes #20
@@ -88,7 +118,7 @@
 * Support standalone (single button) retroarch hotkeys for Quit/Menu/Reset (#327)
 * Fixed incorrect display of Status LEDs when using 32-bit P96 modes
 
-### v2.20 beta
+## v2.20 beta
 * WHDLoad booter code fixes and cleanup
 * Fixed issues with XML data collection
 * Fixed compiler warnings
@@ -97,7 +127,7 @@
 * Fixed P96 modes would crash on XU4
 * Reverted last JIT improvements since they introduced a bug (segfault under certain conditions)
 
-### v2.19
+## v2.19
 * Added Line Doubling in the WHDLoad Autoboot options (use LINE_DOUBLING=TRUE) and improved symlinking of kickstart files
 * Fixed bug where P96 screens would always be calculated at 60Hz, instead of syncing to the monitor's refresh rate
 * Fixed crashes in some scenarios when setting RTG Memory to greater than 16MB (up to 128MB)
@@ -112,14 +142,14 @@
 * Updated filesys.asm from latest WinUAE
 * Fixed #299: Autofire would not enable for real controllers, unless you changed to keyboard and back to a controller first
 
-### v2.18.2
+## v2.18.2
 * Verified all WHDLoad booter files as AROS / Aminet sourced versions.
 * Allowed WHDLoad booter to have DH0: as a single ZIP archive.
 
-### v2.18.1
+## v2.18.1
 * Minor update to include a few missing empty directories from the `whdboot` folder
 
-### v2.18
+## v2.18
 * Removed some unneeded files
 * Android platform updates
 * Moved the `guisan` library outside of `src` directory, updated references accordingly
@@ -140,7 +170,7 @@
 * Added new feature #283: WHDLoad booter direct within Amiberry
 * Fixed #287: CD32 - Eject CD, Insert new and Reset doesn't boot the new CD
 
-### v2.14
+## v2.14
 * Fixed bug #246: Dropdown controls regarding Floppy and CD drive were changed always to the last value entered on an update
 * Fixed some systems reporting no mouse during emulation (e.g. Tinkerboard, XU4)
 * Implemented ROXL and DIVL for JIT FPU
@@ -153,7 +183,7 @@
 * Fixed bug #244: Retroarch controller filename was not found if the controller name contained invalid characters
 * Fixes for #90, keyboard improvements and recognition of special keys for non-US keyboards
 
-### v2.13
+## v2.13
 * Fixed SDL1 numeric keypad Period key mapping.
 * Fixed SDL1 and SDL2 key mappings for Del/Help to match those of FS-UAE as a standard.
 * Fixed Key Repeat in SDL1.
@@ -169,10 +199,10 @@
 * Fixed #238: Autofire is now disabled by default.
 * Fixed JIT FPU bugs (e.g. Starstruck demo corrupt graphics, etc).
 
-### v2.12
+## v2.12
 * Minor update to fix GUI bug: Focus was not returned to some controls after calling Show Message.
 
-### v2.11
+## v2.11
 * When the Rescan Paths button is pressed, update all relevant Panels and show a message when scanning is complete.
 * Refresh Custom Panel when changes in the Retroarch checkboxes are made.
 * Added Analog Axis remapping option
@@ -190,7 +220,7 @@
 * Disabled Line Doubling by default, due to a performance hit with SDL2.
 * Minor internal bugfixes, cleanup and improvements
 
-### v2.10 beta
+## v2.10 beta
 * Added new target: ASUS Tinkerboard.
 * Fixed GUI bug where the screen was not always cleared before starting emulation.
 * Fixed GUI bug where the Add Directory Panel would not show the Directory Requester until a key was pressed.
@@ -210,7 +240,7 @@
 * Fixed bug where reading from a retroarch.cfg file could crash the emulator sometimes.
 * Added SDL2-Dispmanx targets for RPI2 and RPI1/Zero.
 
-### v2.9 beta
+## v2.9 beta
 * Fixed bug where Picasso modes were broken in RPI 1/Zero targets.
 * Added "Set Configuration" button in Quickstart panel, to apply the selected Quickstart setting on demand.
 * Improved GUI responsiveness.
@@ -231,7 +261,7 @@
 * Fixed bug using 100% CPU usage while in GUI.
 * Internal bugfixes, cleanup and improvements.
 
-### v2.8 beta
+## v2.8 beta
 * Added GCC Profiler options in Makefile.
 * Internal code cleanup in GUI.
 * Fixed GUI bug where you could not navigate to the Shutdown button using the keyboard/joystick.
@@ -326,7 +356,7 @@
 * Merged Android port changes from Lubomyr's repo.
 * Fixed CD32 resolution was lower than normal.
 
-### v2.5 beta
+## v2.5 beta
 * Added profiler option in Makefile
 * Fixed vertical centering on non-Picasso screens.
 * Removed unused code.
@@ -341,7 +371,7 @@
 
 
 
-### v2.1:
+## v2.1:
 * Added Line Doubling mode for Interlace resolutions
 * Added multi-threaded drawing routines to improve performance
 * Improved emulation accuracy
