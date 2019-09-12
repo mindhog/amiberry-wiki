@@ -2,7 +2,7 @@
 * Updated from latest WinUAE sources
 * Updated JIT engine from latest TomB's changes
 * Support for RPI4 (both 32-bit and 64-bit)
-* New 64-bit targets for various platforms
+* New 32-bit and 64-bit targets for various platforms
 * WHDLoad booter updates and bugfixes
 * Removed unused files
 * Fixed #456: Don't try to open the GUI before parsing the command line
