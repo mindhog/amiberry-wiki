@@ -3,6 +3,7 @@
 * Updated JIT engine from latest TomB's changes
 * Support for RPI4 (both 32-bit and 64-bit)
 * New 32-bit and 64-bit targets for various platforms
+* Fixed bug in GUI, where Buttons would not be triggered unless the mouse was also moved while clicking
 * WHDLoad booter updates and bugfixes
 * Removed unused files
 * Fixed #456: Don't try to open the GUI before parsing the command line
