@@ -10,8 +10,7 @@ At this time KMSDRM is NOT supported. You must run X11.
 
 * Troubleshooting
 Have problem with sound?
-Add `tsched=0`into /etc/pulse/default.pa like this:
-
-.ifexists module-udev-detect.so
-load-module module-udev-detect tsched=0
-.else
+Add `tsched=0`into /etc/pulse/default.pa like this: <br />
+`.ifexists module-udev-detect.so`<br />
+`load-module module-udev-detect tsched=0` <br />
+`.else`
