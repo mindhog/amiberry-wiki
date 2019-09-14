@@ -1,0 +1,17 @@
+Raspberry Pi 3 and 4 supports running 64bit OS. There's not a official support yet, but both Arch Linux ARM and Manjaro ARM (which is a Arch Linux derivative) has a variant. Arch Linux only supports (at this time) 64bit on Raspberry Pi 3, while Manjaro ARM supports (only?) Raspberry Pi 4. 
+
+After installation start by installing the needed dependencies: 
+`pacman -S make g++ git sdl2 sdl2_ttf sdl2_image libxml2 flac mpg123 libmpeg2 `
+
+Fetch amiberry (at the time of this, you need to checkout the dev-branch) and compile it like this:
+`make PLATFORM=pi64`
+
+At this time KMSDRM is NOT supported. You must run X11.
+
+* Troubleshooting
+Have problem with sound?
+Add `tsched=0`into /etc/pulse/default.pa like this:
+
+.ifexists module-udev-detect.so
+load-module module-udev-detect tsched=0
+.else
