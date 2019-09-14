@@ -3,6 +3,8 @@
 * Updated JIT engine from latest TomB's changes
 * Support for RPI4 (both 32-bit and 64-bit)
 * New 32-bit and 64-bit targets for various platforms
+* Optimized Makefile by removing duplicate platform flags and keeping only those that provided performance benefits
+* Makefile changes: the target binary is now always named `amiberry` regardless of platform
 * Fixed bug in GUI, where Buttons would not be triggered unless the mouse was also moved while clicking
 * WHDLoad booter updates and bugfixes
 * Removed unused files
