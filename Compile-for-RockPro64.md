@@ -11,9 +11,9 @@ sudo apt install mercurial
 
 Install the necessary dependencies:
 ```
-apt build-dep libsdl2 libsdl2-ttf libsdl2-image
-apt remove -y libsdl2* --purge
-apt install libgbm-dev libxml2-dev libflac-dev libmpg123-dev libmpeg2-4-dev
+sudo apt build-dep libsdl2 libsdl2-ttf libsdl2-image
+sudo apt remove -y libsdl2* --purge
+sudo apt install libgbm-dev libxml2-dev libflac-dev libmpg123-dev libmpeg2-4-dev
 ```
 
 Then follow these steps to download and configure SDL2:
