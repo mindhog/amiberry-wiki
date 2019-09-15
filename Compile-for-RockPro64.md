@@ -28,7 +28,7 @@ make -j4 && sudo make install
 Once SDL2 is compiled and installed, you can also add SDL2-image:
 ```
 cd ~/projects
-wget https://libsdl.org/projects/SDL_image/release/SDL2_image-2.0.4.tar.gz
+wget https://libsdl.org/projects/SDL_image/release/SDL2_image-2.0.5.tar.gz
 tar zxvf SDL2_image-2.0.4.tar.gz
 cd SDL2_image-2.0.4
 ./configure
@@ -37,7 +37,7 @@ make -j4 && sudo make install
 Then we need to do the same for SDL2-ttf:
 ```
 cd ~/projects
-wget https://libsdl.org/projects/SDL_ttf/release/SDL2_ttf-2.0.14.tar.gz
+wget https://libsdl.org/projects/SDL_ttf/release/SDL2_ttf-2.0.15.tar.gz
 tar zxvf SDL2_ttf-2.0.14.tar.gz
 cd SDL2_ttf-2.0.14
 ./configure
