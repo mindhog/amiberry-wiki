@@ -2,7 +2,7 @@ Raspberry Pi 3 and 4 supports running 64bit OS. There's not a official support y
 
 After installation start by updating the system and then installing the needed dependencies: <br />
 `pacman -Suy && reboot` <br />
-`pacman -S make g++ git sdl2 sdl2_ttf sdl2_image libxml2 flac mpg123 libmpeg2 `
+`pacman -S base-devel git sdl2 sdl2_ttf sdl2_image libxml2 flac mpg123 libmpeg2 `
 
 Fetch amiberry (at the time of this, you need to checkout the dev-branch) and compile it like this:
 `git clone https://github.com/midwan/amiberry.git -b dev amiberry-dev && cd amiberry-dev` <br />
