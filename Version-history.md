@@ -30,7 +30,7 @@
 * Fixed several compiler warnings
 * Fixed Fullscreen option would not be honored when changing some options in the Display Panel
 * Small optimizations for speed improvements
-
+* Fixed CD32 default modes should use Overscan (e.g. autoloading .cue/bin images)
 
 ## v2.25
 * Implemented missing SBTC_RELEASESTRPTR in bsdsocket.library
