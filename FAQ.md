@@ -30,6 +30,7 @@
 - Change the value of that line to `yes` and save the file again.
 - Restart the emulator for the changes to take effect.
 A new file named `amiberry_log.txt` will be created in the same location the emulator was started from.
+Note: Make sure that the user running the emulator has permissions to create the file!
 
 ### **Q: Can I enable Scanlines by default for all games?**
 
