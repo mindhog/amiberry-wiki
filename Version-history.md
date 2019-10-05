@@ -31,6 +31,8 @@
 * Fixed Fullscreen option would not be honored when changing some options in the Display Panel
 * Small optimizations for speed improvements
 * Fixed CD32 default modes should use Overscan (e.g. autoloading .cue/bin images)
+* Increased maximum RAM for Amiga environment to 512MB Z3, 128MB Proc. slot
+* Implemented #412: Added new option in `amiberry.conf` to control swapping LWin/RWin with LAlt/RAlt keys.
 
 ## v2.25
 * Implemented missing SBTC_RELEASESTRPTR in bsdsocket.library
