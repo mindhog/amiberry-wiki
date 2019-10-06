@@ -39,7 +39,7 @@ For this, Amiberry follows the conventions of [RetroArch](http://www.retroarch.c
 
 If you are using a pre-packaged system, such as RetroPie, controller mapping, a retroarch configuration file should be created on installation, and you may be able to skip this section.
 
-Typically, Amiberry is looking for a config file named <Your joystick name>.cfg e.g. 
+Typically, Amiberry is looking for a config file named "Your-joystick-name".cfg: 
 ```
 Xin-Mo Xin-Mo Dual Arcade.cfg
 ```
