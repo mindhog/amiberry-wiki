@@ -37,15 +37,43 @@ In order to ensure your controller is laid out appropriately, regardless of butt
 
 For this, Amiberry follows the conventions of [RetroArch](http://www.retroarch.com/), as an existing standard. This is also used by the popular emulation distro RetroPie. RetroArch controller maps (.cfg files) are simply plain text files which are used to associate any part of a device (buttons, axis etc) to specific actions - this means you will be able to get the same function regardless of device used.
 
-If you are using a pre-packaged system, such as RetroPie, controller mapping, your controller will have already had a RetroArch configuration set up, and you can skip this section.
+If you are using a pre-packaged system, such as RetroPie, controller mapping, a retroarch configuration file should be created on installation, and you may be able to skip this section.
+
+Typically, Amiberry is looking for a config file named <Your joystick name>.cfg e.g. 
+```
+Xin-Mo Xin-Mo Dual Arcade.cfg
+```
+
+You should explicitly choose the folder containing your retroarch joystick autoconfig file in the amiberry GUI and select the "rescan paths" button. If you do not have an autoconfig file, it may be necessary to create one in RetroArch beforehand (see the RetroArch documentation for information on how to do this).
+
+If you require the creation of your own `.cfg` file, or wish to use a layout specifically for Amiberry, you can create a file specifically for this purpose with a plain text editor.
+
+If you find that your joystick / D-Pad does not work but the buttons seem to be working OK, it may be an issue with one of the references in the autoconfig - Try replacing these lines:
+
+```
+input_up_axis = "-1"
+input_down_axis = "+1"
+input_left_axis = "-0"
+input_right_axis = "+0"
+```
+With these:
+```
+input_l_y_minus_axis = "-1"
+input_l_y_plus_axis = "+1"
+input_l_x_minus_axis = "-0"
+input_l_x_plus_axis = "+0"
+```
+
+(This autoconfig would be typical for controllers set up with a D-pad but no left analog stick).
+
+As mentioned before, the config file must match the name of the device, as it appears in the Amiberry Input Panel's Port drop-downs. 
+
+If you are unable to read the whole of the name from here, you can used `jstest /dev/input/js0` (if using `sdl2-jstest` this is shown after `-p1name`) and append the file name with '.cfg' (you should ensure that any .txt extension is removed) for example, `Sony PLAYSTATION(R)3 Controller.cfg` is an example  filename for a common Sony Playstation DS3 controller, and will mirror the support for this controller previously provided with UAE4ARM. However, you should verify if this is correct for your specific controller (even if using a Sony PS3 controller) as this can differ depending on model number.
+
+If you are not using an existing RetroArch system build such as RetroPie, it is recommended you save the .cfg file to a `Controllers` sub-folder within Amiberry's installed location, reference it from the "Paths" part of the GUI and use the "Rescan paths" button.
 
 
-If you require the creation of your own `.cfg` file, or wish to use a layout specifically for Amiberry, you can create a file for this purpose with a plain text editor.
-
-You must name the file after the device, as it appears in the Amiberry Input Panel's Port drop-downs. If you are unable to read the whole of the name from here, you can used `jstest /dev/input/js0` (if using `sdl2-jstest` this is shown after `-p1name`) and append the file name with '.cfg' (you should ensure that any .txt extension is removed) for example, `Sony PLAYSTATION(R)3 Controller.cfg` is an example  filename for a common Sony Playstation DS3 controller, and will mirror the support for this controller previously provided with UAE4ARM. However, you should verify if this is correct for your specific controller (even if using a Sony PS3 controller) as this can differ depending on model number.
-
-If you are not using an existing RetroArch system build such as RetroPie, it is recommended you save the .cfg file to a `Controllers` sub-folder within Amiberry's installed location.
-
+An example configuration is provided below: 
 
 ```
 input_up_btn = "4"
