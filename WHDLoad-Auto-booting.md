@@ -85,17 +85,23 @@ When loading a game, if an equivalent .uae config  file for the game is found in
 
 <br><br>
 
-### Host Specific Settings (The User's Specific Requirments)
+### Host Specific Settings (The User's Specific Requirements)
 
-In the file `whdboot/hostprefs.conf` you can specify a number of options to be used as the defaults when running a game in this way. These relate to general Amiberry settings. These are generally used to decide what controller or non-game specific settings you would like applied to the game on loading. Examples are given (although commented out) in the provided file.
+In the file `whdboot/hostprefs.conf` you can specify input options to be used as the defaults for all games using WHDLoad. This file interacts with the whdload_db.xml file - For example, if the PRIMARY CONTROL tag in the whdload_db.xml file for a specific game lists "JOYSTICK" then, the settings CONTROLLER_1 through 4 are utilized as the standard configuration.
+
+If the PRIMARY CONTROL tag lists "MOUSE" then CONTROLLER_MOUSE_1 through 2 are used as the standard configuration instead. This can be used to the user's advantage to configure for example, games with 2 joysticks, vs one-player games with mouse & keyboard only.
+
+Note that in this context "joy0" typically indicates the keyboard emulating a joystick.
+
+An example is given below:
 
 ```
-;CONTROLLER_1=joy1
-;CONTROLLER_2=joy2
+CONTROLLER_1=joy1
+CONTROLLER_2=joy2
 ;CONTROLLER_3=joy0
 ;CONTROLLER_4=joy3
-;CONTROLLER_MOUSE_1=joy2
-;CONTROLLER_MOUSE_2=joy1
+CONTROLLER_MOUSE_1=mouse
+CONTROLLER_MOUSE_2=joy0
 ;RETROARCH_QUIT=TRUE
 ;RETROARCH_MENU=TRUE
 ;RETROARCH_RESET=TRUE
@@ -107,3 +113,5 @@ In the file `whdboot/hostprefs.conf` you can specify a number of options to be u
 ;ASPECT_RATIO_FIX=TRUE
 ;FRAMESKIP=TRUE
 ```
+
+This would configure the emulator to use joypad 1 and joypad 2 when PRIMARY CONTROL = JOYSTICK in whdload_db.xml and mouse & keyboard when PRIMARY CONTROL = MOUSE.
