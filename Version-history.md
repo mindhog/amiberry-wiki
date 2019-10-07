@@ -33,6 +33,7 @@
 * Fixed CD32 default modes should use Overscan (e.g. autoloading .cue/bin images)
 * Increased maximum RAM for Amiga environment to 512MB Z3, 128MB Proc. slot
 * Implemented #412: Added new option in `amiberry.conf` to control swapping LWin/RWin with LAlt/RAlt keys.
+* Implemented #366: Option to disable Joystick control in GUI (in amiberry.conf)
 
 ## v2.25
 * Implemented missing SBTC_RELEASESTRPTR in bsdsocket.library
