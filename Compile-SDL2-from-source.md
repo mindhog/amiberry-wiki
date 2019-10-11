@@ -47,8 +47,8 @@ Currently, the best-performing version on the RPI, is one using the DispmanX bac
 ### ...and SDL2_ttf:
 
 `cd ~` <br />
-`wget https://libsdl.org/projects/SDL_ttf/release/SDL2_ttf-2.0.14.tar.gz` <br />
-`tar zxvf SDL2_ttf-2.0.14.tar.gz` <br />
-`cd SDL2_ttf-2.0.14` <br />
+`wget https://libsdl.org/projects/SDL_ttf/release/SDL2_ttf-2.0.15.tar.gz` <br />
+`tar zxvf SDL2_ttf-2.0.15.tar.gz` <br />
+`cd SDL2_ttf-2.0.15` <br />
 `./configure && make -j $(nproc) && `<br />
 `sudo make install`<br/>
