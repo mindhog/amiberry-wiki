@@ -38,9 +38,9 @@ Currently, the best-performing version on the RPI, is one using the DispmanX bac
 ### Next, we need SDL2_image:
 
 `cd ~` <br />
-`wget https://libsdl.org/projects/SDL_image/release/SDL2_image-2.0.4.tar.gz` <br />
-`tar zxvf SDL2_image-2.0.4.tar.gz`<br />
-`cd SDL2_image-2.0.4`<br />
+`wget https://libsdl.org/projects/SDL_image/release/SDL2_image-2.0.5.tar.gz` <br />
+`tar zxvf SDL2_image-2.0.5.tar.gz`<br />
+`cd SDL2_image-2.0.5`<br />
 `./configure && make -j $(nproc) && `<br />
 `sudo make install`<br/>
 
