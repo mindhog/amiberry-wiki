@@ -81,3 +81,14 @@ Amiberry will initialize and use the first detected controller for navigation in
 
 ***
 
+### **`use_sdl2_render_thread`**
+
+Use a separate thread when rendering SDL2 textures. This might provide a performance boost, but it's not supported in all SDL2 back-ends (e.g. works fine under X11 but fails on KMSDRM/console on RPI4).
+
+**Possible values:** `yes` or `no`
+
+**Default value:** `no` (unless you have `USE_RENDER_THREAD` defined when compiling, in which case it's set to `yes`)
+
+**Example:** `use_sdl2_render_thread=yes`
+
+***
