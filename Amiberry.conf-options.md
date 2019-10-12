@@ -1,0 +1,83 @@
+## Description
+Amiberry includes a generic config file named `amiberry.conf`, which controls several default options that apply before/without loading a specific `.uae` config.
+
+## Location
+The `amiberry.conf` file is distributed with the release packages of Amiberry, but it's also recreated by Amiberry itself when you use the "Scan for ROMs" function. It's located in the `<amiberry>/conf/` directory, where `<amiberry>` is where you have the binary located.
+
+## Options
+Below is a description of what options are available and what their purpose is:
+
+***
+
+### **`Quickstart`**
+
+Controls if the Quickstart Panel should be the default, when opening the Amiberry GUI.
+
+**Possible values:** `0` (disabled) or `1` (enabled)
+
+**Default value:** `1` (Quickstart is the selected Panel when the GUI opens up for the first time.)
+
+**Example:** `quickstart=1`
+
+***
+
+### **`read_config_descriptions`**
+
+Controls if Amiberry should open each config file and read the Description field, when showing the list of available Configs in the related Panel. This operation takes time, so it will slow down scanning the config list if you have a lot of files there. If you disable it, the list will show faster but you won't see the Description field in the list.
+
+**Possible values:** `yes` or `no`
+
+**Default value:** `yes` (Read all config file descriptions)
+
+**Example:** `read_config_descriptions=yes`
+
+***
+
+### **`write_logfile`**
+
+If set to `yes`, Amiberry will attempt to write a logfile named `amiberry_log.txt` with information during normal operation. This is mostly useful for debugging and troubleshooting purposes. The logfile will be written in the same directory Amiberry is in, so make sure the user has permissions to create a new file there (otherwise it will silently fail to create it).
+
+**Possible values:** `yes` or `no`
+
+**Default value:** `no` (Don't create a logfile)
+
+**Example:** `write_logfile=yes`
+
+***
+
+### **`scanlines_by_default`**
+
+If set to `yes`, Amiberry will enable Scanlines as Line Mode by default. Scanlines come with a performance hit (since double the amount of lines need to be drawn on screen), so they are disabled by default. If the resolution is not enough (e.g. if you have < 540 lines in vertical), then this option will do nothing as Scanlines/Line Doubling cannot be shown in such low resolutions.
+
+**Possible values:** `yes` or `no`
+
+**Default value:** `no`
+
+**Example:** `scanlines_by_default=yes`
+
+***
+
+### **`swap_win_alt_keys`**
+
+This option will swap the LWin/RWin keys with LAlt/RAlt for all operations. It's useful for keyboards that may not have 2 Win keys and no Menu key, but it will take over the real Alt keys under emulation (you won't be able to use Alt in the Amiga environment, as it will be intercepted as an Amiga key).
+
+**Possible values:** `yes` or `no`
+
+**Default value:** `no`
+
+**Example:** `swap_win_alt_keys=yes`
+
+***
+
+### **`gui_joystick_control`**
+
+Amiberry will initialize and use the first detected controller for navigation in the GUI. You can use this option to disable that behavior, if you wish.
+
+**Possible values:** `yes` or `no`
+
+**Default value:** `yes`
+
+**Example:** `gui_joystick_control=no`
+
+***
+
