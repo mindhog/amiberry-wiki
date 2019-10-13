@@ -34,6 +34,12 @@
 * Increased maximum RAM for Amiga environment to 512MB Z3, 128MB Proc. slot
 * Implemented #412: Added new option in `amiberry.conf` to control swapping LWin/RWin with LAlt/RAlt keys.
 * Implemented #366: Option to disable Joystick control in GUI (in amiberry.conf)
+* Removed SDL1 code - Amiberry is now SDL2-only
+* Implemented new target: Dispmanx (with SDL2 for everything else except graphics). This is a replacement for the old SDL1 targets, especially for platforms like RetroPie.
+* Added support for the latest 3.1.4 ROMs for A4000 and A500 models
+* The Makefile will now error out if an invalid target is specified
+* Made USE_RENDER_THREAD an option in the `amiberry.conf` file
+* Removed no longer needed `USE_SDL2` definition from Makefile
 
 ## v2.25
 * Implemented missing SBTC_RELEASESTRPTR in bsdsocket.library
