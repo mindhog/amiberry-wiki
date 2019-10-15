@@ -48,7 +48,7 @@ Please wait for the Amiberry game database to be released. A download feature wi
 
 This project is all about continuous improvement, and feedback from the users which will improve the experience for everyone is key to that. If you have tweeked or improved settings for any game, whether that be adding memory requirements, switching to 'mouse' control, or setting you have simply found that the name the game is spelt incorrectly, then you have something of value to contribute.
 
-Please watch-this-space for the upcoming Amiberry games database at: **http://whdload.rasterbar.xyz/**
+Please watch-this-space for the upcoming Amiberry games database at: **https://github.com/HoraceAndTheSpider/Amiberry-XML-Builder/**
 
 Thanks come from all of the developers for anyone who submits information in this way, and you may even find yourself on a Hall of Fame!
 
