@@ -87,11 +87,11 @@ When loading a game, if an equivalent .uae config  file for the game is found in
 
 ### Host Specific Settings (The User's Specific Requirements)
 
-In the file `whdboot/hostprefs.conf` you can specify input options to be used as the defaults for all games using WHDLoad. This file interacts with the whdload_db.xml file - For example, if the PRIMARY CONTROL tag in the whdload_db.xml file for a specific game lists "JOYSTICK" then, the settings CONTROLLER_1 through 4 are utilized as the standard configuration.
+In the file `whdboot/hostprefs.conf` you can specify input options to be used as the defaults for all games using WHDLoad. This file interacts with the whdload_db.xml file - For example, if the PRIMARY CONTROL tag in the `whdload_db.xml` file for a specific game lists "JOYSTICK" then, the settings CONTROLLER_1 through 4 from the `hostprefs.conf` file are utilized as the standard configuration.
 
-If the PRIMARY CONTROL tag lists "MOUSE" then CONTROLLER_MOUSE_1 through 2 are used as the standard configuration instead. This can be used to the user's advantage to configure for example, games with 2 joysticks, vs one-player games with mouse & keyboard only.
+If the PRIMARY CONTROL tag for the game in `whdload_db.xml` lists "MOUSE" as the primary controller, then the controllers mapped to CONTROLLER_MOUSE_1 & CONTROLLER_MOUSE_2 in `hostprefs.conf` will over-ride the settings for CONTROLLER_1 & CONTROLLER_2 in the emulator. This can be used to the user's advantage to allow different settings to be used for mouse/keyboard & joystick based games, whilst keeping all of the controllers connected.
 
-Note that in this context "joy0" typically indicates the keyboard emulating a joystick.
+Note that in this context "joy0" indicates the keyboard emulating a joystick.
 
 An example is given below:
 
@@ -114,4 +114,4 @@ CONTROLLER_MOUSE_2=joy0
 ;FRAMESKIP=TRUE
 ```
 
-This would configure the emulator to use joypad 1 and joypad 2 when PRIMARY CONTROL = JOYSTICK in whdload_db.xml and mouse & keyboard when PRIMARY CONTROL = MOUSE.
+This would configure the emulator to use joystick 1 and joystick 2 when PRIMARY CONTROL = JOYSTICK in whdload_db.xml and to use the connected mouse mouse and joystick emulation by the keyboard when PRIMARY CONTROL = MOUSE (note that for anything requiring direct use of the keyboard as a keyboard, no mapping is necessary - the keyboard is treated as a fully integrated part of the Amiga, even if it may be connected as a peripheral in real-life applications)
