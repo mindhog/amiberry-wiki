@@ -1,6 +1,6 @@
 ### Requirements:
 * This version has been tested with the Armbian Buster
-mainline based kernel 4.19.y
+mainline based kernel 4.19.y (https://www.armbian.com/tinkerboard/)
 
 * It's also tested and works well with the ROTT (RetroPie On The Tinkerboard) image, which is based on TinkerOS:
 https://www.tinkerboarding.co.uk/forum/thread-522-page-15.html
