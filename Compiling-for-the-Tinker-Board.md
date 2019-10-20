@@ -58,7 +58,7 @@ and reboot
 ***
 
 ### Known issues:
-* If you set CPU to Fastest Possible, the frame rate is below the normal (less than 50 FPS for ECS/AGA, less than 60 FPS for P96 modes). The CPU performance is good, but you can't use it for games/demos. Use a lower CPU speed setting for that (e.g. 25 MHz).
+* If you set CPU to Turbo, the frame rate may be below the normal (less than 50 FPS for ECS/AGA, less than 60 FPS for P96 modes). The CPU performance is good, but you can't use it for games/demos. Use a lower CPU speed setting for that.
 * Get a purple/pink line on the left part of the screen? Power down and up your monitor (it may take a few times)
 * Want sound out of the 3.5mm audio jack?
 `sudo apt install pulseaudio-utils pulseaudio`
