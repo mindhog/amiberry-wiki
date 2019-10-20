@@ -1,5 +1,5 @@
 ### Requirements:
-* This version has been tested with the Armbian Armbian Buster
+* This version has been tested with the Armbian Buster
 mainline based kernel 4.19.y
 
 * It's also tested and works well with the ROTT (RetroPie On The Tinkerboard) image, which is based on TinkerOS:
