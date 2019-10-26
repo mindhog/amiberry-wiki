@@ -31,7 +31,7 @@
 * Fixed Fullscreen option would not be honored when changing some options in the Display Panel
 * Small optimizations for speed improvements
 * Fixed CD32 default modes should use Overscan (e.g. autoloading .cue/bin images)
-* Increased maximum RAM for Amiga environment to 512MB Z3, 128MB Proc. slot
+* Increased maximum RAM for Amiga environment to 1GB Z3, 128MB Proc. slot
 * Implemented #412: Added new option in `amiberry.conf` to control swapping LWin/RWin with LAlt/RAlt keys.
 * Implemented #366: Option to disable Joystick control in GUI (in amiberry.conf)
 * Removed SDL1 code - Amiberry is now SDL2-only
@@ -45,7 +45,6 @@
 * Fixed could not use cursor keys inside TextBoxes #298
 * Fixed multiple rows for the default paths in config files
 * Set Z3 RAM instead of Mainboard RAM by default, on big box Amigas
-* Increased maximum Z3 RAM to 1GB
 * Use "default.uae" config if found in conf/ by default
 
 ## v2.25
