@@ -40,6 +40,13 @@
 * The Makefile will now error out if an invalid target is specified
 * Made USE_RENDER_THREAD an option in the `amiberry.conf` file
 * Removed no longer needed `USE_SDL2` definition from Makefile
+* PCMCIA attribute image support fix, slot was not enabled at reset
+* Fixed custom ROMs would not show in GUI if we loaded config
+* Fixed could not use cursor keys inside TextBoxes #298
+* Fixed multiple rows for the default paths in config files
+* Set Z3 RAM instead of Mainboard RAM by default, on big box Amigas
+* Increased maximum Z3 RAM to 1GB
+* Use "default.uae" config if found in conf/ by default
 
 ## v2.25
 * Implemented missing SBTC_RELEASESTRPTR in bsdsocket.library
