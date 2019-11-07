@@ -11,22 +11,23 @@ Fetch amiberry (at the time of this, you need to checkout the dev-branch) and co
 You can run amiberry both under X11 and KMS (console).
 If running it with KMSDRM, make sure `amiberry.conf` has `use_sdl2_render_thread=no`
 
-* Troubleshooting
+### Troubleshooting
 Have problem with the sound sounding like garbage?
 Add `tsched=0`into /etc/pulse/default.pa like this: <br />
 `.ifexists module-udev-detect.so`<br />
 `load-module module-udev-detect tsched=0` <br />
 `.else`
 
-* DispmanX
+## DispmanX
 You could also use this very unsupported way of speeding up the emulation by using DispmanX, but it requires some fiddeling.
 
-`git clone https://github.com/raspberrypi/userland.git`
+`git clone https://github.com/raspberrypi/userland.git`<br />
 `cd userland`
-IF you system does not have the `arch` command (Arch Linux and Manjaro doesnt, but Ubuntu might have) edit `buildme` and replace `arch` after `ARCH=` with `$(uname -m)`
-`./buildme --aarch64`
 
-Compile amiberry like so:
+IF you system does not have the `arch` command (Arch Linux and Manjaro doesnt, but Ubuntu might have) edit `buildme` and replace `arch` after `ARCH=` with `$(uname -m)`
+
+`./buildme --aarch64`<br />
+Compile amiberry like so:<br />
 `make PLATFORM=pi64-dispmanx`
 
 Create the file `/etc/udev/rules.d/10-vchiq-permissions.rules`
