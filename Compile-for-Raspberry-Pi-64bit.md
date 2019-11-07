@@ -30,6 +30,6 @@ Compile amiberry like so:
 `make PLATFORM=pi64-dispmanx`
 
 Create the file `/etc/udev/rules.d/10-vchiq-permissions.rules`
-and insert: `SUBSYSTEM=="vchiq",GROUP="video",MODE="0660"'`
+and insert: `SUBSYSTEM=="vchiq",GROUP="video",MODE="0660"`
 Add yourself into the `video` group if your not already there: `usermod -a -G video [your_username]` 
 Reboot, then you are ready to start amiberry.
