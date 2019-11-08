@@ -46,6 +46,8 @@
 * Fixed multiple rows for the default paths in config files
 * Set Z3 RAM instead of Mainboard RAM by default, on big box Amigas
 * Use "default.uae" config if found in conf/ by default
+* Added 64-bit RPI target with Dispmanx
+* Fixed controller mappings would not get loaded correctly in some cases
 
 ## v2.25
 * Implemented missing SBTC_RELEASESTRPTR in bsdsocket.library
