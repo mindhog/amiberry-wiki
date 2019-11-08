@@ -9,13 +9,13 @@ Go in the directory where you have cloned the amiberry sources, then type:
 
 `git submodule update --init` (this will populate and update the capsimg submodule included)
 
-`cd capsimg`
+`cd external/capsimg`
 
-`./bootstrap`
+`./bootstrap.fs`
 
-`./configure`
+`./configure.fs`
 
-`make -j 4`
+`make -f Makefile.fs`
 
 If all went well, you should have a library file compiled in the current directory:
 
