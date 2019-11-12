@@ -47,3 +47,6 @@ Note: Scanlines requires that Line Doubling is also enabled, which will cause a 
 ### **Q: When the emulator starts up, I get a few warning messages (MESA-LOADER: failed to retrieve device information) on the console. Is this a problem?**
 
 **A:** This is due to a known bug in libdrm (https://bugs.launchpad.net/raspbian/+bug/1656930). It's harmless and you can ignore it.
+
+### **Q: Amiberry doesn't startup, but everything else looks normal**
+**A:** Check your gpu_mem settings. `gpu_mem` needs to be set to (minimum) 32 in `config.txt`
