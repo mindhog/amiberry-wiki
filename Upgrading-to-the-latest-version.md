@@ -25,7 +25,7 @@ and then proceed to compile as usual, with:
 - `make -j2 PLATFORM=rpi3` (replace `rpi3` with `rpi2` if you're running on an RPI2 of course)
 
 when it's finished compiling, copy the resulting file in the location Amibian expects it:
-- `cp amiberry-rpi3-sdl1 ..`
+- `cp amiberry ..`
 
 That's it, you can now launch the emulator as usual.
 
@@ -35,4 +35,4 @@ That's it, you can now launch the emulator as usual.
 On all other distros, it should be possible to compile the latest version from source as follows:
 - Clone this repo: `git clone https://github.com/midwan/amiberry`
 - Enter the newly created directory: `cd amiberry`
-- Compile for your target (e.g. for RPI3 using SDL2 with Dispmanx): `make -j2 PLATFORM=rpi3-sdl2-dispmanx`
+- Compile for your target (e.g. for RPI3 using SDL2 with Dispmanx): `make -j2 PLATFORM=rpi3`
