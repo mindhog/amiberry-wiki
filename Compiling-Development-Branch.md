@@ -20,60 +20,35 @@ This does not create a local Git repository for Amiberry, and so this guide shou
 
 ## Dependency Install
 
-All required dependencies for compiling the default SDL1 version of Amiberry can be installed with the following commands;
+All required dependencies for compiling Amiberry can be installed with the following commands;
 
 ```
-sudo apt-get install libxml2-dev
-sudo apt-get install libflac-dev
-sudo apt-get install libmpg123-dev
-sudo apt-get install libmpeg2-4-dev
+sudo apt install libxml2-dev libflac-dev libmpg123-dev libmpeg2-4-dev
 ```
 
-For the SDL1 version of Amiberry, you will additionally need to install the following;
+If you wish to compile SDL2 from source, you will need to consult the separate page for this topic; https://github.com/midwan/amiberry/wiki/Compile-SDL2-from-source
+
+Otherwise, you can install SDL2 from the repositories:
 
 ```
-sudo apt-get install libsdl1.2-dev
-sudo apt-get install libguichan-dev
-sudo apt-get install libsdl-ttf2.0-dev
-sudo apt-get install libsdl-gfx1.2-dev
-```
-
-If you wish to compile the SDL2 version of Amiberry, you will instead need to consult the seperate page for this topic; https://github.com/midwan/amiberry/wiki/Compile-SDL2-from-source
-
-
-## Working Directory Setup
-
-It is ideal to create a working folder for Amiberry from your home location;
-
-```
-cd ~
-mkdir amiberry
-cd amiberry
+sudo apt install libsdl2-dev libsdl2-image-dev libsdl2-ttf-dev
 ```
 
 ## Download Amiberry 
 
-The following lines will download the Amiberry source, unpack and remove the source archive:
+The following lines will download the Amiberry `dev` branch source, in a new directory named `amiberry`:
 
 ```
-cd ~/amiberry/
-sudo wget https://github.com/midwan/amiberry/archive/dev.zip
-sudo unzip dev.zip
-sudo rm dev.zip
+git clone https://github.com/midwan/amiberry -b dev
 ```
 
 ## Compiling the Source
 
-The following commands will then navigate to the unpacked Amiberry location and compile the executeable:
+The following commands will then navigate to the Amiberry location and compile the executable for the RPI4 platform:
 ```
-cd ~/amiberry/amiberry-dev
-sudo make -j 2
+cd amiberry
+make -j2 PLATFORM=rpi4
 ```
-
-**Note:** Amiberry will name it's  according to the target platform specified and therefore you should take note of the named file which is created from the compile. The default platform to compile for is the SDL1 version for the Pi 3. Any other platform should be specified with `PLATFORM=XYX` (Where XYZ is one of the available targets.)
-
-For example:  `amiberry-rpi3-sdl1` will be created by-default when compiling for the Raspberry Pi 3 with no alternative target specified.
-
 
 ## Moving the Executable and Data Files
 
@@ -84,14 +59,13 @@ Files within `whdboot` and `data` may have been changed, and although in many ca
 To simply update the executable for a Raspberry Pi 3 on the RetroPie distribution, you can perform the following operations:
 
 ```
-cd ~/amiberry/amiberry-dev
-sudo rm /opt/retropie/emulators/amiberry/amiberry-rpi3-dev
-sudo cp amiberry-rpi3-sdl1 /opt/retropie/emulators/amiberry/amiberry-rpi3-sdl1
+cd amiberry
+sudo rm /opt/retropie/emulators/amiberry/amiberry
+sudo cp amiberry /opt/retropie/emulators/amiberry/
 ```
 
 You may also wish to remove the development folder once you have completed this process:
 
 ```
-cd ~/amiberry/
-sudo rm -R amiberry-dev
+sudo rm -R amiberry
 ```
