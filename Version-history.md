@@ -1,4 +1,4 @@
-## Current `dev` beta
+## v3.0
 * Updated from latest WinUAE sources
 * Updated JIT engine from latest TomB's changes
 * Support for RPI4 (both 32-bit and 64-bit)
