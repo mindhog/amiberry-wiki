@@ -1,3 +1,6 @@
+## v3.0.1
+* Fixed a glitch which caused graphics corruption/flashes when Fast Copper was enabled
+
 ## v3.0
 * Updated from latest WinUAE sources
 * Updated JIT engine from latest TomB's changes
