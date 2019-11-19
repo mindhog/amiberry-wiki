@@ -1,3 +1,7 @@
+## v3.0.2
+* Fixed centering wouldn't work properly in some games (e.g Banshee AGA/CD32)
+* Improved performance slightly by changing compiler flags
+
 ## v3.0.1
 * Fixed a glitch which caused graphics corruption/flashes when Fast Copper was enabled
 
