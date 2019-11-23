@@ -1,3 +1,7 @@
+## v3.0.3
+* Added UAE Expansion Boot ROM options in GUI
+* Added Display Centering options in GUI
+
 ## v3.0.2
 * Fixed centering wouldn't work properly in some games (e.g Banshee AGA/CD32)
 * Improved performance slightly by changing compiler flags
