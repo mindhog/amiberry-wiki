@@ -1,3 +1,7 @@
+## v3.0.4
+* Fixed #539: Incorrect vsync calculation when using Dispmanx
+* Fixed #537: added version information in -h command-line option
+
 ## v3.0.3
 * Added UAE Expansion Boot ROM options in GUI
 * Added Display Centering options in GUI
