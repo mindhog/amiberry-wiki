@@ -1,3 +1,13 @@
+## v3.0.6
+* Fixed bug where the ROM filename would sometimes be missing the first character
+* Fixed #549: Collision detection was broken in some cases
+
+## v3.0.5
+* DMA debugger sprite register fix
+* Check horizontal scanline max.
+* If Z2 RAM conflicts with PCMCIA address space, disable PCMCIA
+* Synced with latest WinUAE beta sources
+
 ## v3.0.4
 * Fixed #539: Incorrect vsync calculation when using Dispmanx
 * Fixed #537: added version information in -h command-line option
