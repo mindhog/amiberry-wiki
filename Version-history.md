@@ -1,3 +1,6 @@
+## v3.0.7
+* Fixed old configs would break after new version string handling code
+
 ## v3.0.6
 * Fixed bug where the ROM filename would sometimes be missing the first character
 * Fixed #549: Collision detection was broken in some cases
