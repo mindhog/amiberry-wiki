@@ -1,3 +1,10 @@
+## v3.0.8
+* Synced with latest WinUAE updates
+* Fix limit check in custom
+* Fix CD32 CD boot after reset
+* Generate better partition HDF default geometry if size is >= 1000MB
+* More fixes for #542: Some joysticks have no Axes or Buttons (e.g. Wii Remote IR), skip those
+
 ## v3.0.7
 * Fixed old configs would break after new version string handling code
 
