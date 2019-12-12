@@ -92,3 +92,27 @@ Use a separate thread when rendering SDL2 textures. This might provide a perform
 **Example:** `use_sdl2_render_thread=yes`
 
 ***
+
+### **`input_default_mouse_speed`**
+
+A generic setting which overrides the mouse speed for all games.
+
+**Possible values:** integer values (higher numbers = more sensitivity)
+
+**Default value:** `100`
+
+**Example:** `input_default_mouse_speed=45`
+
+***
+
+### **`input_keyboard_as_joystick_stop_keypresses`**
+
+When using keyboards as joysticks, often the joysticks also pressed keys and caused two inputs across varying games. Setting this option to `yes`, these keypresses are ignored.
+
+**Possible values:** `yes` or `no`
+
+**Default value:** `no`
+
+**Example:** `input_keyboard_as_joystick_stop_keypresses=yes`
+
+***
