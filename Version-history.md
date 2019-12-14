@@ -1,3 +1,6 @@
+## v3.0.10
+* Implemented support for SCP images
+
 ## v3.0.9
 * Implemented better support for IPAC controllers
 * Allows 2 joysticks to be recognized on one keyboard plugged in, these can be selected in the options. You can now play 2-player amiga games with an iPac arcade cabinet (using retroarch mapping)
