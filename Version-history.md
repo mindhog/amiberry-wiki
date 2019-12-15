@@ -1,3 +1,7 @@
+## v3.0.11
+* Fixed CD32 emulation would not start after v3.0.7 #556
+* Old border sprite hack disabled (sync with WinUAE latest sources)
+
 ## v3.0.10
 * Implemented support for SCP images
 
