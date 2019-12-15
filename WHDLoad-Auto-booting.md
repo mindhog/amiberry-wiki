@@ -52,36 +52,7 @@ The full list of compatibile / symlinked Kickstart files is detailed in the [Kic
 
 The preferences from an individual game can be loaded in one of two ways; 
 - From the `whdload_db.xml` file
-- From a file named equivalent to the selected file, with the extension changed to `.whd` e.g. `Infection_v1.0.whd` would accompany booting of the file `Infection_v1.0.lha`
-
-The `.whd` file should be placed in the same location as the `whdload_db.xml` file.
-
-If available, the `.whd` file will act as the source for hardware settings, and will take priority over the XML settings. However, this is not stored in the standard .uae file format and is instead specified using the following format;
-
-```
-;PRIMARY_CONTROL=MOUSE/JOYSTICK
-;PORT0=MOUSE/JOY/CD32
-;PORT1=MOUSE/JOY/CD32
-;FAST_COPPER=TRUE
-;CPU=68000/68010/68020/68040
-;BLITTER=NORMAL/WAIT/IMMEDIATE
-;CHIPSET=OCS/ECS/AGA
-;JIT=TRUE
-;CPU_COMPATIBLE=TRUE
-;SCREEN_HEIGHT=216
-;SCREEN_Y_OFFSET=10
-;LINE_DOUBLING=TRUE
-;NTSC=TRUE
-;SPRITES=NONE/PLAYFIELD/SPRITES/FULL
-;FAST_RAM=1/2/4/8
-;Z3_RAM=16/32/64/128
-;CLOCK=7/14/28/MAX
-```
-**Note:** the above values are all commented out using the `;` character in from of each line!
-
-This layout is also used in the `<hardware>` tag within the XML file. The XML file can also contain an identifier for games packages using it's SHA1 value and custom control options within the `<custom_controls>` tag. The latter follows the Amiberry .uae options format. E.g. `joyport2_amiberry_custom_none_south=Right Shift`
-
-When loading a game, if an equivalent .uae config  file for the game is found in the Configurations Path, this (and only this) will be used for the game's individual preferences. This allows the user to create bespoke configurations for individual games, which will not be erased when updating the XML/Database files.
+- When loading a game, if an equivalent .uae config  file for the game is found in the `whdboot/` Path, this (and only this) will be used for the game's individual preferences. This allows the user to create bespoke configurations for individual games, which will not be erased when updating the XML/Database files.
 
 <br><br>
 
