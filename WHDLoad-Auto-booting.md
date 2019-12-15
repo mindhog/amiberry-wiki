@@ -9,7 +9,7 @@ Note: Although Amiberry permits the parsing of .ZIP files into the command line,
 The following archive should exist adjacent to the Amiberry binary file: 
 (These folders/files are provided with Amiberry) 
 
-- `whdboot/boot-data.zip`  must contain the Amiga WHDLoad Booter program.
+- `whdboot/boot-data.zip`  must contain the [Amiga WHDLoad Booter](https://en.wikipedia.org/wiki/WHDLoad) program.
 
 However, an unpacked `whdboot/boot-data` folder may also be used.
  
@@ -62,7 +62,7 @@ In the file `whdboot/hostprefs.conf` you can specify input options to be used as
 
 If the PRIMARY CONTROL tag for the game in `whdload_db.xml` lists "MOUSE" as the primary controller, then the controllers mapped to CONTROLLER_MOUSE_1 & CONTROLLER_MOUSE_2 in `hostprefs.conf` will over-ride the settings for CONTROLLER_1 & CONTROLLER_2 in the emulator. This can be used to the user's advantage to allow different settings to be used for mouse/keyboard & joystick based games, whilst keeping all of the controllers connected.
 
-Note that in this context "joy0" indicates the keyboard emulating a joystick.
+Note that in this context `joy0` indicates the keyboard emulating a joystick.
 
 An example is given below:
 
@@ -85,4 +85,4 @@ CONTROLLER_MOUSE_2=joy0
 ;FRAMESKIP=TRUE
 ```
 
-This would configure the emulator to use joystick 1 and joystick 2 when PRIMARY CONTROL = JOYSTICK in whdload_db.xml and to use the connected mouse mouse and joystick emulation by the keyboard when PRIMARY CONTROL = MOUSE (note that for anything requiring direct use of the keyboard as a keyboard, no mapping is necessary - the keyboard is treated as a fully integrated part of the Amiga, even if it may be connected as a peripheral in real-life applications)
+This would configure the emulator to use joystick 1 and joystick 2 when PRIMARY CONTROL = JOYSTICK in `whdload_db.xml` and to use the connected mouse mouse and joystick emulation by the keyboard when PRIMARY CONTROL = MOUSE (note that for anything requiring direct use of the keyboard as a keyboard, no mapping is necessary - the keyboard is treated as a fully integrated part of the [Amiga](https://https://en.wikipedia.org/wiki/Amiga), even if it may be connected as a peripheral in real-life applications)
