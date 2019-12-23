@@ -4,8 +4,7 @@ After installation start by updating the system and then installing the needed d
 `pacman -Suy && reboot` <br />
 `pacman -S base-devel git sdl2 sdl2_ttf sdl2_image libxml2 flac mpg123 libmpeg2 `
 
-Fetch amiberry (at the time of this, you need to checkout the dev-branch) and compile it like this:
-`git clone https://github.com/midwan/amiberry.git -b dev amiberry-dev && cd amiberry-dev` <br />
+Fetch amiberry and compile it like this:
 `make PLATFORM=pi64 -j4` (only use -j4 if you have >=2GB memory )
 
 You can run amiberry both under X11 and KMS (console).
