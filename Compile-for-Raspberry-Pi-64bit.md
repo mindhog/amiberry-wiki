@@ -1,8 +1,8 @@
 Raspberry Pi 3 and 4 supports running 64bit OS. There's not a official support yet, but both Arch Linux ARM and Manjaro ARM (which is a Arch Linux derivative) has a variant. Arch Linux only supports (at this time) 64bit on Raspberry Pi 3, while Manjaro ARM supports 64bit (only?) Raspberry Pi 4. 
 
 After installation start by updating the system and then installing the needed dependencies: <br />
-`pacman -Suy && reboot` <br />
-`pacman -S base-devel git sdl2 sdl2_ttf sdl2_image libxml2 flac mpg123 libmpeg2 `
+`sudo pacman -Suy && reboot` <br />
+`sudo pacman -S base-devel git sdl2 sdl2_ttf sdl2_image libxml2 flac mpg123 libmpeg2 `
 
 Fetch amiberry and compile it like this:
 `make PLATFORM=pi64 -j4` (only use -j4 if you have >=2GB memory )
@@ -18,8 +18,12 @@ Add `tsched=0`into /etc/pulse/default.pa like this: <br />
 `.else`
 
 ## DispmanX
-You could also use this very unsupported way of speeding up the emulation by using DispmanX, but it requires some fiddeling.
+You could also use this unsupported way of speeding up the emulation by using DispmanX, but it requires some manual work.
 
+First of all, you will need CMake installed in the system:
+`sudo pacman -S cmake`
+
+Then we can clone the following resository:
 `git clone https://github.com/raspberrypi/userland.git`<br />
 `cd userland` <br />
 `./buildme --aarch64` <br />
@@ -28,5 +32,6 @@ Compile amiberry like so: <br />
 
 Create the file `/etc/udev/rules.d/10-vchiq-permissions.rules`
 and insert: `SUBSYSTEM=="vchiq",GROUP="video",MODE="0660"`
+
 Add yourself into the `video` group if you're not already there: `usermod -a -G video [your_username]` 
 Reboot, then you are ready to start amiberry.
