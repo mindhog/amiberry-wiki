@@ -28,5 +28,5 @@ Compile amiberry like so: <br />
 
 Create the file `/etc/udev/rules.d/10-vchiq-permissions.rules`
 and insert: `SUBSYSTEM=="vchiq",GROUP="video",MODE="0660"`
-Add yourself into the `video` group if your not already there: `usermod -a -G video [your_username]` 
+Add yourself into the `video` group if you're not already there: `usermod -a -G video [your_username]` 
 Reboot, then you are ready to start amiberry.
