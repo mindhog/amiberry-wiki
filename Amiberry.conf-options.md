@@ -116,3 +116,40 @@ When using keyboards as joysticks, often the joysticks also pressed keys and cau
 **Example:** `input_keyboard_as_joystick_stop_keypresses=yes`
 
 ***
+
+### **`default_open_gui_key`**
+
+The default key to open the Amiberry GUI, in plain text. The text here will be interpreted by SDL2's SDL_GetKeyFromName() function, to get the actual key code.
+
+**Possible values:** any human-readable text representing a key
+
+**Default value:** `F12`
+
+**Example:** `default_open_gui_key=F6`
+
+***
+
+### **`default_quit_key`**
+
+The default key to Quit the Amiberry emulator, in plain text. The text here will be interpreted by SDL2's SDL_GetKeyFromName() function, to get the actual key code.
+
+**Possible values:** any human-readable text representing a key
+
+**Default value:** none
+
+**Example:** `default_quit_key=F11`
+
+***
+
+### **`rotation_angle`**
+
+If you want the output rotated, you can use this parameter to control by how many degrees it should be rotated.
+This is useful in devices which have a screen with portrait orientation (e.g. the Odroid Go Advance).
+
+**Possible values:** 0, 90, 180, 270, etc.
+
+**Default value:** `0`
+
+**Example:** `rotation_angle=270`
+
+***
