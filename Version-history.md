@@ -1,3 +1,23 @@
+## v3.1.0
+* Implemented touch support for GUI
+* Added NVidia Jetson Nano target
+* Fix MDS CD image detection
+* Disabled render thread by default on RK3399 for smoother graphics performance (#573)
+* Removed special mouse acceleration for Android
+* Updated Amiberry logo
+* Removed junk files from boot-data.zip #574
+* Add faster cycles define for RPI4 64-bit targets
+* Implemented #562: Detach mouse with middle mouse button
+* Added new target: Odroid Go Advance
+* Improved SDL2 config detection
+* Implemented Quickstart Model selection as a commandline option (-model=<model>)
+* Set write_logfile option to default to "no"
+* Added new amiberry.conf options: default_open_gui_key, default_quit_key, rotation_angle
+* Increased default GUI window size to 800x600
+* Fixed JIT 32-bit bug: ORSR/EORSR/ANDSR, LINK/ULNK (e.g. crashed Modeler.FP on startup)
+* Removed obsolete SDL1 files
+* Fixed when using rotation angle the resulting image was cropped
+
 ## v3.0.11
 * Fixed CD32 emulation would not start after v3.0.7 #556
 * Old border sprite hack disabled (sync with WinUAE latest sources)
