@@ -153,3 +153,39 @@ This is useful in devices which have a screen with portrait orientation (e.g. th
 **Example:** `rotation_angle=270`
 
 ***
+
+### **`default_horizontal_centering`**
+
+You can use this option to enable Smart Horizontal Centering by default.
+
+**Possible values:** yes/no
+
+**Default value:** `no`
+
+**Example:** `default_horizontal_centering=yes`
+
+***
+
+### **`default_vertical_centering`**
+
+You can use this option to enable Smart Vertical Centering by default.
+
+**Possible values:** yes/no
+
+**Default value:** `no`
+
+**Example:** `default_vertical_centering=yes`
+
+***
+
+### **`default_scaling_method`**
+
+You can use this option to set the desired Scaling method to use by default.
+
+**Possible values:** -1 (Auto), 0 (Nearest neighbor) or 1 (Linear)
+
+**Default value:** `-1`
+
+**Example:** `default_scaling_method=0` to enable Nearest neighbor scaling by default
+
+***
