@@ -1,3 +1,20 @@
+## v3.1.1
+* Default back to F12 for opening the GUI, if no assigned key was found in the config file
+* Removed unused font from repository
+* JIT: reduced size of emitted code by 30%, improved performance
+* Don't apply Quickstart Model options if we just loaded a config on startup
+* Removed FASTERCYCLES setting for Odroid Go Advance platform
+* Check and reject too large physical block sizes
+* Add `dsk` to autodetected extension list for disks
+* Refactored disk gui information. Show yellow border in OSD if disk is write protected
+* Allow null config status output buffer
+* Do not inject random startup/track step bits if no drive is selected
+* Added `270` as a Height option in the GUI
+* Improved GUI behavior when loading a config file with Width/Height values that did not exist
+* Removed parsing of obsolete Y Offset option from WHDLoad booter
+* Added options in `amiberry.conf` for setting Horizontal / Vertical centering by default
+* Added option in `amiberry.conf` for setting default Scaling Method (Auto, Nearest Neighbor, Linear)
+
 ## v3.1.0
 * Implemented touch support for GUI
 * Added NVidia Jetson Nano target
