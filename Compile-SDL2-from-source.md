@@ -19,7 +19,7 @@ Currently, the best-performing version on the RPI, is one using the DispmanX bac
 
 (Minimal requirements)
 
-`sudo apt-get install libfreetype6-dev libgl1-mesa-dev libgles2-mesa-dev libdrm-dev libgbm-dev libudev-dev libasound2-dev liblzma-dev git build-essential`
+`sudo apt-get install libfreetype6-dev libgl1-mesa-dev libgles2-mesa-dev libdrm-dev libgbm-dev libudev-dev libasound2-dev liblzma-dev libjpeg-dev libtiff-dev libwebp-dev git build-essential`
 
 (...or for the full list of requirements, also add the below)
 
