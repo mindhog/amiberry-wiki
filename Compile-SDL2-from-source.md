@@ -52,3 +52,4 @@ Currently, the best-performing version on the RPI, is one using the DispmanX bac
 `cd SDL2_ttf-2.0.15` <br />
 `./configure && make -j $(nproc) && `<br />
 `sudo make install`<br/>
+`sudo ldconfig -v`<br/>
