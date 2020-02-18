@@ -1,3 +1,11 @@
+## v3.1.2
+* Fixed #581: Could not create HDFs larger than 2GB
+* Guisan: added toggle button widget
+* Reduced CPU usage while using the GUI
+* If the host resolution is less than 800x600, switch to full screen automatically
+* Modernized code and fixed compiler warnings in Guisan widgets
+* Fixed #559: 32-bit JIT caused problems with AmigaOS 3.1.4
+
 ## v3.1.1
 * Default back to F12 for opening the GUI, if no assigned key was found in the config file
 * Removed unused font from repository
