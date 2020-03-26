@@ -1,3 +1,14 @@
+# v3.1.3
+* Better implementation for #540 (Check internet connectivity before downloading WHDLoad Booter XML)
+* JIT: Implemented BFINS (TomB)
+* Fixed #597 (No control with gamepad in GUI in some cases)
+* Fixed #607: GUI would crash if Load Config was pressed without having a config file selected
+* Removed KS 1.1 from Quickstart A500 1.2 config (WinUAE)
+* Simplified interrupt handling, fixed delays (WinUAE)
+* Fixed #609: Screen height would change when changing refresh rate (50/60Hz)
+* Fixed #608: Improved GUI Help documentation
+* Fixed #613: Support for symbolic links from GUI requesters
+
 ## v3.1.2
 * Fixed #581: Could not create HDFs larger than 2GB
 * Guisan: added toggle button widget
