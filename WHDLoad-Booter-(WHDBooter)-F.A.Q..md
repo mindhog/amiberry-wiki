@@ -114,7 +114,7 @@ If you remain unable to resolve issues/glitches, please report them via the 'iss
 
 ## I have changed an individual game's settings with the emulator menu, how do i make sure these are reloaded next time i play the game?
 
-Simply save the .uae file from the Confirgurations panel of Amiberry, and this file (Created by matching the .uae file with the loaded .lha file) will automatically be set when you next load the game, bypassing any XML or .WHD stored settings.
+Simply save the .uae file from the Configurations panel of Amiberry, and this file (Created by matching the .uae file with the loaded .lha file) will automatically be set when you next load the game, bypassing any XML or .WHD stored settings.
 
 If you no longer require a setting file to be loaded, simply delete it using the Configurations panel also.
 
@@ -122,4 +122,4 @@ Please note that `.whd` configuration files are considered deprecated and are no
 
 ## I cannot navigate the Amiberry GUI with my controller.
 
-Only the 'first' controller connected to the system, or the mouse or keyboard (cursors) are currently supported for menu navigation.
+Only the 'first' controller connected to the system, or alternatively the mouse, keyboard (cursors) or touch controls are currently supported for menu navigation.
