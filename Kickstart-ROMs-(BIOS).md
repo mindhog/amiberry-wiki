@@ -1,18 +1,24 @@
 It is essential that you obtain Kickstart ROM files (BIOS files) for running Amiberry. These are avaiable for purchase from the current Amiga rights holders, or you can extract an image of the Kickstart ROM for your existing machine.
 
-At a minimum, you should look to obtain the Kickstart 1.3 rom file in order to run Amiberry, and the A1200 Kickstart 3.1 ROM is essential for running the WHDLoad Auto-Booter. 
+At a minimum, you should look to obtain the Kickstart 1.3 rom file in order to run Amiberry. **The A1200 3.1 Kickstart ROM is essential for running the WHDLoad Auto-Booter. To achieve maximum compatibility please ensure to also obtain the  A600HD 2.05 ROM as well (eg. Barbarian from Palace won't run without it).**
 
-Some known valid Kickstart ROMs are detailed below, and your files can be verified with an Online CRC32 Checker.
-FileName
+Some known valid Kickstart ROMs are detailed below, and your files can be verified with an Online CRC32 Checker. It's recommended to ensure all files below are part of the setup for maximum compatibility and overall smooth user experience.
 
-* Kickstart v3.1 rev 40.68 (1993)(Commodore)(A1200).rom 	 	1483a091 / 1d9aa278
-* Kickstart v1.3 rev 34.5 (1987)(Commodore)(A500-A1000-A2000-CDTV).rom 	c4f0f55f
-* Kickstart v1.2 rev 33.166 (1986)(Commodore)(A1000).rom 	 	TBC
-* Kickstart v3.1 rev 40.60 (1993)(Commodore)(CD32).rom 	 	 	1e62d4a5
-* CD32 Extended-ROM rev 40.60 (1993)(Commodore)(CD32).rom 	 	87746be2
+| Kickstart ROM filename | CRC | Required by WHDLoad Auto-Booter |
+|     :---    |     :---:      | :---: |
+| Kickstart v1.2 r33.180 (1986)(Commodore)(A500-A1000-A2000).rom | a6ce1636 | |
+| Kickstart v1.3 rev 34.5 (1987)(Commodore)(A500-A1000-A2000-CDTV).rom | c4f0f55f | |
+| Kickstart v2.04 rev 37.175 (1991)(Commodore)(A500+).rom | c3bdb240 | |
+| **Kickstart v2.05 r37.350 (1992)(Commodore)(A600HD)[!].rom** | 43b0df7b | ✔️ |
+| Kickstart v3.0 rev 39.106 (1992)(Commodore)(A1200)[!].rom | 6c9b07d2 | |
+| Kickstart v3.1 rev 40.63 (1993)(Commodore)(A500-A600-A2000)[!].rom | fc24ae0d | |
+| **Kickstart v3.1 rev 40.68 (1993)(Commodore)(A1200).rom** | 1483a091 / 1d9aa278 | ✔️ |
+| Kickstart v3.1 rev 40.68 (1993)(Commodore)(A4000).rom | d6bae334 | |
+| Kickstart v3.1 rev 40.60 (1993)(Commodore)(CD32).rom | 1e62d4a5 | |
+| CD32 Extended-ROM rev 40.60 (1993)(Commodore)(CD32).rom | 87746be2 | |
 
-<br>
-<br>
+
+***
 
 ## Kickstart files for the WHDLoad AutoBooter
 
