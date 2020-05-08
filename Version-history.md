@@ -1,3 +1,18 @@
+# v3.1.4 beta
+* cdimage0= worked slightly differently than GUI eject (WinUAE)
+* BPLCON4 sprite bank/bitplane XOR timing (WinUAE)
+* Bumped UAE version to 4.4.0
+* Fixed #633: -cdimage option would not set right flags in config
+* Fixed #628: Removed obsolete "Hide Idle LED" option
+* Fixed LED dropdown options index, was off by one
+* Fixed #635: Don't crash if there's something wrong with the latest WHDLoad XML
+* Updated bundled XML to latest version
+* Improvements for #193: Detect controllers reconnecting and re-initialize them
+
+# v3.1.3.1
+* Minor WinUAE merges
+* Minor update to the usage help text (when running from the command line)
+
 # v3.1.3
 * Better implementation for #540 (Check internet connectivity before downloading WHDLoad Booter XML)
 * JIT: Implemented BFINS (TomB)
