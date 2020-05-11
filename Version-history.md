@@ -8,6 +8,9 @@
 * Fixed #635: Don't crash if there's something wrong with the latest WHDLoad XML
 * Updated bundled XML to latest version
 * Improvements for #193: Detect controllers reconnecting and re-initialize them
+* Fixed bug in GUI, where changing the 24-bit addressing option would not refresh the RAM panel
+* Updated disk.cpp and zfile.cpp from WinUAE
+* Added Smart Centering parameters in WHDLoad booter #637
 
 # v3.1.3.1
 * Minor WinUAE merges
