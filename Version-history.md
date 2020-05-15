@@ -11,6 +11,9 @@
 * Fixed bug in GUI, where changing the 24-bit addressing option would not refresh the RAM panel
 * Updated disk.cpp and zfile.cpp from WinUAE
 * Added Smart Centering parameters in WHDLoad booter #637
+* More updates in inputdevice, devices, custom, picasso96 and cia from the latest WinUAE sources
+* Internal GUI refactoring, modernizing Guisan code and fixing bugs
+* GUI layout improvements, removed custom widgets in favor of improved Guisan standard ones
 
 # v3.1.3.1
 * Minor WinUAE merges
