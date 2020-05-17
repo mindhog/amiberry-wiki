@@ -1,4 +1,4 @@
-# v3.1.4 beta
+# v3.2 beta
 * cdimage0= worked slightly differently than GUI eject (WinUAE)
 * BPLCON4 sprite bank/bitplane XOR timing (WinUAE)
 * Bumped UAE version to 4.4.0
@@ -14,6 +14,10 @@
 * More updates in inputdevice, devices, custom, picasso96 and cia from the latest WinUAE sources
 * Internal GUI refactoring, modernizing Guisan code and fixing bugs
 * GUI layout improvements, removed custom widgets in favor of improved Guisan standard ones
+* Added logfile options to the GUI (Paths panel)
+* Fixed bug where WHDLoad booter would not use the prefs structure passed to it
+* Added new option in Quickstart: WHDLoad auto-config. This allows you to load an .LHA file and have Amiberry automatically set the right configuration for it, if a match is found in the WHDLoad XML file.
+* Fixed GUI window would not resize back to normal after starting emulation with a different window size (X11-only)
 
 # v3.1.3.1
 * Minor WinUAE merges
