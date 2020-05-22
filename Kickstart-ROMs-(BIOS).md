@@ -7,7 +7,7 @@ Some known valid Kickstart ROMs are detailed below, and your files can be verifi
 | Kickstart ROM filename | CRC | Required by WHDLoad Auto-Booter |
 |     :---    |     :---:      | :---: |
 | Kickstart v1.2 r33.180 (1986)(Commodore)(A500-A1000-A2000).rom | a6ce1636 | |
-| Kickstart v1.3 rev 34.5 (1987)(Commodore)(A500-A1000-A2000-CDTV).rom | c4f0f55f | |
+| Kickstart v1.3 rev 34.5 (1987)(Commodore)(A500-A1000-A2000-CDTV).rom | c4f0f55f | ✔️ |
 | Kickstart v2.04 rev 37.175 (1991)(Commodore)(A500+).rom | c3bdb240 | |
 | **Kickstart v2.05 r37.350 (1992)(Commodore)(A600HD)[!].rom** | 43b0df7b | ✔️ |
 | Kickstart v3.0 rev 39.106 (1992)(Commodore)(A1200)[!].rom | 6c9b07d2 | |
