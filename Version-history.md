@@ -17,7 +17,9 @@
 * Added logfile options to the GUI (Paths panel)
 * Fixed bug where WHDLoad booter would not use the prefs structure passed to it
 * Added new option in Quickstart: WHDLoad auto-config. This allows you to load an .LHA file and have Amiberry automatically set the right configuration for it, if a match is found in the WHDLoad XML file.
-* Fixed GUI window would not resize back to normal after starting emulation with a different window size (X11-only)
+* Fixed GUI window would not resize back to normal after starting emulation with a different window size (X11-only).
+* Implemented CPU Idle setting, to help reduce CPU usage and temperature during emulation.
+* Fixed bug where maximum CPU speed settings would not get applied when loading a config, until you changed a CPU setting on the fly.
 
 # v3.1.3.1
 * Minor WinUAE merges
