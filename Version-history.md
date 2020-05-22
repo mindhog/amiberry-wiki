@@ -19,6 +19,8 @@
 * Added new option in Quickstart: WHDLoad auto-config. This allows you to load an .LHA file and have Amiberry automatically set the right configuration for it, if a match is found in the WHDLoad XML file.
 * Fixed GUI window would not resize back to normal after starting emulation with a different window size (X11-only).
 * Implemented CPU Idle setting, to help reduce CPU usage and temperature during emulation.
+* Fixed CPU Fastest speed setting, now actually gives maximum speed to CPU and minimum to chipset.
+* Removed CPU Turbo speed setting, now obsolete since Fastest behaves as expected.
 * Fixed bug where maximum CPU speed settings would not get applied when loading a config, until you changed a CPU setting on the fly.
 
 # v3.1.3.1
