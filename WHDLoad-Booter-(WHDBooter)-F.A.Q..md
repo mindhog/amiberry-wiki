@@ -15,7 +15,7 @@ WHDLoad carries a number of benefits which make it ideal for an emulated game-pl
 * Additional game features including palette fixes
 
 
-WHDLoad performs these tasks by using game-data 'ripped' from the original disks, and a bespoke '.slave' file for each game, which contains game-specific code to appl patches on the original game in order to perform the above functions. Specific game slaves are more developed than others, and the full details of the functions of each are available via the WHDLoad project pages.
+WHDLoad performs these tasks by using game-data 'ripped' from the original disks, and a bespoke '.slave' file for each game, which contains game-specific code to apply patches on the original game in order to perform the above functions. Specific game slaves are more developed than others, and the full details of the functions of each are available via the WHDLoad project pages.
 
 Further information on WHDLoad, and the individual game slaves (including regular updates) and main documentation and bug submission systems, is available from (www.whdload.de).
 
@@ -30,7 +30,7 @@ There should be no need to support JST installs in this project, since all of th
 
 ## What is in the WHDLoad Booter?
 
-The WHDload booter is combination of custom applications and AROS replacement O.S. files that all Amiberry to directly load the contents of pre-installed WHDLoad packages. 
+The WHDload booter is combination of custom applications and AROS replacement O.S. files that allow Amiberry to directly load the contents of pre-installed WHDLoad packages. 
 
 Each archive must contain a single top-level folder, in which one or more .slave files are located. This folder can then be scanned and a slave file selected for 'fast loading' on the next load, which is done by creating an 'auto-startup' file for the specific package.
 
@@ -40,7 +40,9 @@ The booter has been designed for compatibility with the 'RetroPlay' pre-installe
 
 ## I want to get the latest updates for game settings. How can i update the XML data?
 
-Please wait for the Amiberry game database to be released. A download feature will be added to the Amiberry menu.
+The Amiberry game database (XML) is updated every 3 days for new games, and every week for minor updates. 
+
+The latest XML can be automatically downloaded within Amiberry's Paths panel.
 
 ## I'd like to contribute to the wider Project with some game-specific fixes, game-name corrections, etc
 
@@ -48,7 +50,7 @@ Please wait for the Amiberry game database to be released. A download feature wi
 
 This project is all about continuous improvement, and feedback from the users which will improve the experience for everyone is key to that. If you have tweeked or improved settings for any game, whether that be adding memory requirements, switching to 'mouse' control, or setting you have simply found that the name the game is spelt incorrectly, then you have something of value to contribute.
 
-Please watch-this-space for the upcoming Amiberry games database at: **https://github.com/HoraceAndTheSpider/Amiberry-XML-Builder/**
+The automatic script for updating the Amiberry games database is held at: **https://github.com/HoraceAndTheSpider/Amiberry-XML-Builder/** and everyone is welcome to contribute to this.
 
 Thanks come from all of the developers for anyone who submits information in this way, and you may even find yourself on a Hall of Fame!
 
@@ -119,6 +121,12 @@ Simply save the .uae file from the Configurations panel of Amiberry, and this fi
 If you no longer require a setting file to be loaded, simply delete it using the Configurations panel also.
 
 Please note that `.whd` configuration files are considered deprecated and are no longer supported.
+
+## Is it possible to set WHDLoad Custom options, such as Trainers or optional fixes enabled?
+
+These options can be set up the user with the `.uae` configuration for the game. More details are available via:
+
+* https://github.com/midwan/amiberry/wiki/WHDLoad-Auto-booting
 
 ## I cannot navigate the Amiberry GUI with my controller.
 
