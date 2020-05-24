@@ -22,6 +22,12 @@
 * Fixed CPU Fastest speed setting, now actually gives maximum speed to CPU and minimum to chipset.
 * Removed CPU Turbo speed setting, now obsolete since Fastest behaves as expected.
 * Fixed bug where maximum CPU speed settings would not get applied when loading a config, until you changed a CPU setting on the fly.
+* Updated WHDLoad Booter (customizations from the .uae config) #646
+* Removed custom timing values for PAL/NTSC when using JIT
+* Fixed CPU More compatible option was not always enabled when it should
+* Fixed bug for customized DPad using HAT #647
+* Cleared deprecated changes in whdload booter #648
+* Added experimental WIP Auto Height option
 
 # v3.1.3.1
 * Minor WinUAE merges
