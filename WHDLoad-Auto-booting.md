@@ -86,3 +86,25 @@ CONTROLLER_MOUSE_2=joy0
 ```
 
 This would configure the emulator to use joystick 1 and joystick 2 when PRIMARY CONTROL = JOYSTICK in `whdload_db.xml` and to use the connected mouse mouse and joystick emulation by the keyboard when PRIMARY CONTROL = MOUSE (note that for anything requiring direct use of the keyboard as a keyboard, no mapping is necessary - the keyboard is treated as a fully integrated part of the [Amiga](https://https://en.wikipedia.org/wiki/Amiga), even if it may be connected as a peripheral in real-life applications)
+
+
+#### Setting Additional WHDLoad Options/Custom Settings
+
+On first load, the loaded will take from the XML file the slave file and path and if a `.uae` config for the game is present options will be loaded from that. 
+
+The '.uae' file can be manually changed to either select an alternative .slave file within the archive (if multiple slaves are present e.g. where extra levels or data disks are available.) or to add CUSTOM options for trainers/improvements etc. Details of game specific CUSTOM options should be found from [www.whdload.de](www.whdload.de)
+
+Also included is the option to view the WHDLoad splashscreen on loading, which gives details of the custom options available, but does increase the load time and requires the mouse in port 0 for AmigaDOS navigation.
+
+The syntax for these options is as follows;
+```
+whdload_slave=ManualSelection.slave
+whdload_buttonwait=true/false
+whdload_custom1=#
+whdload_custom2=#
+whdload_custom3=#
+whdload_custom4=#
+whdload_custom5=#
+whdload_custom=string
+whdload_showsplash=true/false
+```
