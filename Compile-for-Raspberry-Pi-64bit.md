@@ -17,7 +17,7 @@ You can run amiberry both under X11 and KMS (console).
 If running it with KMSDRM, make sure `amiberry.conf` has `use_sdl2_render_thread=no`
 
 ### DispmanX 
-You could also use this unsupported way of speeding up the emulation somewhat by using DispmanX, but it requires additional packages for Arch Linux ARM and Manjaro. On Raspberry Pi OS this is not needed. You only need to run the `make`  command.
+You could also use this unsupported way of speeding up the emulation somewhat by using DispmanX, but it requires additional packages for Arch Linux ARM and Manjaro. This does not work Raspberry Pi OS 64 (yet?)
 
 First of all, you will need CMake installed in the system:
 `sudo pacman -S cmake`
