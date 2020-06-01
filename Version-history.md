@@ -27,7 +27,8 @@
 * Fixed CPU More compatible option was not always enabled when it should
 * Fixed bug for customized DPad using HAT #647
 * Cleared deprecated changes in whdload booter #648
-* Added experimental WIP Auto Height option
+* Added Auto Height option: automatically adjust the emulated screen height, depending on the detected last drawn line. Overrides the Height setting, works best with Vertical Centering.
+* Fixed Custom Controls panel would not show assigned value in Dropdowns when opening GUI
 
 # v3.1.3.1
 * Minor WinUAE merges
