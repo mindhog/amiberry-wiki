@@ -1,4 +1,4 @@
-Raspberry Pi 3 and 4 supports running 64bit OS. There's not a official support yet, but there are both Arch Linux ARM for the Pi3 and Manjaro ARM for the Pi4, there's also a beta Raspberry Pi OS (previously called Raspbian) that supports both Pi3 and Pi4.
+Raspberry Pi 3 and 4 support running 64bit OS. There are some distros available: Arch Linux ARM for the Pi3 and Manjaro ARM for the Pi4, while there's also a beta 64-bit Raspberry Pi OS (previously called Raspbian) that supports both Pi3 and Pi4.
 
 ### Arch Linux ARM and Manjaro
 After installation start by updating the system and then installing the needed dependencies: <br />
