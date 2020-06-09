@@ -261,3 +261,15 @@ You can use this option to set the default Stereo Separation value. The scale is
 **Example:** `default_stereo_separation=7`
 
 ***
+
+### **`default_joystick_deadzone`**
+
+You can use this option to set the default Joystick Deadzone value. The scale is from 0 to 100.
+
+**Possible values:** 0-100
+
+**Default value:** `33`
+
+**Example:** `default_joystick_deadzone=50`
+
+***
