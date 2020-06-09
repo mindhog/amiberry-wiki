@@ -141,6 +141,30 @@ The default key to Quit the Amiberry emulator, in plain text. The text here will
 
 ***
 
+### **`default_ar_key`**
+
+The default key to trigger the Action Replay or HRTMon, in plain text. The text here will be interpreted by SDL2's SDL_GetKeyFromName() function, to get the actual key code.
+
+**Possible values:** any human-readable text representing a key
+
+**Default value:** `Pause`
+
+**Example:** `default_ar_key=Pause`
+
+***
+
+### **`default_fullscreen_toggle_key`**
+
+The default key to toggle Fullscreen mode, in plain text. The text here will be interpreted by SDL2's SDL_GetKeyFromName() function, to get the actual key code.
+
+**Possible values:** any human-readable text representing a key
+
+**Default value:** none
+
+**Example:** `default_fullscreen_toggle_key=F11`
+
+***
+
 ### **`rotation_angle`**
 
 If you want the output rotated, you can use this parameter to control by how many degrees it should be rotated.
@@ -271,5 +295,41 @@ You can use this option to set the default Joystick Deadzone value. The scale is
 **Default value:** `33`
 
 **Example:** `default_joystick_deadzone=50`
+
+***
+
+### **`default_retroarch_quit`**
+
+You can use this option to control if the RetroArch Quit feature should be Enabled by default.
+
+**Possible values:** yes/no
+
+**Default value:** `yes`
+
+**Example:** `default_retroarch_quit=yes`
+
+***
+
+### **`default_retroarch_menu`**
+
+You can use this option to control if the RetroArch Menu feature should be Enabled by default.
+
+**Possible values:** yes/no
+
+**Default value:** `yes`
+
+**Example:** `default_retroarch_menu=yes`
+
+***
+
+### **`default_retroarch_reset`**
+
+You can use this option to control if the RetroArch Reset feature should be Enabled by default.
+
+**Possible values:** yes/no
+
+**Default value:** `no`
+
+**Example:** `default_retroarch_reset=yes`
 
 ***
