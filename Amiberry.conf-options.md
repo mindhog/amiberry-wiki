@@ -201,3 +201,15 @@ You can use this option to enable Frameskip by default.
 **Example:** `default_frameskip=yes`
 
 ***
+
+### **`default_correct_aspect_ratio`**
+
+You can use this option to control if the Aspect Ratio should be corrected by default.
+
+**Possible values:** yes/no
+
+**Default value:** `yes`
+
+**Example:** `default_correct_aspect_ratio=no`
+
+***
