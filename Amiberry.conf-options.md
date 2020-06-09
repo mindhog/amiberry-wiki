@@ -225,3 +225,39 @@ You can use this option to control if the Auto Height feature should be Enabled 
 **Example:** `default_auto_height=yes`
 
 ***
+
+### **`default_width`**
+
+You can use this option to set the default Screen Width value.
+
+**Possible values:** 320-720
+
+**Default value:** `640`
+
+**Example:** `default_width=640`
+
+***
+
+### **`default_height`**
+
+You can use this option to set the default Screen Height value.
+
+**Possible values:** 200-284
+
+**Default value:** `270`
+
+**Example:** `default_height=256`
+
+***
+
+### **`default_stereo_separation`**
+
+You can use this option to set the default Stereo Separation value. The scale is in percentage, from 0 (0%) to 10 (100%).
+
+**Possible values:** 0-10
+
+**Default value:** `7`
+
+**Example:** `default_stereo_separation=7`
+
+***
