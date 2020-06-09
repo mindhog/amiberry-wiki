@@ -29,6 +29,13 @@
 * Cleared deprecated changes in whdload booter #648
 * Added Auto Height option: automatically adjust the emulated screen height, depending on the detected last drawn line. Overrides the Height setting, works best with Vertical Centering.
 * Fixed Custom Controls panel would not show assigned value in Dropdowns when opening GUI
+* Switch back to 64-bit FPU default (WinUAE)
+* Fixed zfile stale/double freed file handle (WinUAE)
+* Updated filesystem code from latest WinUAE
+* Refactored the Update XML functionality (no more false "No internet connection" errors)
+* Refactored WHDLoad booter code: Removed Turbo CPU speed setting
+* Moved hostprefs.conf functionality into amiberry.conf instead
+* Added more default options in amiberry.conf (check the [Wiki](https://github.com/midwan/amiberry/wiki/Amiberry.conf-options) for details)
 
 # v3.1.3.1
 * Minor WinUAE merges
