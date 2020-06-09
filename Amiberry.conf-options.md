@@ -213,3 +213,15 @@ You can use this option to control if the Aspect Ratio should be corrected by de
 **Example:** `default_correct_aspect_ratio=no`
 
 ***
+
+### **`default_auto_height`**
+
+You can use this option to control if the Auto Height feature should be Enabled by default.
+
+**Possible values:** yes/no
+
+**Default value:** `no`
+
+**Example:** `default_auto_height=yes`
+
+***
