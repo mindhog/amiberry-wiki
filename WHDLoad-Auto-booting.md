@@ -58,31 +58,34 @@ The preferences from an individual game can be loaded in one of two ways;
 
 ### Host Specific Settings (The User's Specific Requirements)
 
-In the file `whdboot/hostprefs.conf` you can specify input options to be used as the defaults for all games using WHDLoad. This file interacts with the whdload_db.xml file - For example, if the PRIMARY CONTROL tag in the `whdload_db.xml` file for a specific game lists "JOYSTICK" then, the settings CONTROLLER_1 through 4 from the `hostprefs.conf` file are utilized as the standard configuration.
+In the file `conf/amiberry.conf` you can specify input options to be used as the defaults for all games using WHDLoad. This file interacts with the whdload_db.xml file - For example, if the PRIMARY CONTROL tag in the `whdload_db.xml` file for a specific game lists "JOYSTICK" then, the settings `default_controller1` through 4 from the `amiberry.conf` file are utilized as the standard configuration.
 
-If the PRIMARY CONTROL tag for the game in `whdload_db.xml` lists "MOUSE" as the primary controller, then the controllers mapped to CONTROLLER_MOUSE_1 & CONTROLLER_MOUSE_2 in `hostprefs.conf` will over-ride the settings for CONTROLLER_1 & CONTROLLER_2 in the emulator. This can be used to the user's advantage to allow different settings to be used for mouse/keyboard & joystick based games, whilst keeping all of the controllers connected.
+If the PRIMARY CONTROL tag for the game in `whdload_db.xml` lists "MOUSE" as the primary controller, then the controllers mapped to `default_mouse1` & `default_mouse2` in `amiberry.conf` will override the settings for CONTROLLER_1 & CONTROLLER_2 in the emulator. This can be used to the user's advantage to allow different settings to be used for mouse/keyboard & joystick based games, whilst keeping all of the controllers connected.
 
 Note that in this context `joy0` indicates the keyboard emulating a joystick.
 
-An example is given below:
+An example extract is given below (which are the default values):
 
 ```
-CONTROLLER_1=joy1
-CONTROLLER_2=joy2
-;CONTROLLER_3=joy0
-;CONTROLLER_4=joy3
-CONTROLLER_MOUSE_1=mouse
-CONTROLLER_MOUSE_2=joy0
-;RETROARCH_QUIT=TRUE
-;RETROARCH_MENU=TRUE
-;RETROARCH_RESET=TRUE
-;KEY_FOR_QUIT=F12
-;KEY_FOR_MENU=F11
-;DEADZONE=33
-;STEREO_SPLIT=1
-;SOUND_ON=FALSE
-;ASPECT_RATIO_FIX=TRUE
-;FRAMESKIP=TRUE
+default_horizontal_centering=yes
+default_vertical_centering=yes
+default_scaling_method=-1
+default_frameskip=no
+default_correct_aspect_ratio=yes
+default_auto_height=no
+default_width=640
+default_height=270
+default_stereo_separation=7
+default_joystick_deadzone=33
+default_retroarch_quit=yes
+default_retroarch_menu=yes
+default_retroarch_reset=no
+default_controller1=joy1
+default_controller2=joy2
+default_controller3=
+default_controller4=
+default_mouse1=mouse
+default_mouse2=joy0
 ```
 
 This would configure the emulator to use joystick 1 and joystick 2 when PRIMARY CONTROL = JOYSTICK in `whdload_db.xml` and to use the connected mouse mouse and joystick emulation by the keyboard when PRIMARY CONTROL = MOUSE (note that for anything requiring direct use of the keyboard as a keyboard, no mapping is necessary - the keyboard is treated as a fully integrated part of the [Amiga](https://https://en.wikipedia.org/wiki/Amiga), even if it may be connected as a peripheral in real-life applications)
