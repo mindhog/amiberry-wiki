@@ -274,6 +274,18 @@ You can use this option to set the default Screen Height value.
 
 ***
 
+### **`default_fullscreen`**
+
+You can use this option to control if the emulator should start in Fullscreen by default.
+
+**Possible values:** yes/no
+
+**Default value:** `no`
+
+**Example:** `default_fullscreen=yes`
+
+***
+
 ### **`default_stereo_separation`**
 
 You can use this option to set the default Stereo Separation value. The scale is in percentage, from 0 (0%) to 10 (100%).
