@@ -13,11 +13,11 @@ Below is a description of what options are available and what their purpose is:
 
 Controls if the Quickstart Panel should be the default, when opening the Amiberry GUI.
 
-**Possible values:** `0` (disabled) or `1` (enabled)
+**Possible values:** `yes` (disabled) or `no` (enabled)
 
-**Default value:** `1` (Quickstart is the selected Panel when the GUI opens up for the first time.)
+**Default value:** `yes` (Quickstart is the selected Panel when the GUI opens up for the first time.)
 
-**Example:** `quickstart=1`
+**Example:** `quickstart=yes`
 
 ***
 
@@ -45,15 +45,15 @@ If set to `yes`, Amiberry will attempt to write a logfile named `amiberry_log.tx
 
 ***
 
-### **`scanlines_by_default`**
+### **`default_line_mode`**
 
-If set to `yes`, Amiberry will enable Scanlines as Line Mode by default. Scanlines come with a performance hit (since double the amount of lines need to be drawn on screen), so they are disabled by default. If the resolution is not enough (e.g. if you have < 540 lines in vertical), then this option will do nothing as Scanlines/Line Doubling cannot be shown in such low resolutions.
+You can choose the default Line mode Amiberry will use, when drawing the Amiga screen. The available options are: Single (default), Double or Scanlines. Scanlines and Line Doubling come with a slight performance hit (since double the amount of lines need to be drawn on screen), so they are disabled by default. If the vertical resolution is not high enough (e.g. if you have < 540 lines available), then this option will do nothing as Scanlines/Line Doubling cannot be shown in such low resolutions.
 
-**Possible values:** `yes` or `no`
+**Possible values:** `0` (single), `1` (double) or `2` (scanlines)
 
-**Default value:** `no`
+**Default value:** `0`
 
-**Example:** `scanlines_by_default=yes`
+**Example:** `default_line_mode=2`
 
 ***
 
