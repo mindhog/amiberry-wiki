@@ -189,3 +189,15 @@ You can use this option to set the desired Scaling method to use by default.
 **Example:** `default_scaling_method=0` to enable Nearest neighbor scaling by default
 
 ***
+
+### **`default_frameskip`**
+
+You can use this option to enable Frameskip by default.
+
+**Possible values:** yes/no
+
+**Default value:** `no`
+
+**Example:** `default_frameskip=yes`
+
+***
