@@ -5,6 +5,7 @@
 - [Upgrading to the latest version](https://github.com/midwan/amiberry/wiki/Upgrading-to-the-latest-version)
 - [Enabling IPF support (Optional)](https://github.com/midwan/amiberry/wiki/Enabling-IPF-support)
 - [F.A.Q.](https://github.com/midwan/amiberry/wiki/FAQ)
+- [Customizing Defaults (amiberry.conf)](https://github.com/midwan/amiberry/wiki/Amiberry.conf-options)
 - [Version History](https://github.com/midwan/amiberry/wiki/Version-history)
 
 ### Compiling from source
