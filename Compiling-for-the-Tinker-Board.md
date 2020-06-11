@@ -5,16 +5,13 @@ mainline based kernel 4.19.y (https://www.armbian.com/tinkerboard/)
 * It's also tested and works well with the ROTT (RetroPie On The Tinkerboard) image, which is based on TinkerOS:
 https://www.tinkerboarding.co.uk/forum/thread-522-page-15.html
 
-* Any kernel that supports the Mali GPU userspace drivers should work, check if you've got `/dev/mali0`.
-
 * You need 5v 3A power, or 5.25v 2.5A, probably best hooked directly to the 5v GPIO header on the Tinker board. Also, it's highly recommended that you use some sort of active cooling, to avoid throttling down due to high temperatures. Do not try to overclock if you don't have extra power.
 
 ***
 
-### Compiling
+### Compiling SDL2 for KMS
 **Note:** If you're using the ROTT image, you can use the built-in RetroPie option to install Amiberry and skip these steps.
 * Download SDL2, SDL2_ttf and SDL2_image (latest version should work)
-* Download `libmali-rk-dev*.deb` from https://github.com/rockchip-linux/rk-rootfs-build/tree/master/packages/armhf/libmali and `https://github.com/rockchip-linux/rk-rootfs-build/raw/76352044c05c139f197dba5fe37903233408de72/packages/armhf/libmali/libmali-rk-midgard-t76x-r14p0-r0p0_1.7-1_armhf.deb`
 * Make sure that you have uncommented all the deb-src in `/etc/apt/sources.list`, then do:
 ```
 apt-update && apt dist-upgrade
@@ -25,8 +22,6 @@ and reboot
 `apt remove -y libsdl2* --purge` <br/>
 * Install dependencies for Amiberry: <br/>
 `apt install libgbm-dev libxml2-dev libflac-dev libmpg123-dev libmpeg2-4-dev`
-* Install the libmali packages you downloaded earlier: <br/>
-`dpkg -i --force-all libmali-rk-*`
 * Enter SDL2 source directory and compile it like this: <br/>
 `./configure --enable-video-kmsdrm --disable-video-opengl --disable-video-x11 --disable-static && \`<br/>
 `make -j$(nproc) && `<br/>
@@ -36,6 +31,7 @@ and reboot
 `./configure --disable-static && make -j $(nproc) && `<br />
 `sudo make install-strip`<br/>
 
+### Compiling amiberry
 * Clone this repo: <br/>
 `git clone https://github.com/midwan/amiberry` <br/>
 * Go in the amiberry directory: <br/>
