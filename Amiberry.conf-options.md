@@ -184,7 +184,7 @@ You can use this option to enable Smart Horizontal Centering by default.
 
 **Possible values:** yes/no
 
-**Default value:** `no`
+**Default value:** `yes`
 
 **Example:** `default_horizontal_centering=yes`
 
@@ -256,7 +256,7 @@ You can use this option to set the default Screen Width value.
 
 **Possible values:** 320-720
 
-**Default value:** `640`
+**Default value:** `720`
 
 **Example:** `default_width=640`
 
