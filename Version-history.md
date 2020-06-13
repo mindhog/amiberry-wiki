@@ -36,6 +36,13 @@
 * Refactored WHDLoad booter code: Removed Turbo CPU speed setting
 * Moved hostprefs.conf functionality into amiberry.conf instead
 * Added more default options in amiberry.conf (check the [Wiki](https://github.com/midwan/amiberry/wiki/Amiberry.conf-options) for details)
+* Implemented Floppy Turbo mode (Fixes #526)
+* Now always downloading the WHDLoad and boot-data.zip files, even if they exist
+* Fixed compiler warnings and errors that would block compilation on older versions of GCC
+* Removed obsolete FASTERCYCLES define from Makefile
+* Removed SOFTWARE_CURSOR implementation, as it was too buggy.
+* Fixed crash on startup of the controller config file contained empty lines (#656)
+* Clear renderer on each update, to eliminate background artifacts (KMSDRM)
 
 # v3.1.3.1
 * Minor WinUAE merges
