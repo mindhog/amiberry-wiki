@@ -43,6 +43,8 @@
 * Removed SOFTWARE_CURSOR implementation, as it was too buggy.
 * Fixed crash on startup of the controller config file contained empty lines (#656)
 * Clear renderer on each update, to eliminate background artifacts (KMSDRM)
+* Added generic Cortex-A53 target (e.g. MNT Reform, Pine A64 and others)
+* Fixed bug #657: The controller file would not get fully read if it contained empty lines
 
 # v3.1.3.1
 * Minor WinUAE merges
