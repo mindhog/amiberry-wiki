@@ -45,6 +45,8 @@
 * Clear renderer on each update, to eliminate background artifacts (KMSDRM)
 * Added generic Cortex-A53 target (e.g. MNT Reform, Pine A64 and others)
 * Fixed bug #657: The controller file would not get fully read if it contained empty lines
+* Implemented support for mounting CD images under emulation (fixes #37)
+* Implemented CDTV support (WIP #658)
 
 # v3.1.3.1
 * Minor WinUAE merges
