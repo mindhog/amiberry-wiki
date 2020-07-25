@@ -3,7 +3,7 @@ Use the following Makefile target:
 `lePotato`
 
 **SDL-Configuration:**
-Setup the SDL by compiling it exactly like here: https://github.com/midwan/amiberry/wiki/Compile-SDL2-from-source
+Setup the SDL by compiling it exactly like here: https://github.com/midwan/amiberry/wiki/Compile-SDL2-for-KMSDRM
 
 Check if the HDMI-Connector is fully plugged in, if the driver is "crashing".
 
