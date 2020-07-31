@@ -1,4 +1,5 @@
 # v3.2 beta
+* Implemented Priority and Pause handling
 * Implemented full support for "real" fullscreen modes, which change the monitor resolution
 * Fixed status line Power LED color in 32-bit modes
 * Updated Display panel with better layout and more options coming from WinUAE
