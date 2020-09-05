@@ -1,8 +1,19 @@
 # v3.2 beta
+* Enable Audio Filter emulation and Interpolation by default (sync with WinUAE)
+* Implemented Picasso96 2.5.0+ screen dragging support (WinUAE)
+* Updated default analog joystick offset/multiplier (WinUAE)
+* Improved JIT handling when loading WHDLoad titles (if specified in the XML, automatically set compatible settings also)
+* Added CD Turbo mode support
+* Rewrote CD Audio support
+* Completely rewrote sound handling from the ground up
+* Implemented floppy drive sounds
+* Improved framesync routine, to keep more stable FPS under PAL/NTSC modes
 * Implemented Priority and Pause handling
 * Implemented full support for "real" fullscreen modes, which change the monitor resolution
 * Fixed status line Power LED color in 32-bit modes
 * Updated Display panel with better layout and more options coming from WinUAE
+* Increased Savestate slots to 10
+* Optimized P96 32-bit mode speed
 * Fixed About window textbox was editable
 * Fixed saving PNG screenshots from a 32-bit screenmode
 * Added support for 24-bit screenmodes as well
