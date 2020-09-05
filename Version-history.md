@@ -1,4 +1,4 @@
-# v3.2 beta
+# v3.2 (2020-09-05)
 * Enable Audio Filter emulation and Interpolation by default (sync with WinUAE)
 * Implemented Picasso96 2.5.0+ screen dragging support (WinUAE)
 * Updated default analog joystick offset/multiplier (WinUAE)
