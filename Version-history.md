@@ -1,3 +1,10 @@
+# 3.3 beta (2020-09-06)
+* Emulate HAM + DPF undocumented feature.
+* Fix CIA reset defaults and unused register return value.
+
+# v3.2.1 (2020-09-06)
+* Reverted 1e35f035a555a1144e256fc599766dee4bc944b6 to fix problems with some apps showing corrupted gfx when Fullscreen (e.g. FroggerNG)
+
 # v3.2.0 (2020-09-05)
 * Enable Audio Filter emulation and Interpolation by default (sync with WinUAE)
 * Implemented Picasso96 2.5.0+ screen dragging support (WinUAE)
