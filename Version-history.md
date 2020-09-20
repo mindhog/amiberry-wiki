@@ -1,4 +1,4 @@
-# 3.3 beta (2020-09-13)
+# 3.3 (2020-09-17)
 * Implemented #692: Correct Aspect Ratio option for SDL2 back-end
 * Minor sync of filesys code to WinUAE
 * Emulate HAM + DPF undocumented feature.
