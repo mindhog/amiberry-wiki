@@ -1,3 +1,8 @@
+# 3.4 beta (2020-09-20)
+* Updated filesys_helpers.asm
+* Merged more WinUAE code (memory, filesys, etc)
+* Dual playfield with illegal BPLCON2 priorities didn't work correctly in hires mode.
+
 # 3.3 (2020-09-17)
 * Implemented #692: Correct Aspect Ratio option for SDL2 back-end
 * Minor sync of filesys code to WinUAE
