@@ -74,7 +74,7 @@ It is strongly advised that you include all of the following Kickstart files in 
 If you encounter problems with Kickstart roms, such as 'red screen' or if the system appears to default to the freely provided 'AROS' roms, you should ensure your 'System ROMS' folder path in Amiberry is set to the correct location, as shown in the following picture, and follow the setting of this by clicking the 'Rescan Paths' button.
 
 <br>
-<img src="http://www.ultimateamiga.co.uk/HostedProjects/RetroPieAmiga/guide/Amiberry_Menu01_Paths_Update2.png" width="600px">
+![Paths Panel](https://github.com/midwan/amiberry/blob/master/docs/resources/PathsPanel.png?raw=true)
 
 <br> <br> 
 
