@@ -141,7 +141,7 @@ Once selected, click the 'Rescan Paths' button shown at the bottom of the panel.
 
 The easiest way to verify if your RetroArch controller map has been recognised, is to check for the [R] on the Custom Control panel, adjacent to the Input Device name. This will otherwise be displayed as [N] (Normal Controller}
 
-![Custom Panel](http://ultimateamiga.co.uk/HostedProjects/RetroPieAmiga/guide/Amiberry_Menu13_CustomPanel.png)
+![Custom Panel](https://github.com/midwan/amiberry/blob/master/docs/resources/CustomControls.png?raw=true)
 
 
 ## Using the RetroArch HotKey, standard Commands and Control customisations
