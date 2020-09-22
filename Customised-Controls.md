@@ -31,6 +31,4 @@ All selections made will be stored within any saved .uae file.
 
 RetroArch buttons for HotKey, and (if enabled) Quit / Menu / Reset will not be available for remapping, and will be indicated in grey. 
 
-![Custom Panel](http://www.ultimateamiga.co.uk/HostedProjects/RetroPieAmiga/guide/Amiberry_Menu13_CustomPanel.png)
-
-
+![Custom Panel](https://github.com/midwan/amiberry/blob/master/docs/resources/CustomControls.png?raw=true)
