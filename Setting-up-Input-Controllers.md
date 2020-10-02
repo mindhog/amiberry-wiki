@@ -3,7 +3,7 @@ From Amiberry 2.5 onwards, support is provided for universal gamepad / controlle
 There are two options available for this purpose:
 
 - A standard USB or Bluetooth connected device, automatically detected by the host system
-- Remapping of keyboard controls (or a keyboard controller device, such as [Ultimarc's I-PAC devices](https://www.ultimarc.com/ipac.html)) to act as a controller.
+- Remapping of keyboard controls (or a keyboard controller device, such as [Ultimarc's I-PAC devices](https://www.ultimarc.com/control-interfaces/i-pacs/)) to act as a controller.
 
 To use a keyboard controller as a joystick device, follow the guide at the [Setting up Keyboard Controllers](https://github.com/midwan/amiberry/wiki/Setting-up-Keyboard-Controllers) page
 
