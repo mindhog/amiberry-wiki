@@ -26,7 +26,7 @@ The following steps are provided for a highlight only, and you should refer to t
 
 	- Essential: Connect Internet
 		- Either: Ethernet
-		- Or: Select Retopie Menu: Wifi
+		- Or: Select Retropie Menu: Wifi
 		- Enter details/key using keyboard
 
 	- Optional: Enable SSH (for SFTP transfer of files)
