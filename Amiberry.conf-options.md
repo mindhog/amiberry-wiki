@@ -298,6 +298,19 @@ You can use this option to set the default Stereo Separation value. The scale is
 
 ***
 
+### **`default_sound_buffer`** - (Since v3.4)
+
+You can use this option to configure the default size of the Sound Buffer. Valid values are multiples of 1024, up to 65536.
+The GUI uses an index (from 1-10) which corresponds to one of the valid values below.
+
+**Possible values:** 1024, 2048, 3072, 4096, 6144, 8192, 12288, 16384, 32768, 65536
+
+**Default value:** `16384` (which is position 8 from the GUI)
+
+**Example:** `default_sound_buffer=4096`
+
+***
+
 ### **`default_joystick_deadzone`**
 
 You can use this option to set the default Joystick Deadzone value. The scale is from 0 to 100.
