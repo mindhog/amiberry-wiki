@@ -1,5 +1,12 @@
 # Frequently Asked Questions
 
+### **Q: My keyboard doesn't have a Right Windows or Menu key. How can I access the RAmiga key?**
+
+**A:** Since Amiberry v3.4, there are two ways you can handle this:
+1) Enable the RCltrl = RAmiga option, in the Misc. Panel of the GUI. This option saves to a normal UAE config file, like all the other options from the GUI.
+2) If you want to have this option turned on by default, regardless of what UAE config was loaded, you can alternatively edit the `amiberry.conf` file and edit the option `rctrl_as_ramiga`. 
+If either one of this options is enabled, the RCtrl key will function as the RAmiga key under emulation.
+
 ### **Q: I have thousands of Config files in my installation, and Amiberry takes a long time to display the GUI.**
 
 **A:** The default behavior is to scan the list of config files, open each one and get the Description in order to populate the list in the GUI. If you have many such files, the process can take a longer time than desired. To bypass this behavior, you can make a change in the `conf/amiberry.conf` file:
