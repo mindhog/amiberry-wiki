@@ -57,15 +57,15 @@ You can choose the default Line mode Amiberry will use, when drawing the Amiga s
 
 ***
 
-### **`swap_win_alt_keys`**
+### **`rctrl_as_ramiga`** (Since v3.4)
 
-This option will swap the LWin/RWin keys with LAlt/RAlt for all operations. It's useful for keyboards that may not have 2 Win keys and no Menu key, but it will take over the real Alt keys under emulation (you won't be able to use Alt in the Amiga environment, as it will be intercepted as an Amiga key).
+This option will change the behavior of the RCtrl key, and use it as the RAmiga key. It's useful in cases where a keyboard does not have a RWin or Menu key, which are normally the ones used for the RAmiga key.
 
 **Possible values:** `yes` or `no`
 
 **Default value:** `no`
 
-**Example:** `swap_win_alt_keys=yes`
+**Example:** `rctrl_as_ramiga=yes`
 
 ***
 
