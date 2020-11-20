@@ -117,6 +117,18 @@ When using keyboards as joysticks, often the joysticks also pressed keys and cau
 
 ***
 
+### **`input_keyrah_joystick`** (since v3.4)
+
+If you are using a joystick connected to a Keyrah V2 adapter, you need to use Keyboard as Joystick in the controller panel. However, the Keyrah does not use the same mapping for the Fire button (LAlt), and instead uses Space. Enabling this option will switch the default keyboard as joystick mapping to use Space as the Fire button.
+
+**Possible values:** `yes` or `no`
+
+**Default value:** `no`
+
+**Example:** `input_keyrah_joystick=yes`
+
+***
+
 ### **`default_open_gui_key`**
 
 The default key to open the Amiberry GUI, in plain text. The text here will be interpreted by SDL2's SDL_GetKeyFromName() function, to get the actual key code.
