@@ -87,7 +87,7 @@ Use a separate thread when rendering SDL2 textures. This might provide a perform
 
 **Possible values:** `yes` or `no`
 
-**Default value:** `no` (unless you have `USE_RENDER_THREAD` defined when compiling, in which case it's set to `yes`)
+**Default value:** `no` (or `yes`, depends on selected target)
 
 **Example:** `use_sdl2_render_thread=yes`
 
@@ -256,7 +256,7 @@ You can use this option to set the default Screen Width value.
 
 **Possible values:** 320-720
 
-**Default value:** `720`
+**Default value:** `640`
 
 **Example:** `default_width=640`
 
@@ -268,7 +268,7 @@ You can use this option to set the default Screen Height value.
 
 **Possible values:** 200-284
 
-**Default value:** `270`
+**Default value:** `512`
 
 **Example:** `default_height=256`
 
