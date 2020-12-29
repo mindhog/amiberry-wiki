@@ -94,7 +94,7 @@ Use a separate thread when rendering SDL2 textures. This might provide a perform
 ***
 ### **`use_drawing_thread`**
 
-Use a separate thread for drawing lines in the native screenmodes. This gives a few extra FPS, but it caused problems in KMSDRM in combination with Auto-Height (black screen). See #743
+Use a separate thread for drawing lines in the native screenmodes. This gives a few extra FPS, but it caused problems in KMSDRM in combination with Auto-Height (black screen). See [Issue #743](https://github.com/midwan/amiberry/issues/743)
 
 **Possible values:** `yes` or `no`
 
