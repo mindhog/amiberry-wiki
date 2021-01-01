@@ -1,5 +1,13 @@
 # Frequently Asked Questions
 
+### **Q: How can I launch CD32 games from .CUE/BIN CD images?**
+
+**A:** Launching CD32 games does not require any default config, and you shouldn't use the A1200 config with it either (it won't enable the CD32 specific bits). If you have .cue/bin files, then the best way to launch them would be:
+
+1) From the command line: use the -autoload <path-to-cue-file> parameter. E.g. ./amiberry -autoload /home/pi/RetroPie/roms/amiga/Alien Breed - Tower Assault_CD32.cue (use escape characters where necessary, to handle spaces)
+2) From the GUI: Select CD32 from Quickstart, select the .CUE file in the CD slot, click on Start.
+CD32 images don't need or use WHDLoad. If you have WHDLoad installed CD32 games however, you can also launch them using the -autoload option, in the same way as shown above. Only the file passed would probably be an .lha one, not a CD image. Keep in mind that WHDLoad games usually don't contain CD audio tracks, so you'll be missing those...
+
 ### **Q: My keyboard doesn't have a Right Windows or Menu key. How can I access the RAmiga key?**
 
 **A:** Since Amiberry v3.4, there are two ways you can handle this:
