@@ -372,11 +372,11 @@ You can use this option to control if the RetroArch Reset feature should be Enab
 
 ### **`default_controller1`**
 
-This setting is used by the WHDLoad booter function, to control the default first controller for WHDLoad games, that use a **Joystick** as Primary Control. The available options are: `mouse` (for the default mouse), `joy0` (keyboard as joystick), `joy1` (first connected game controller), `joy2` (second connected game controller), etc.
+This setting is used by the WHDLoad booter function, to control the default first controller for WHDLoad games, that use a **Joystick** as Primary Control. The available options are: `mouse` (for the default mouse), `joy0` (first connected game controller), `joy1` (second connected game controller), etc.
 
 **Possible values:** mouse/joy0/joy1/joy2/joy3/joy4
 
-**Default value:** `joy1`
+**Default value:** `joy0`
 
 **Example:** `default_controller1=joy1`
 
@@ -384,11 +384,11 @@ This setting is used by the WHDLoad booter function, to control the default firs
 
 ### **`default_controller2`**
 
-This setting is used by the WHDLoad booter function, to control the default second controller for WHDLoad games, that use a **Joystick** as Primary Control. The available options are: `mouse` (for the default mouse), `joy0` (keyboard as joystick), `joy1` (first connected game controller), `joy2` (second connected game controller), etc.
+This setting is used by the WHDLoad booter function, to control the default second controller for WHDLoad games, that use a **Joystick** as Primary Control. The available options are: `mouse` (for the default mouse), `joy0` (first connected game controller), `joy1` (second connected game controller), etc.
 
 **Possible values:** mouse/joy0/joy1/joy2/joy3/joy4
 
-**Default value:** `joy2`
+**Default value:** `joy1`
 
 **Example:** `default_controller2=joy2`
 
@@ -396,7 +396,7 @@ This setting is used by the WHDLoad booter function, to control the default seco
 
 ### **`default_controller3`**
 
-This setting is used by the WHDLoad booter function, to control the default first Parallel port controller for WHDLoad games, that use a **Joystick** as Primary Control. The available options are: `mouse` (for the default mouse), `joy0` (keyboard as joystick), `joy1` (first connected game controller), `joy2` (second connected game controller), etc.
+This setting is used by the WHDLoad booter function, to control the default first Parallel port controller for WHDLoad games, that use a **Joystick** as Primary Control. The available options are: `mouse` (for the default mouse), `joy0` (first connected game controller), `joy1` (second connected game controller), etc.
 
 **Possible values:** mouse/joy0/joy1/joy2/joy3/joy4
 
@@ -408,7 +408,7 @@ This setting is used by the WHDLoad booter function, to control the default firs
 
 ### **`default_controller4`**
 
-This setting is used by the WHDLoad booter function, to control the default second Parallel port controller for WHDLoad games, that use a **Joystick** as Primary Control. The available options are: `mouse` (for the default mouse), `joy0` (keyboard as joystick), `joy1` (first connected game controller), `joy2` (second connected game controller), etc.
+This setting is used by the WHDLoad booter function, to control the default second Parallel port controller for WHDLoad games, that use a **Joystick** as Primary Control. The available options are: `mouse` (for the default mouse), `joy0` (first connected game controller), `joy1` (second connected game controller), etc.
 
 **Possible values:** mouse/joy0/joy1/joy2/joy3/joy4
 
@@ -420,7 +420,7 @@ This setting is used by the WHDLoad booter function, to control the default seco
 
 ### **`default_mouse1`**
 
-This setting is used by the WHDLoad booter function, to control the default first controller for WHDLoad games, that use a **Mouse** as Primary Control. The available options are: `mouse` (for the default mouse), `joy0` (keyboard as joystick), `joy1` (first connected game controller), `joy2` (second connected game controller), etc.
+This setting is used by the WHDLoad booter function, to control the default first controller for WHDLoad games, that use a **Mouse** as Primary Control. The available options are: `mouse` (for the default mouse), `joy0` (first connected game controller), `joy1` (second connected game controller), etc.
 
 **Possible values:** mouse/joy0/joy1/joy2/joy3/joy4
 
@@ -432,12 +432,35 @@ This setting is used by the WHDLoad booter function, to control the default firs
 
 ### **`default_mouse2`**
 
-This setting is used by the WHDLoad booter function, to control the default second controller for WHDLoad games, that use a **Mouse** as Primary Control. The available options are: `mouse` (for the default mouse), `joy0` (keyboard as joystick), `joy1` (first connected game controller), `joy2` (second connected game controller), etc.
+This setting is used by the WHDLoad booter function, to control the default second controller for WHDLoad games, that use a **Mouse** as Primary Control. The available options are: `mouse` (for the default mouse), `joy0` (first connected game controller), `joy1` (second connected game controller), etc.
 
 **Possible values:** mouse/joy0/joy1/joy2/joy3/joy4
 
 **Default value:** `joy0`
 
 **Example:** `default_mouse2=joy0`
+
+***
+
+### **`default_whd_buttonwait`**
+
+This setting is used by the WHDLoad booter function, to control if the ButtonWait option should be turned on or off. This is combined with the showsplash setting below.
+
+**Possible values:** yes/no
+
+**Default value:** `no`
+
+**Example:** `default_whd_buttonwait=yes`
+
+***
+
+### **`default_whd_showsplash`**
+
+This setting is used by the WHDLoad booter function, to control if the ShowSplash option should be turned on or off.
+**Possible values:** yes/no
+
+**Default value:** `yes`
+
+**Example:** `default_whd_showsplash=no`
 
 ***
