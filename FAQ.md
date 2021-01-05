@@ -1,5 +1,9 @@
 # Frequently Asked Questions
 
+### **Q: Input latency seems increased, when running Amiberry under a full Desktop. What can I do?**
+
+**A:** Disable the Compositor to gain some more performance. On XCFE desktops for example, you can disable your compositor by opening the main Applications menu and clicking “Settings -> Window Manager Tweaks.” This will open a new window. Open the Compositor tab, and uncheck the option “Enable display compositing.”
+
 ### **Q: How can I launch CD32 games from .CUE/BIN CD images?**
 
 **A:** Launching CD32 games does not require any default config, and you shouldn't use the A1200 config with it either (it won't enable the CD32 specific bits). If you have .cue/bin files, then the best way to launch them would be:
