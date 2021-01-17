@@ -1,5 +1,9 @@
 # Frequently Asked Questions
 
+### **Q: When I type some letters on the keyboard, I get unexpected behavior (e.g. typing x also adds Return). What's wrong?**
+
+**A:** Don't use the "Keyboard as Joystick" option in the Input panel. The CD32 mapping uses some extra keyboard keys that will interfere with normal keyboard typing.
+
 ### **Q: Input latency seems increased, when running Amiberry under a full Desktop. What can I do?**
 
 **A:** Disable the Compositor to gain some more performance. On XCFE desktops for example, you can disable your compositor by opening the main Applications menu and clicking “Settings -> Window Manager Tweaks.” This will open a new window. Open the Compositor tab, and uncheck the option “Enable display compositing.”
