@@ -7,7 +7,7 @@ There are two options available for this purpose:
 
 To use a keyboard controller as a joystick device, follow the guide at the [Setting up Keyboard Controllers](https://github.com/midwan/amiberry/wiki/Setting-up-Keyboard-Controllers) page
 
-You can use the controller for regular in-emulation play (mapped to any Amiga port, including the optional Parallel port input), as either a classic Amiga Joystick, or a CD32 controller, or you can customise your settings to allow keyboard controls to be mappe to the controller also. 
+You can use the controller for regular in-emulation play (mapped to any Amiga port, including the optional Parallel port input), as either a classic Amiga Joystick, or a CD32 controller, or you can customise your settings to allow keyboard controls to be mapped to the controller also. 
 
 The 'first' detected controller on the host system will also be able to navigate the Amiberry menus.
 
