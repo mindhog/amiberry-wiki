@@ -464,3 +464,14 @@ This setting is used by the WHDLoad booter function, to control if the ShowSplas
 **Example:** `default_whd_showsplash=no`
 
 ***
+
+### **`default_whd_configdelay`**
+
+This setting is used by the WHDLoad booter function, to control if the ConfigDelay value.
+**Possible values:** -1, 0, 1, etc.
+
+**Default value:** `0`
+
+**Example:** `default_whd_configdelay=-1`
+
+***
