@@ -110,4 +110,5 @@ whdload_custom4=#
 whdload_custom5=#
 whdload_custom=string
 whdload_showsplash=true/false
+whdload_configdelay=#
 ```
