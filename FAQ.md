@@ -1,5 +1,17 @@
 # Frequently Asked Questions
 
+### **Q: Amiberry on a Pi4/Pi400 seems extraordinary slow. The Status Line shows it's only doing 30 FPS. What's wrong?**
+
+**A:** Is your connected monitor/TV a 4K one? If so, it may be forcing your Pi output to 4k@30Hz resolution. Amiberry uses VSync, so it will only show as many frames per second as the current refresh rate of your monitor. If that's set to 30, video and audio will be choppy and slower than expected.
+Normally you can change the resolution in `/boot/config.txt` and force it to a 1080p one. However, some SmartTVs seem to ignore that and force a 4K resolution again... If that's the case with you, you could try forcing the configuration to 1080p in `/boot/config.txt` by using these additional options:
+```
+[hdmi:0]
+hdmi_max_pixel_freq=200000000
+[hdmi:1]
+hdmi_max_pixel_freq=200000000
+hdmi_ignore_edid=0xa5000080
+```
+
 ### **Q: When I type some letters on the keyboard, I get unexpected behavior (e.g. typing x also adds Return). What's wrong?**
 
 **A:** Don't use the "Keyboard as Joystick" option in the Input panel. The CD32 mapping uses some extra keyboard keys that will interfere with normal keyboard typing.
