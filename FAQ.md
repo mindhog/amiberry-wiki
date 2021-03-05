@@ -1,5 +1,20 @@
 # Frequently Asked Questions
 
+### **Q: I have a Competition Pro joystick but the mapping doesn't seem to be correct. What can I do?**
+
+**A:** Starting with v4.x of Amiberry, we use SDL2's "gamecontrollerdb.txt" file for mappings of known controllers. It seems that the Competition Pro is re-using a gamepad USB ID, so it gets an incorrect mapping from that file. To fix the problem, you'll need to edit the file `conf/gamecontrollerdb.txt` with a text editor, and find the line starting with the following ID:
+
+```
+03000000790000001c18000011010000,PC Game Controller
+```
+
+Change that line with the following contents:
+```
+03000000790000001c18000011010000,Competition Pro Extra,a:b3,b:b1,back:b2,leftx:a0,lefty:a1,start:b0,platform:Linux,
+```
+Save the file and restart Amiberry. The mapping should now work properly for this joystick.
+
+
 ### **Q: Amiberry on a Pi4/Pi400 seems extraordinary slow. The Status Line shows it's only doing 30 FPS. What's wrong?**
 
 **A:** Is your connected monitor/TV a 4K one? If so, it may be forcing your Pi output to 4k@30Hz resolution. Amiberry uses VSync, so it will only show as many frames per second as the current refresh rate of your monitor. If that's set to 30, video and audio will be choppy and slower than expected.
