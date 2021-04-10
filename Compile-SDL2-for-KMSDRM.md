@@ -3,7 +3,7 @@ If you are running on Raspberry Pi OS Desktop  (previously called Raspbian) or A
 ```
 sudo apt install libsdl2-dev libsdl2-ttf-dev libsdl2-image-dev
 ```
-These instructions does not apply if you run Arch Linux ARM or Manjaro ARM, as the SDL2 version they bundle already supports running SDL2 applications in KMSDRM.
+These instructions do not apply if you run Arch Linux ARM or Manjaro ARM, as the SDL2 version they bundle already supports running SDL2 applications in KMSDRM.
 
 **Important note:** 
 
