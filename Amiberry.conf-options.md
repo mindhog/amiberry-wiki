@@ -92,18 +92,6 @@ Use a separate thread when rendering SDL2 textures. This might provide a perform
 **Example:** `use_sdl2_render_thread=yes`
 
 ***
-### **`use_drawing_thread`**
-
-Use a separate thread for drawing lines in the native screenmodes. This gives a few extra FPS, but it caused problems in KMSDRM in combination with Auto-Height (black screen). See [Issue #743](https://github.com/midwan/amiberry/issues/743)
-
-**Possible values:** `yes` or `no`
-
-**Default value:** `yes`
-
-**Example:** `use_drawing_thread=no`
-
-***
-
 ### **`input_default_mouse_speed`**
 
 A generic setting which overrides the mouse speed for all games.
