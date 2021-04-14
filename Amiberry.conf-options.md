@@ -297,7 +297,7 @@ You can use this option to set the default Stereo Separation value. The scale is
 
 ***
 
-### **`default_sound_buffer`** - (Since v3.4)
+### **`default_sound_buffer`** - (Since v4.x)
 
 You can use this option to configure the default size of the Sound Buffer. Valid values are multiples of 1024, up to 65536.
 The GUI uses an index (from 1-10) which corresponds to one of the valid values below.
