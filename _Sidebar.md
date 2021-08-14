@@ -14,7 +14,7 @@
 
 ### Loading Amiga Programs
 - [Loading from Disks (ADF)](https://github.com/midwan/amiberry/wiki/Dummy)
-- [Using HardDrives (HDF and Folders)](https://github.com/midwan/amiberry/wiki/Dummy)
+- [Using Hard Drives (HDF and Folders)](https://github.com/midwan/amiberry/wiki/Dummy)
 - [WHDLoad auto-booting](https://github.com/midwan/amiberry/wiki/WHDLoad-Auto-booting)
 - [WHDBooter with RetroPie](https://github.com/midwan/amiberry/wiki/Using-Amiberry-with-RetroPie---Installation-and-Setup)
 - [WHDBooter F.A.Q.](https://github.com/midwan/amiberry/wiki/WHDLoad-Booter-(WHDBooter)-F.A.Q.)
@@ -23,6 +23,6 @@
 - [Setting up Input Controllers](https://github.com/midwan/amiberry/wiki/Setting-up-Input-Controllers)
 - [Setting up Keyboard Controllers](https://github.com/midwan/amiberry/wiki/Setting-up-Keyboard-Controllers)
 - [RetroArch Commands](https://github.com/midwan/amiberry/wiki/RetroArch-Commands)
-- [Customising Controls](https://github.com/midwan/amiberry/wiki/Customised-Controls)
-- [Create a new SDL2 controller mapping](https://github.com/midwan/amiberry/wiki/Creating-a-new-Controller-mapping-(SDL2-gamecontroller)
+- [Customizing Controls](https://github.com/midwan/amiberry/wiki/Customised-Controls)
+- [Create a new SDL2 controller mapping](https://github.com/midwan/amiberry/wiki/Creating-a-new-Controller-mapping-(SDL2-gamecontroller))
 
