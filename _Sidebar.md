@@ -24,4 +24,5 @@
 - [Setting up Keyboard Controllers](https://github.com/midwan/amiberry/wiki/Setting-up-Keyboard-Controllers)
 - [RetroArch Commands](https://github.com/midwan/amiberry/wiki/RetroArch-Commands)
 - [Customising Controls](https://github.com/midwan/amiberry/wiki/Customised-Controls)
+- [Create a new SDL2 controller mapping](https://github.com/midwan/amiberry/wiki/Creating-a-new-Controller-mapping-(SDL2-gamecontroller)
 
