@@ -131,3 +131,7 @@ These options can be set up the user with the `.uae` configuration for the game.
 ## I cannot navigate the Amiberry GUI with my controller.
 
 Only the 'first' controller connected to the system, or alternatively the mouse, keyboard (cursors) or touch controls are currently supported for menu navigation.
+
+## Can I change the directory Amiberry will look for it's data files?
+
+Yes, if you set the environment variable `EXTERNAL_FILES_DIR` to any valid path, Amiberry will automatically use that to lookup the required subdirectories, instead of the current dir you started it from.
