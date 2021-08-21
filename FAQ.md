@@ -118,3 +118,6 @@ SUBSYSTEM=="input", ATTRS{name}=="*Motion Sensors", RUN+="/bin/rm %E{DEVNAME}", 
 Hit CTRL-x and y to save
 
 reboot and verify that motion controls are disabled. For example Emulationstation should only detect 1 controller per DS4 etc.
+
+### **Q: Can I change the directory Amiberry will look for it's data files?
+**A:** Yes, if you set the environment variable `EXTERNAL_FILES_DIR` to any valid path, Amiberry will automatically use that to lookup the required subdirectories, instead of the current dir you started it from.
