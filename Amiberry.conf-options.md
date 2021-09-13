@@ -300,13 +300,28 @@ You can use this option to set the default Stereo Separation value. The scale is
 ### **`default_sound_buffer`** - (Since v4.x)
 
 You can use this option to configure the default size of the Sound Buffer. Valid values are multiples of 1024, up to 65536.
+Smaller values decrease latency, but put more stress on the CPU. Adjust as necessary for your hardware.
 The GUI uses an index (from 1-10) which corresponds to one of the valid values below.
 
 **Possible values:** 1024, 2048, 3072, 4096, 6144, 8192, 12288, 16384, 32768, 65536
 
-**Default value:** `16384` (which is position 8 from the GUI)
+**Default value:** `8192` (which is position 6 from the GUI)
 
 **Example:** `default_sound_buffer=4096`
+
+***
+### **`default_sound_pull`** - (Since v4.x)
+
+There are 2 modes for producing the sound output: Pull and Push.
+Pull will create a callback that runs separately from the main thread, and fetches audio chunks for playback.
+Push will switch to pushing audio chunks for playback as part of the sound emulation loop.
+Pull usually works better, but you may experience audio glitches on startup. Use the method that works best for you.
+
+**Possible values:** yes, no
+
+**Default value:** `yes`
+
+**Example:** `default_sound_pull=no`
 
 ***
 
