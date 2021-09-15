@@ -92,6 +92,19 @@ Use a separate thread when rendering SDL2 textures. This might provide a perform
 **Example:** `use_sdl2_render_thread=yes`
 
 ***
+
+### **`default_multithreaded_drawing`**
+
+Use a separate thread for drawing the native chipset output. This helps the performance, but it may cause glitches in some cases (e.g. flickering screens in Jesus on E's demo). This controls the default behavior if the relevant option in the Chipset panel is not configured.
+
+**Possible values:** `yes` or `no`
+
+**Default value:** `yes`
+
+**Example:** `default_multithreaded_drawing=no`
+
+***
+
 ### **`input_default_mouse_speed`**
 
 A generic setting which overrides the mouse speed for all games.
