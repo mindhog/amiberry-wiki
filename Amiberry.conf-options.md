@@ -273,15 +273,18 @@ You can use this option to set the default Screen Height value.
 
 ***
 
-### **`default_fullscreen`**
+### **`default_fullscreen_mode`**
 
-You can use this option to control if the emulator should start in Fullscreen by default.
+You can use this option to control what screen mode the emulator should start with, by default. There are currently 3 modes supported:
+0 = Windowed (only possible in a Desktop environment)
+1 = Fullscreen (changes resolution of the monitor)
+2 = Full-window (scales the picture to the current monitor resolution)
 
-**Possible values:** yes/no
+**Possible values:** 0, 1 or 2
 
-**Default value:** `no`
+**Default value:** `0`
 
-**Example:** `default_fullscreen=yes`
+**Example:** `default_fullscreen_mode=2` to have the emulator start up in Full-window mode
 
 ***
 
