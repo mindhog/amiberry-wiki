@@ -1,0 +1,100 @@
+Amiberry includes various platforms in the Makefile, for compiling it from source.
+Below is a list of the currently available platforms and what parameters you can use:
+
+## Raspberry Pi models, 32-bit, SDL2 with Dispmanx
+
+RPI4: `PLATFORM=rpi4`
+
+RPI3: `PLATFORM=rpi3`
+
+RPI2: `PLATFORM=rpi2`
+
+RPI1: `PLATFORM=rpi1`
+
+## Raspberry Pi models, 32-bit, SDL2
+
+RPI4: `PLATFORM=rpi4-sdl2`
+
+RPI3: `PLATFORM=rpi3-sdl2`
+
+RPI2: `PLATFORM=rpi2-sdl2`
+
+RPI1: `PLATFORM=rpi1-sdl2`
+
+## Raspberry Pi 4/Pi400, 64-bit, SDL2 with Dispmanx
+
+`PLATFORM=pi64-dispmanx`
+
+## Raspberry Pi 4/Pi400 64-bit, SDL2
+
+`PLATFORM=pi64`
+
+## OrangePi (cortex-a7), 32-bit, SDL2
+
+`PLATFORM=orangepi-pc`
+
+## Odroid XU4 (cortex-a15), 32-bit, SDL2
+
+`PLATFORM=xu4`
+
+## Odroid C1 (cortex-a5), 32-bit, SDL2
+
+`PLATFORM=c1`
+
+## Odroid N1/N2 / RockPro64 (cortex=a72), 64-bit, SDL2
+
+`PLATFORM=n2`
+
+## Vero 4k, 32-bit, SDL2
+
+`PLATFORM=vero4k`
+
+## Amlogic S905/S905X/S912 (AMLGXBB/AMLGXL/AMLGXM) e.g. Khadas VIM1/2 / S905X2 (AMLG12A) & S922X/A311D (AMLG12B) e.g. Khadas VIM3, 32-bit, SDL2
+
+`PLATFORM=AMLGXBB`
+`PLATFORM=AMLGXL`
+`PLATFORM=AMLGXM`
+`PLATFORM=AMLG12A`
+`PLATFORM=AMLG12B`
+
+## Amlogic S905D3/S905X3/S905Y3 (AMLSM1) e.g. HardKernel ODroid C4 & Khadas VIM3L, 64-bit, SDL2
+
+`PLATFORM=AMLSM1`
+
+## Odroid Go Advance (cortex-a35), 64-bit, SDL2
+
+`PLATFORM=oga`
+
+## Generic Cortex A53, 64-bit, SDL2
+
+`PLATFORM=a64`
+
+## RK3288 e.g. Asus Tinker Board
+## RK3328 e.g. PINE64 Rock64 
+## RK3399 e.g. PINE64 RockPro64 
+## RK3326 e.g. Odroid Go Advance - 32-bit userspace
+
+`PLATFORM=RK3288`
+`PLATFORM=RK3328`
+`PLATFORM=RK3399`
+`PLATFORM=RK3326`
+
+## sun8i Allwinner H2+ / H3 like Orange PI, Nano PI, Banana PI, Tritium, AlphaCore2, MPCORE-HUB, 32-bit, SDL2
+
+`PLATFORM=sun8i`
+
+## LePotato Libre Computer, 64-bit, SDL2
+
+`PLATFORM=lePotato`
+
+## Nvidia Jetson Nano, 64-bit, SDL2
+
+`PLATFORM=jetson-nano`
+
+## La Frite Libre Computer, 64-bit, SDL2
+
+`PLATFORM=mali-drm-gles2-sdl2`
+
+## Generic Cortex-A9, 32-bit, SDL2
+
+`PLATFORM=s812`
