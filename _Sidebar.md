@@ -9,6 +9,7 @@
 - [Version History](https://github.com/midwan/amiberry/wiki/Version-history)
 
 ### Compiling from source
+- [Supported Platforms](https://github.com/midwan/amiberry/wiki/Available-Platforms)
 - [Compile SDL2 for KMSDRM](https://github.com/midwan/amiberry/wiki/Compile-SDL2-for-KMSDRM)
 - [Compile for RockPro64](https://github.com/midwan/amiberry/wiki/Compile-for-RockPro64)
 
