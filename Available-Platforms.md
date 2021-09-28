@@ -1,4 +1,9 @@
 Amiberry includes various platforms in the Makefile, for compiling it from source.
+
+The syntax for compiling one of these platforms is: `make -j<X> PLATFORM=<XYZ>`
+
+Where `<X>` is the number of CPU cores you want to use for compiling (e.g. use 4 for RPI4, 2 for RPI3), and `<XYZ>` is the platform name, based on what is supported. For example, `make -j2 PLATFORM=rpi3` will compile a version suitable for RPI3 32-bit, using Dispmanx.
+
 Below is a list of the currently available platforms and what parameters you can use:
 
 ## Raspberry Pi models, 32-bit, SDL2 with Dispmanx
