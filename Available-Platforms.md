@@ -4,6 +4,8 @@ The syntax for compiling one of these platforms is: `make PLATFORM=<XYZ>`
 
 Where `<XYZ>` is the platform name, based on what is supported. For example, `make PLATFORM=rpi3` will compile a version suitable for RPI3 32-bit, using Dispmanx.
 
+Tip: You can speed up the compilation process by using multiple CPU cores in parallel. To do that, you can include the option `-j<X>`, where `<X>` is the number of CPU cores you want to utilize when compiling. Don't use more than 2 if you only have 1GB of RAM (RPI3 or some RPI4 models), otherwise you can use as many as your CPU has (e.g. 4 on the RPI4).
+
 Below is a list of the currently available platforms and what parameters you can use:
 
 ## Raspberry Pi models, 32-bit, SDL2 with Dispmanx
