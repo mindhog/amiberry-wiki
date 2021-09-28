@@ -21,13 +21,17 @@ RPI2: `PLATFORM=rpi2-sdl2`
 
 RPI1: `PLATFORM=rpi1-sdl2`
 
-## Raspberry Pi 4/Pi400, 64-bit, SDL2 with Dispmanx
+## Raspberry Pi models, 64-bit, SDL2 with Dispmanx
 
-`PLATFORM=rpi4-64-dmx`
+RPI3: `PLATFORM=rpi3-64-dmx`
 
-## Raspberry Pi 4/Pi400 64-bit, SDL2
+RPI4/Pi400: `PLATFORM=rpi4-64-dmx`
 
-`PLATFORM=rpi4-64-sdl2`
+## Raspberry Pi models, 64-bit, SDL2
+
+RPI3: `PLATFORM=rpi3-64-sdl2`
+
+RPI4/Pi400: `PLATFORM=rpi4-64-sdl2`
 
 ## OrangePi (cortex-a7), 32-bit, SDL2
 
