@@ -2,7 +2,7 @@ Amiberry includes various platforms in the Makefile, for compiling it from sourc
 
 The syntax for compiling one of these platforms is: `make PLATFORM=<XYZ>`
 
-Where `<XYZ>` is the platform name, based on what is supported. For example, `make -j2 PLATFORM=rpi3` will compile a version suitable for RPI3 32-bit, using Dispmanx.
+Where `<XYZ>` is the platform name, based on what is supported. For example, `make PLATFORM=rpi3` will compile a version suitable for RPI3 32-bit, using Dispmanx.
 
 Below is a list of the currently available platforms and what parameters you can use:
 
