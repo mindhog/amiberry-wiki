@@ -1,4 +1,4 @@
-The WHDLoad AutoBooter is designed to allow games/demos installed via the [WHDLoad System](www.whdload.de) to be loaded by Amiberry in a single-file format (e.g. a ZIP or .LHA archive). The file should be specified from command line with the option `-autoload=<file>`
+The WHDLoad AutoBooter is designed to allow games/demos installed via the [WHDLoad System](https://www.whdload.de) to be loaded by Amiberry in a single-file format (e.g. a ZIP or .LHA archive). The file should be specified from command line with the option `-autoload=<file>`
 
 Note: Although Amiberry permits the parsing of .ZIP files into the command line, **RetroPie does not currently handle WHDLoad files in this format**, and we advise the use of .LHA format files only. Currently available resources for WHDLoad games are provided as LHA, and .ZIP is included for legacy compatibility only.
 
