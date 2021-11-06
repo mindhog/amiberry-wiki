@@ -1,7 +1,8 @@
 Amiberry provides support for IPF images since v2.13.
 In order to do this, Amiberry needs an external library (capsimg).
 
-Follow these steps to build that library:
+If you have downloaded a pre-compiled release, the library is already included in the archive.
+Alternatively, you can follow these steps to build that library manually:
 
 Go in the directory where you have cloned the amiberry sources, then type:
 
