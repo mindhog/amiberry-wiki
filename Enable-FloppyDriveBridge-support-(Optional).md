@@ -1,3 +1,5 @@
+## Note: These apply to versions of Amiberry > 4.1.6
+
 Amiberry supports Robert Smith's [FloppyDriveBridge](https://github.com/RobSmithDev/FloppyDriveBridge) controller, which allows you to read/write Amiga floppies using supported USB floppy drives.
 
 To enable this functionality, besides the actual hardware (supported floppy drive, floppies) you will also need to compile the optional library and install it in your system.
