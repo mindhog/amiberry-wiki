@@ -1,9 +1,5 @@
-**Note - These instructions are only needed when you want to compile SDL2 for running it on KMSDRM / Console**
-If you are running on Raspberry Pi OS Desktop  (previously called Raspbian) or Armbian Desktop you can just install the SDL2 packages from the official repository in that case, using the following:
-```
-sudo apt install libsdl2-dev libsdl2-ttf-dev libsdl2-image-dev
-```
-These instructions do not apply if you run Arch Linux ARM or Manjaro ARM, as the SDL2 version they bundle already supports running SDL2 applications in KMSDRM.
+**Note - These instructions are only needed when you want to compile SDL2 for running it on KMSDRM / Console on Raspberry Pi Bullseye or Buster**
+If you are running on Raspberry Pi OS Desktop  (previously called Raspbian) or Armbian Desktop you can just install the SDL2 packages from the official repositories. These instructions do not apply if you run Arch Linux ARM or Manjaro ARM, as the SDL2 version they bundle already supports running SDL2 applications in KMSDRM.
 
 **Important note:** 
 
@@ -17,21 +13,13 @@ Currently, the best-performing version on the RPI, is one using the DispmanX bac
 
 (Minimal requirements)
 
-`sudo apt install libfreetype6-dev libgl1-mesa-dev libgles2-mesa-dev libdrm-dev libgbm-dev libudev-dev libasound2-dev liblzma-dev libjpeg-dev libtiff-dev libwebp-dev git build-essential`
+`sudo apt install libfreetype6-dev libgl1-mesa-dev libgles2-mesa-dev libdrm-dev libgbm-dev libudev-dev libasound2-dev liblzma-dev libjpeg-dev libtiff-dev libwebp-dev build-essential libpulse-dev libibus-1.0-dev debhelper libpng-dev`
 
-(...or for the full list of requirements, also add the below)
+Download the latest version of SDL2, unpack and do this: 
 
-`sudo apt install gir1.2-ibus-1.0 libdbus-1-dev libegl1-mesa-dev  libibus-1.0-5 libibus-1.0-dev libice-dev libsm-dev libsndio-dev libwayland-bin libwayland-dev libxi-dev libxinerama-dev libxkbcommon-dev libxrandr-dev libxss-dev libxt-dev libxv-dev x11proto-randr-dev x11proto-scrnsaver-dev x11proto-video-dev x11proto-xinerama-dev`
+`dpkg-buildpackage`
 
-Download the latest version of SDL2, SDL2_ttf and SDL2_image and unpack them. Enter the source directory and do something like this:  
+You'll then get a couple of .deb packages in the parent directory. Install them like this (filenames may differ):
 
-`./configure --enable-video-kmsdrm --disable-video-rpi &&` <br/>
-`make -j$(nproc) && `<br/>
-`sudo make install`<br/>
-
-### SDL2_image and SDL2_ttf 
-
-`./configure && make -j $(nproc) && `<br />
-`sudo make install`<br/>
-
-`sudo ldconfig -v`<br/>
+`sudo dpkg -i libsdl2-2.0-0_2.0.18_arm64.deb libsdl2-dev_2.0.18_arm64.deb`
+You don't need `libsdl2-dbg_2.0.18_arm64.deb`
