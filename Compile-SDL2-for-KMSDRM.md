@@ -15,7 +15,7 @@ Currently, the best-performing version on the RPI, is one using the DispmanX bac
 
 `sudo apt install libfreetype6-dev libgl1-mesa-dev libgles2-mesa-dev libdrm-dev libgbm-dev libudev-dev libasound2-dev liblzma-dev libjpeg-dev libtiff-dev libwebp-dev build-essential libpulse-dev libibus-1.0-dev debhelper libpng-dev`
 
-Download the latest version of [SDL2](https://libsdl.org), unpack, enter the directory and run: 
+Download the latest version of [SDL2](https://libsdl.org/download-2.0.php), choose the tar-file, unpack, enter the directory and run: 
 
 `dpkg-buildpackage`
 
