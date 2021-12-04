@@ -19,7 +19,7 @@ This will build SDL with support for KMSDRM, x11, vulkan and wayland.
 
 Download the latest version of [SDL2](https://libsdl.org/download-2.0.php), choose the tar file, unpack, enter the directory and run: 
 
-`dpkg-buildpackage -b -j$(nproc)`
+`dpkg-buildpackage -b -j$(nproc) -d`
 
 You'll then get a couple of .deb packages in the parent directory. Install them like this (filenames may differ):
 
