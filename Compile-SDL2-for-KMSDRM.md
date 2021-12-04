@@ -3,9 +3,9 @@ If you are running on Raspberry Pi OS Desktop  (previously called Raspbian) or A
 
 **Important note:** 
 
-It's recommended that you use the "**fkms**" video driver on the RPI, to be able to use both the "**KMSDRM**" backend and "**DispmanX**" at the same time. If you have the **full KMS** Driver activated instead, then you cannot use any **DispmanX** target since that is disabled with that video driver automatically. Keep in mind that the Legacy driver does not work on Raspberry Pi 4.
+It's recommended that you use the "**fkms**" video driver on the RPI (kms is default on Raspberry Pi OS Bullseye), to be able to use both the "**KMSDRM**" backend and "**DispmanX**" at the same time. If you have the **full KMS** Driver activated instead, then you cannot use any **DispmanX** target since that is disabled with that video driver automatically. Keep in mind that the Legacy driver does not work on Raspberry Pi 4.
 
-Currently, the best-performing version on the RPI, is one using the DispmanX back-end with SDL2 (configured for KMSDRM).
+Currently, the best-performing version on the RPI, is one using the DispmanX back-end with SDL2 (configured for KMSDRM). That said, the performance  gain from running in KMSDRM is neglectable for most use cases.
 
 ### Follow these steps to download, compile and install SDL2 from source:
 
