@@ -152,3 +152,26 @@ You can now install libsdl2-ttf(-dev) and libsdl2-image(-dev) using apt. You can
 
 ### **Q: Which KMS driver should I use?**
 **A:** Currently, for the best performance on the the RPI use fkms. This one is using the DispmanX back-end with SDL2. Know that the default on Raspberry Pi OS Bullseye is kms (which also works fine in KMSDRM) but then you must use the -sdl2 targets when compiling amiberry and not the -dmx targets. -dmx targets and the default kms driver doesn't and cannot work. 
+
+### **Q: How to I enable support for IPF files**
+**A:** In order to do this, Amiberry needs an external library (capsimg). 
+If you have downloaded a pre-compiled release, the library is already included in the archive.
+Alternatively, you can follow these steps to build that library manually:
+
+Go in the directory where you have cloned the amiberry sources, then follow this:
+
+`sudo apt-get install autoconf
+git submodule update --init
+cd external/capsimg`
+./bootstrap.fs && ./configure.fs
+make -f Makefile.fs`
+
+If all went well, you should have a library file compiled in the current directory:
+
+`capsimg.so`
+
+Copy or move the file above into the same directory your **amiberry** binary is located, so it can open it on startup.
+
+E.g. if you're running RetroPie: `sudo cp capsimg.so /opt/retropie/emulators/amiberry/`
+
+Start the emulator and try to load IPF images as disks (either from the Quickstart or the Floppy panels).
