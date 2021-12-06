@@ -5,7 +5,7 @@
 - [Upgrading to the latest version](https://github.com/midwan/amiberry/wiki/Upgrading-to-the-latest-version)
 - [Enable IPF support (Optional)](https://github.com/midwan/amiberry/wiki/Enabling-IPF-support)
 - [Enable FloppyDriveBridge support (Optional)](https://github.com/midwan/amiberry/wiki/Enable-FloppyDriveBridge-support-(Optional))
-- [F.A.Q.](https://github.com/midwan/amiberry/wiki/FAQ)
+- [Frequently Asked Questions](https://github.com/midwan/amiberry/wiki/FAQ)
 - [Customizing Default Options](https://github.com/midwan/amiberry/wiki/Amiberry.conf-options)
 - [Version History](https://github.com/midwan/amiberry/wiki/Version-history)
 
