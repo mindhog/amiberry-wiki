@@ -8,8 +8,6 @@
 - [Frequently Asked Questions](https://github.com/midwan/amiberry/wiki/FAQ)
 - [Customizing Default Options](https://github.com/midwan/amiberry/wiki/Amiberry.conf-options)
 - [Version History](https://github.com/midwan/amiberry/wiki/Version-history)
-
-### Compiling from source
 - [Supported Platforms](https://github.com/midwan/amiberry/wiki/Available-Platforms)
 
 ### Loading Amiga Programs
