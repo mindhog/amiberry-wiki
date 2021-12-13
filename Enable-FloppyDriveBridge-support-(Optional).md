@@ -23,5 +23,8 @@ Copy or move the file above in the same directory your **Amiberry** binary is lo
 E.g. if you're running RetroPie: `sudo cp FloppyBridge.so /opt/retropie/emulators/amiberry/`
 
 If you didn't get any errors, then you can run Amiberry as usual and it should automatically use the library if found.
+On some Linux distros (e.g. Manjaro), the user might also need access to the `tty` group. You can do that by running the following:
+
+`sudo gpasswd -a $USER tty`
 
 **Note:** You also need the appropriate hardware for this to work! Please refer to Rob Smith's website for more details on this project: https://amiga.robsmithdev.co.uk
