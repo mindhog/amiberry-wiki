@@ -487,6 +487,7 @@ This setting is used by the WHDLoad booter function, to control if the ShowSplas
 ### **`default_whd_configdelay`**
 
 This setting is used by the WHDLoad booter function, to control if the ConfigDelay value.
+
 **Possible values:** -1, 0, 1, etc.
 
 **Default value:** `0`
@@ -498,6 +499,7 @@ This setting is used by the WHDLoad booter function, to control if the ConfigDel
 ### **`disable_shutdown_button`**
 
 This setting controls if the Shutdown button in the GUI should be Disabled or not.
+
 **Possible values:** `yes/no
 
 **Default value:** `no`
