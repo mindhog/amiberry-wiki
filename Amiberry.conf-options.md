@@ -494,3 +494,14 @@ This setting is used by the WHDLoad booter function, to control if the ConfigDel
 **Example:** `default_whd_configdelay=-1`
 
 ***
+
+### ** `disable_shutdown_button`**
+
+This setting controls if the Shutdown button in the GUI should be Disabled or not.
+**Possible values:** `yes/no
+
+**Default value:** `no`
+
+**Example:** `disable_shutdown_button=yes`
+
+***
