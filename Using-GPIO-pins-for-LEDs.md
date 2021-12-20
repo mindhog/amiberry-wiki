@@ -2,10 +2,18 @@ Starting with **Amiberry v4.2**, you can use GPIO pins to control activity LEDs.
 
 This guide serves as documentation on how you can use this feature. It's meant for advanced users who know what they are doing! :)
 
+## Limitations
+
+These limitations exist in the current implementation, but might be improved/expanded in future updates:
+
+- Currently, only GPIO pins 18, 23 and 24 are supported.
+- The 3 pins are internally labeled as Red (18), Yellow (23) and Green (24).
+- The LEDs are used for DFx (Red), HDD (Yellow) or Power (Green) activity only for now.
+
 ## Hardware requirements
 
 - LEDs to connect to the GPIO pins, with any resistors as necessary. Make sure you know what you're doing, or you may end up burning up your device!
-- Currently, only GPIO pins 18, 23 and 24 are supported. This may change in future updates.
+- Currently, only GPIO pins 18, 23 and 24 are supported.
 - Appropriate wiring, including grounding. Again, make sure you know what you're doing here.
 
 ## Software requirements
