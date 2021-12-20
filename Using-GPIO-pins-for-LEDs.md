@@ -22,3 +22,25 @@ This guide serves as documentation on how you can use this feature. It's meant f
 
 3. Finally, elevated permissions are required to access the GPIO pins. This means that you will have to either run Amiberry as `root` (e.g. with `sudo`) or modify the system's permissions to allow a normal user access.
 
+An (unsupported, may not work for you) example of how you can do that is shown below, but proceed at own risk - there is a reason GPIO access requires root permissions! :)
+
+> Create a gpiod group, add user to it and add a file to the /etc/udev/rules.d/ to assign the gpiochips to the gpiod group and give rw privileges.
+
+```
+sudo groupadd gpiod
+sudo usermod -G gpiod <user>
+```
+
+> For gpiochip 0: Create `/etc/udev/rules.d/60-gpiod.rules`
+> with:
+
+```
+# udev rules for gpio port access through libgpiod
+SUBSYSTEM=="gpio", KERNEL=="gpiochip0", GROUP="gpiod", MODE="0660"
+```
+
+> Verify you have permission by `ll /dev/gpio*`.
+
+> This breaks the CLI permissions for the `libgiod` utilities, `gpiodetect`, `gpioset` etc. You will need to use `sudo` for them, but you can run you programs without needing `sudo`.
+
+> Then reboot.
