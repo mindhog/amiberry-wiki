@@ -6,9 +6,12 @@ This guide serves as documentation on how you can use this feature. It's meant f
 
 These limitations exist in the current implementation, but might be improved/expanded in future updates:
 
-- Currently, only GPIO pins 18, 23 and 24 are supported.
-- The 3 pins are internally labeled as Red (18), Yellow (23) and Green (24).
+- Currently, only GPIO 18, 23 and 24 are supported.
+- The 3 pins are internally labeled as Red (GPIO 18), Yellow (GPIO 23) and Green (GPIO 24).
 - The LEDs are used for DFx (Red), HDD (Yellow) or Power (Green) activity only for now.
+
+Please refer to this diagram as an example on where the GPIO pins are located on the board:
+https://pinout.xyz/
 
 ## Hardware requirements
 
