@@ -29,7 +29,7 @@ https://pinout.xyz/
 
 2. You will need to compile Amiberry from source, adding an extra define (USE_GPIOD):
 
-`make -j4 PLATFORM=<your platform here> -DUSE_GPIOD`
+`make -j4 PLATFORM=<your platform here> USE_GPIOD=1`
 
 3. Finally, elevated permissions are required to access the GPIO pins. This means that you will have to either run Amiberry as `root` (e.g. with `sudo`) or modify the system's permissions to allow a normal user access.
 
