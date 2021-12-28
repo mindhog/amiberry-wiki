@@ -268,7 +268,7 @@ You can use this option to set the default Screen Width value.
 
 **Possible values:** 320-720
 
-**Default value:** `640`
+**Default value:** `720`
 
 **Example:** `default_width=640`
 
@@ -278,11 +278,11 @@ You can use this option to set the default Screen Width value.
 
 You can use this option to set the default Screen Height value.
 
-**Possible values:** 200-284
+**Possible values:** 400-568
 
-**Default value:** `512`
+**Default value:** `568`
 
-**Example:** `default_height=256`
+**Example:** `default_height=512`
 
 ***
 
