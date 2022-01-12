@@ -159,12 +159,13 @@ If you have downloaded a pre-compiled release, the library is already included i
 Alternatively, you can follow these steps to build that library manually:
 
 Go in the directory where you have cloned the amiberry sources, then follow this:
-
-`sudo apt-get install autoconf
-git submodule update --init
-cd external/capsimg`
-./bootstrap.fs && ./configure.fs
-make -f Makefile.fs`
+```
+sudo apt-get install autoconf  
+git submodule update --init  
+cd external/capsimg  
+./bootstrap.fs && ./configure.fs  
+make -f Makefile.fs
+```
 
 If all went well, you should have a library file compiled in the current directory:
 
