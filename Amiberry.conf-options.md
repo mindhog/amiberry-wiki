@@ -496,6 +496,30 @@ This setting is used by the WHDLoad booter function, to control if the ConfigDel
 
 ***
 
+### **`default_whd_writecache`**
+
+This setting is used by the WHDLoad booter function, to control if the WriteCache option is enabled or not.
+
+**Possible values:** yes/no
+
+**Default value:** `no`
+
+**Example:** `default_whd_writecache=yes`
+
+***
+
+### **`default_whd_quit_on_exit`**
+
+This setting is used by the WHDLoad booter function, to enable running AmiQuit at the end of the startup-sequence, in order to quit the emulator after hte game exits.
+
+**Possible values:** yes/no
+
+**Default value:** `no`
+
+**Example:** `default_whd_quit_on_exit=yes`
+
+***
+
 ### **`disable_shutdown_button`**
 
 This setting controls if the Shutdown button in the GUI should be Disabled or not.
