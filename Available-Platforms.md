@@ -109,3 +109,15 @@ RPI4/Pi400: `PLATFORM=rpi4-64-sdl2`
 ## Generic Cortex-A9, 32-bit, SDL2
 
 `PLATFORM=s812`
+
+## MacOS X, M1, 64-bit, SDL2 (experimental, no JIT support) - note: use brew to install dependencies
+
+`PLATFORM=osx-m1`
+
+## MacOS X, x86-64, 64-bit, SDL2 (experimental, no JIT support) - note: use brew to install dependencies
+
+`PLATFORM=osx-x86`
+
+## Generic x86-64 target, 64-bit, SDL2 (experimental, no JIT support)
+
+`PLATFORM=x86-64`
