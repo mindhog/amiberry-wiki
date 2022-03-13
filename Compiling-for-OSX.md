@@ -3,7 +3,9 @@ Starting with Amiberry v5.0 (actually, from v4.2.0 but that was never released a
 - osx-m1 (for Apple Silicon)
 
 Both targets require the same dependencies, so the process for compiling either one of them is identical.
-You will need Homebrew installed (check here for instructions: https://docs.brew.sh/Installation), and after that you can use Homebrew to install all the required libraries:
+
+You will need Xcode with the Command Line tools installed.
+You will also need Homebrew installed (check here for instructions: https://docs.brew.sh/Installation), and after that you can use Homebrew to install all the required libraries:
 
 - sdl2
 - sdl2_ttf
