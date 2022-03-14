@@ -14,6 +14,7 @@ You will also need Homebrew installed (check here for instructions: https://docs
 - mpg123
 - libmpeg2
 - dylibbundler
+- wget
 
 Then you can compile Amiberry as usual, by specifying the PLATFORM option you want (either `osx-x86` or `osx-m1`).
 The process will generate an application bundle at the end of it, which can be copied into Applications.
