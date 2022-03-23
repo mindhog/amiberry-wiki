@@ -1,6 +1,6 @@
 Amiberry includes various platforms in the Makefile, for compiling it from source.
 
-The syntax for compiling one of these platforms is: `make PLATFORM=<XYZ>`
+The syntax for compiling one of these platforms is: `make PLATFORM=<XYZ>` (note: PLATFORM should be in capital letters, as shown!)
 
 Where `<XYZ>` is the platform name, based on what is supported. For example, `make PLATFORM=rpi3` will compile a version suitable for RPI3 32-bit, using Dispmanx.
 
