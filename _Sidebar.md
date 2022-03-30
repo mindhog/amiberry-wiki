@@ -3,7 +3,6 @@
 - [RetroPie Installation](https://github.com/midwan/amiberry/wiki/Using-Amiberry-with-RetroPie---Installation-and-Setup)
 - [Kickstart ROMs (BIOS)](https://github.com/midwan/amiberry/wiki/Kickstart-ROMs-(BIOS))
 - [Upgrading to the latest version](https://github.com/midwan/amiberry/wiki/Upgrading-to-the-latest-version)
-- [Enable FloppyDriveBridge support (Optional)](https://github.com/midwan/amiberry/wiki/Enable-FloppyDriveBridge-support-(Optional))
 - [Frequently Asked Questions](https://github.com/midwan/amiberry/wiki/FAQ)
 - [Customizing Default Options](https://github.com/midwan/amiberry/wiki/Amiberry.conf-options)
 - [Version History](https://github.com/midwan/amiberry/wiki/Version-history)
