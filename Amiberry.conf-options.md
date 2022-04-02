@@ -250,9 +250,9 @@ You can use this option to control if the Aspect Ratio should be corrected by de
 
 ***
 
-### **`default_auto_height`**
+### **`default_auto_crop`**
 
-You can use this option to control if the Auto Height feature should be Enabled by default.
+You can use this option to control if the Auto Crop feature should be Enabled by default.
 
 **Possible values:** yes/no
 
