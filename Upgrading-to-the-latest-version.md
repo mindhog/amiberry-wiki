@@ -5,6 +5,7 @@ Use the included `RetroPie-Setup` tool and find Amiberry under the "Optional" pa
 
 You can use either "Update from binary" or "Update from source" to get the latest version.
 Please note that "Update from binary" will get you a binary version that the RetroPie team has compiled, so we have no control over that.
+"Update from source" is currently fixed to only deliver v3.3 from RetroPie-Setup, so until they update their script, you cannot get a newer version that way.
 
 ### For advanced users
 Currently, RetroPie is hardcoded to install only version 3.3 of Amiberry. If you'd like to use the latest Amiberry version, you'll have to follow these steps:
