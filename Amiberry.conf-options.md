@@ -258,7 +258,7 @@ You can use this option to control if the Auto Crop feature should be Enabled by
 
 **Default value:** `no`
 
-**Example:** `default_auto_height=yes`
+**Example:** `default_auto_crop=yes`
 
 ***
 
