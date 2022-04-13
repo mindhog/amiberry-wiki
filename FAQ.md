@@ -126,6 +126,8 @@ reboot and verify that motion controls are disabled. For example Emulationstatio
 ### **Q: Can I change the directory Amiberry will look for its data files?**
 **A:** Yes, if you set the environment variable `EXTERNAL_FILES_DIR` to any valid path, Amiberry will automatically use that to lookup the required subdirectories, instead of the current dir you started it from.
 
+### **Q: Mac OS M1 App is broken. Why?**
+**A:** The binary is not broken, but Apple OS does for some strange reason not allow non-signed apps to be run if you download it with a browser. There are two workarounds: Download the zip file with wget or run "xattr -rd com.apple.quarantine Amiberry.app"
 
 ### **Q: What is KMSDRM and should I use it?**
 **A:** KMSDRM makes it possible to run Amiberry in console, without running X11 or wayland. It squeezes a little bit of extra performance. That said, the performance gain from running in KMSDRM is neglectable for most use cases. You'll probably wont see the difference if you're running in desktop or not unless you're doing benchmarking or rendring on the Amiga. 
