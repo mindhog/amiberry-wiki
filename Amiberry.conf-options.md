@@ -531,3 +531,13 @@ This setting controls if the Shutdown button in the GUI should be Disabled or no
 **Example:** `disable_shutdown_button=yes`
 
 ***
+
+### **`allow_display_settings_from_xml`**
+
+This setting controls if the WHDLoad XML file's Display options (per game), should be allowed to override the defaults located in `amiberry.conf`.
+
+**Possible values:** `yes/no`
+
+**Default value:** `yes`
+
+**Example:** `allow_display_settings_from_xml=no`
