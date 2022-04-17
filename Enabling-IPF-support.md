@@ -12,11 +12,11 @@ Go in the directory where you have cloned the amiberry sources, then type:
 
 `cd external/capsimg`
 
-`./bootstrap.fs`
+`./bootstrap`
 
-`./configure.fs`
+`./configure`
 
-`make -f Makefile.fs`
+`make -f Makefile`
 
 If all went well, you should have a library file compiled in the current directory:
 
