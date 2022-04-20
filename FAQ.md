@@ -170,8 +170,8 @@ Go in the directory where you have cloned the amiberry sources, then follow this
 sudo apt-get install autoconf  
 git submodule update --init  
 cd external/capsimg  
-./bootstrap.fs && ./configure.fs  
-make -f Makefile.fs
+./bootstrap && ./configure
+make
 ```
 
 If all went well, you should have a library file compiled in the current directory:
