@@ -133,8 +133,8 @@ reboot and verify that motion controls are disabled. For example Emulationstatio
 **A:** KMSDRM makes it possible to run Amiberry in console, without running X11 or wayland. It squeezes a little bit of extra performance. That said, the performance gain from running in KMSDRM is neglectable for most use cases. You'll probably wont see the difference if you're running in desktop or not unless you're doing benchmarking or rendring on the Amiga. 
 
 
-### **Q: How can I use Amiberry in KMSDRM (console) or Why is KMSDRM so slow?**
-**A:** The SDL that is distributed in Debian Buster (2.0.9) doesn't support KMSDRM, and the one in Bullseye (2.0.14) has some bugs that has been fixed in the latest upstream version of SDL(2.0.18 and later), so in order to fix that you have to install that manually. If you run Arch Linux ARM or Manjaro ARM, you'll only need to update you system (`pacman -Suy`) and you're good to go. You only need this is you want to run amiberry in console. If you're using Raspberry Pi in Desktop mode, you can just follow the normal instructions. There's no need to install the latest SDL then.
+### **Q: How do I use Amiberry in KMSDRM (console) or Why is KMSDRM so slow? (Raspberry Pi OS)**
+**A:** The SDL that is distributed in Debian Buster (2.0.9) doesn't support KMSDRM, and the one in Bullseye (2.0.14) has some bugs that has been fixed in the latest upstream version of SDL(2.0.18 and later), so in order to fix that you have to install that manually. You only need this if you want to run amiberry in console alas using Raspberry Pi OS lite. If you're using the standard (and the recommended) Raspberry Pi OS in Desktop mode, you can just skip this.
  
 First, make sure that you're running an updated system: 
 
@@ -160,6 +160,9 @@ You can now install libsdl2-ttf(-dev) and libsdl2-image(-dev) using apt. You can
 ### **Q: Which KMS driver should I use?**
 **A:** Currently, for the best performance on the the RPI use fkms. This one is using the DispmanX back-end with SDL2. Know that the default on Raspberry Pi OS Bullseye is kms (which also works fine in KMSDRM) but then you must use the -sdl2 targets when compiling amiberry and not the -dmx targets. -dmx targets and the default kms driver doesn't and cannot work. 
 
+### **Q: Sound doesn't work with KMS (Raspberry Pi OS)**
+**A:** But it works when using the fkms driver, right? Install `portaudio` and reboot.
+ 
 ### **Q: How to I enable support for IPF files**
 **A:** In order to do this, Amiberry needs an external library (capsimg). 
 If you have downloaded a pre-compiled release, the library is already included in the archive.
