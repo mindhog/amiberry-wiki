@@ -144,7 +144,7 @@ Then install required build dependencies:
 
 Install requirements
 
-`sudo apt install gcc g++ debhelper libasound2-dev libdbus-1-dev libegl1-mesa-dev libdrm-dev libgbm-dev libgl1-mesa-dev libgles-dev libpulse-dev libudev-dev libibus-1.0-dev libsndio-dev libwayland-dev libx11-dev libxcursor-dev libxext-dev libxfixes-dev libxi-dev libxinerama-dev libxkbcommon-dev libxrandr-dev libxss-dev libxxf86vm-dev libxt-dev libxv-dev libsamplerate0-dev wayland-protocols`
+`sudo apt install gcc g++ debhelper doxygen libasound2-dev libdbus-1-dev libegl1-mesa-dev libdrm-dev libgbm-dev libgl1-mesa-dev libgles-dev libpulse-dev libudev-dev libibus-1.0-dev libsndio-dev libwayland-dev libx11-dev libxcursor-dev libxext-dev libxfixes-dev libxi-dev libxinerama-dev libxkbcommon-dev libxrandr-dev libxss-dev libxxf86vm-dev libxt-dev libxv-dev libsamplerate0-dev wayland-protocols`
 
 Download the latest version of [SDL2](https://libsdl.org/download-2.0.php), and the corresponding [debian build files](https://packages.debian.org/sid/libsdl2-2.0-0) for sid or testing (i.e libsdl2_2.0.22+dfsg-3.debian.tar.xz), unpack SDL2 first, enter the directory and unpack the file from debian and run: 
 
