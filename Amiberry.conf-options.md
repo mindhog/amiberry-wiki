@@ -541,3 +541,14 @@ This setting controls if the WHDLoad XML file's Display options (per game), shou
 **Default value:** `yes`
 
 **Example:** `allow_display_settings_from_xml=no`
+
+### **`default_soundcard`**
+
+This setting controls the default Sound Card Amiberry will use. The value needs to be an Integer starting from the default value of 0 (which means the first sound card found in the system) and increasing for every extra device available. For example, if you have an External USB sound card on your device, that might have the ID of 1, therefore you can set this option to 1 and have Amiberry automatically use that sound card always.
+
+**Possible values:** 0, 1, 2, etc.
+
+**Default value:** `0`
+
+**Example:** `default_soundcard=1`
+
