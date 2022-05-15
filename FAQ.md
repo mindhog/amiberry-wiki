@@ -132,6 +132,8 @@ reboot and verify that motion controls are disabled. For example Emulationstatio
 ### **Q: What is KMSDRM and should I use it?**
 **A:** KMSDRM makes it possible to run Amiberry in console, without running X11 or wayland. It squeezes a little bit of extra performance. That said, the performance gain from running in KMSDRM is neglectable for most use cases. You'll probably wont see the difference if you're running in desktop or not unless you're doing benchmarking or rendering on the Amiga. 
 
+### **Q: When I use Amiberry in KMS the mouse doesn't work. Why? (Raspberry PI OS)**
+**A:** There are several issues with the version of SDL2 shipped with Debian Bullseye / Raspberry Pi OS. Look below for instructions.
 
 ### **Q: How do I use Amiberry in KMSDRM (console) or Why is KMSDRM so slow? (Raspberry Pi OS)**
 **A:** The SDL that is distributed in Debian Buster (2.0.9) doesn't support KMSDRM, and the one in Bullseye (2.0.14) has some bugs that has been fixed in the latest upstream version of SDL(2.0.18 and later), so in order to fix that you have to install that manually. You only need this if you want to run amiberry in console alas using Raspberry Pi OS lite. If you're using the standard (and the recommended) Raspberry Pi OS in Desktop mode, you can just skip this.
