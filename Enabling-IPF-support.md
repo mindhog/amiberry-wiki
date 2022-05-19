@@ -1,22 +1,17 @@
 Amiberry provides support for IPF images since v2.13.
 In order to do this, Amiberry needs an external library (capsimg).
 
-If you have downloaded a pre-compiled release, the library is already included in the archive.
+If you have downloaded a pre-compiled release, the library is already included in the archive. There's nothing else you need to do.
+
 Alternatively, you can follow these steps to build that library manually:
 
 Go in the directory where you have cloned the amiberry sources, then type:
 
-`sudo apt-get install autoconf` (if you don't have it already)
+`sudo apt install autoconf` (if you don't have it already)
 
 `git submodule update --init` (this will populate and update the capsimg submodule included)
 
-`cd external/capsimg`
-
-`./bootstrap`
-
-`./configure`
-
-`make -f Makefile`
+`make capsimg`
 
 If all went well, you should have a library file compiled in the current directory:
 
