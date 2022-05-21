@@ -131,7 +131,7 @@ When using keyboards as joysticks, often the joysticks also pressed keys and cau
 
 ### **`default_open_gui_key`**
 
-The default key to open the Amiberry GUI, in plain text. The text here will be interpreted by SDL2's SDL_GetKeyFromName() function, to get the actual key code.
+The default key to open the Amiberry GUI, in plain text. The text here will be interpreted by SDL2's [SDL_GetKeyFromName()](https://wiki.libsdl.org/SDL_GetKeyFromName) function, to get the actual key code.
 
 **Possible values:** any human-readable text representing a key
 
@@ -143,7 +143,7 @@ The default key to open the Amiberry GUI, in plain text. The text here will be i
 
 ### **`default_quit_key`**
 
-The default key to Quit the Amiberry emulator, in plain text. The text here will be interpreted by SDL2's SDL_GetKeyFromName() function, to get the actual key code.
+The default key to Quit the Amiberry emulator, in plain text. The text here will be interpreted by SDL2's [SDL_GetKeyFromName()](https://wiki.libsdl.org/SDL_GetKeyFromName) function, to get the actual key code.
 
 **Possible values:** any human-readable text representing a key
 
@@ -155,7 +155,7 @@ The default key to Quit the Amiberry emulator, in plain text. The text here will
 
 ### **`default_ar_key`**
 
-The default key to trigger the Action Replay or HRTMon, in plain text. The text here will be interpreted by SDL2's SDL_GetKeyFromName() function, to get the actual key code.
+The default key to trigger the Action Replay or HRTMon, in plain text. The text here will be interpreted by SDL2's [SDL_GetKeyFromName()](https://wiki.libsdl.org/SDL_GetKeyFromName) function, to get the actual key code.
 
 **Possible values:** any human-readable text representing a key
 
@@ -167,7 +167,7 @@ The default key to trigger the Action Replay or HRTMon, in plain text. The text 
 
 ### **`default_fullscreen_toggle_key`**
 
-The default key to toggle Fullscreen mode, in plain text. The text here will be interpreted by SDL2's SDL_GetKeyFromName() function, to get the actual key code.
+The default key to toggle Fullscreen mode, in plain text. The text here will be interpreted by SDL2's [SDL_GetKeyFromName()](https://wiki.libsdl.org/SDL_GetKeyFromName) function, to get the actual key code.
 
 **Possible values:** any human-readable text representing a key
 
