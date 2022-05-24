@@ -52,7 +52,7 @@ RPI4/Pi400: `PLATFORM=rpi4-64-sdl2`
 
 `PLATFORM=c1`
 
-## Odroid N1/N2 / RockPro64 (cortex=a72), 64-bit, SDL2
+## Odroid N1/N2 / RockPro64 (cortex-a72), 64-bit, SDL2
 
 `PLATFORM=n2`
 
