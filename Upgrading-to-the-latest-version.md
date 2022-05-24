@@ -7,22 +7,6 @@ You can use either "Update from binary" or "Update from source" to get the lates
 Please note that "Update from binary" will get you a binary version that the RetroPie team has compiled, so we have no control over that.
 "Update from source" is currently fixed to only deliver v3.3 from RetroPie-Setup, so until they update their script, you cannot get a newer version that way.
 
-### For advanced users
-Currently, RetroPie is hardcoded to install only version 3.3 of Amiberry. If you'd like to use the latest Amiberry version, you'll have to follow these steps:
-
-- Download and extract the latest release binary for Retropie (e.g. `amiberry-v5.0-rpi4-dmx-32bit-retropie.zip`). Make sure you get the one that mentions Retropie in the filename!
-- Copy the newer `amiberry` binary from the ZIP archive to your system (by default in `/opt/retropie/emulators/amiberry`). Change permissions on it to 755.
-- Copy all new files under the extracted ZIP's `data` directory, to your installation (by default that would be `/opt/retropie/emulators/amiberry/data/`. This is required for the GUI, as new items have been added since v3.3.
-- (Optional) copy the `abr` directory to your installation: `/opt/retropie/emulators/amiberry`. This is used by the new disk information GUI option, which can show you the disk's Bootblock data.
-- (Optional) to keep things clean, you may want to create a directory `amiga` under your `BIOS` directory, so you can move your kickstart file(s) in there. If you do that, make sure you update the relevant Path in Amiberry's config as well (in the GUI, Paths Panel - or if you prefer to edit the file, it's in `conf/amiberry.conf`). Not required, but helps to keep things organized as there can be a lot of kickstart files in there.
-- Copy the AROS Kickstart ROM files in your Kickstarts directory. If you followed the step above, that would be in `BIOS/amiga`, otherwise by default it would be in `BIOS`.
-- Copy the file `amiberry.conf` from the ZIP archive to your installation, overwriting it. This fixes some older config values that would be invalid, such as default Height (used to be 50% of actual). Keep in mind however, that if you had made modifications to this file, they would be lost this way and you'll have to apply them again. The file is located in `conf/amiberry.conf` in the ZIP archive, and in `/opt/retropie/emulators/amiberry/conf/amiberry.conf` in your installation.
-- Finally, either remove the default config files `A500` and `A1200` (if you don't need them) or recreate them from scratch, using the Quickstart panel in the GUI as the starting point. Those old configs contain incorrect values for some of the options, so a clean start is recommended.
-
-After that, you can launch Amiberry as usual, from EmulationStation.
-
-***
-
 ## DietPi
 Use the included `dietpi-software` tool to find Amiberry for a first installation.
 Updates are automatically applied when you run `dietpi-update`.
