@@ -160,7 +160,11 @@ You don't need `libsdl2-dbg_2.0.18_arm64.deb` and you only need the -dev package
 You can now install libsdl2-ttf(-dev) and libsdl2-image(-dev) using apt. You can even copy the compiled deb files to other systems without installing all of the build dependencies in the earlier step. 
 
 ### **Q: Which KMS driver should I use?**
-**A:** Currently, for the best performance on the the RPI use fkms. This one is using the DispmanX back-end with SDL2. Know that the default on Raspberry Pi OS Bullseye is kms (which also works fine in KMSDRM) but then you must use the -sdl2 targets when compiling amiberry and not the -dmx targets. -dmx targets and the default kms driver doesn't and cannot work. 
+**A:** Amiberry works with all versions, but keep in mind the following when making your decision:
+- FKMS is no longer supported by the Raspberry Pi foundation
+- KMS is the new default in newer distros, including the offical RPI-OS one (starting with `Bullseye`)
+- The Dispmanx versions of Amiberry will not work with KMS. The whole Dispmanx back-end is disabled when using KMS, so you'll have to use the pure SDL2 versions in that case, instead.
+- If you are using RPI-OS Bullseye, the SDL2 version included in the repository does not support running applications without a graphical desktop (e.g. from the console). That's because it's missing support for `KMSDRM`. In that case, you will either have to run Amiberry from a Desktop, or get a different/newer version of SDL2 installed, with `KMSDRM` support enabled. Other distros (like Manjaro for example) may not have that limitation.
 
 ### **Q: Sound doesn't work with KMS (Raspberry Pi OS)**
 **A:** But it works when using the fkms driver, right? Install `portaudio` and reboot.
