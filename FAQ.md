@@ -182,7 +182,7 @@ You can now install libsdl2-ttf(-dev) and libsdl2-image(-dev) using apt. You can
 - If you are using RPI-OS Bullseye, the SDL2 version included in the repository does not support running applications without a graphical desktop (e.g. from the console). That's because it's missing support for `KMSDRM`. In that case, you will either have to run Amiberry from a Desktop, or get a different/newer version of SDL2 installed, with `KMSDRM` support enabled. Other distros (like Manjaro for example) may not have that limitation.
 
 ## **Q: Sound doesn't work with KMS (Raspberry Pi OS)**
-**A:** But it works when using the fkms driver, right? Install `portaudio` and reboot.
+**A:** But it works when using the fkms driver, right? Install `pulseaudio` and reboot.
  
 ## **Q: How to I enable support for IPF files**
 **A:** In order to do this, Amiberry needs an external library (capsimg). 
