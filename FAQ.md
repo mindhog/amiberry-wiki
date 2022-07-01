@@ -145,13 +145,13 @@ reboot and verify that motion controls are disabled. For example Emulationstatio
 **A:** The binary is not broken, but Apple OS does for some strange reason not allow non-signed apps to be run if you download it with a browser. There are two workarounds: Download the zip file with wget or run "xattr -rd com.apple.quarantine Amiberry.app"
 
 ## **Q: What is KMSDRM and should I use it?**
-**A:** KMSDRM makes it possible to run Amiberry in console, without running X11 or wayland. It squeezes a little bit of extra performance. That said, the performance gain from running in KMSDRM is neglectable for most use cases. You'll probably wont see the difference if you're running in desktop or not unless you're doing benchmarking or rendering on the Amiga. 
+**A:** KMSDRM makes it possible to run Amiberry in console, without running X11 or wayland. It squeezes a little bit of extra performance. That said, the performance gain from running in KMSDRM is neglectable for most use cases. You'll probably wont see the difference unless you're running benchmark or do rendering on the emulated Amiga. 
 
 ## **Q: When I use Amiberry in KMS the mouse doesn't work. Why? (Raspberry PI OS)**
 **A:** There are several issues with the version of SDL2 shipped with Debian Bullseye / Raspberry Pi OS. Look below for instructions.
 
 ## **Q: How do I use Amiberry in KMSDRM (console) or Why is KMSDRM so slow? (Raspberry Pi OS)**
-**A:** The SDL that is distributed in Debian Buster (2.0.9) doesn't support KMSDRM, and the one in Bullseye (2.0.14) has some bugs that has been fixed in the latest upstream version of SDL(2.0.18 and later), so in order to fix that you have to install that manually. You only need this if you want to run amiberry in console alas using Raspberry Pi OS lite. If you're using the standard (and the recommended) Raspberry Pi OS in Desktop mode, you can just skip this.
+**A:** The SDL that is distributed in Debian Buster (2.0.9) doesn't support KMSDRM, and the one in Bullseye (2.0.14) have some bugs that has been fixed in the latest upstream version of SDL(2.0.18 and later), so in order to fix that you have to install that manually. You only need this if you want to run amiberry in console alas using Raspberry Pi OS lite. If you're using the standard (and the recommended) Raspberry Pi OS in Desktop mode, you can just skip this.
  
 First, make sure that you're running an updated system: 
 
@@ -165,7 +165,7 @@ Install requirements
 
 Download the latest version of [SDL2](https://libsdl.org/download-2.0.php), and the corresponding [debian build files](https://packages.debian.org/sid/libsdl2-2.0-0) for sid or testing (i.e libsdl2_2.0.22+dfsg-3.debian.tar.xz), unpack SDL2 first, enter the directory and unpack the file from debian and run: 
 
-`dpkg-buildpackage -b -j$(nproc) -d`
+`dpkg-buildpackage -b -d`
 
 This will build SDL with support for KMSDRM, x11, and wayland. You'll then get a couple of .deb packages in the parent directory. Install them like this (filenames may differ):
 
