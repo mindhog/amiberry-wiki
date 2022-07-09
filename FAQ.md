@@ -148,38 +148,16 @@ reboot and verify that motion controls are disabled. For example Emulationstatio
 **A:** KMSDRM makes it possible to run Amiberry in console, without running X11 or wayland. It squeezes a little bit of extra performance. That said, the performance gain from running in KMSDRM is neglectable for most use cases. You'll probably wont see the difference unless you're running benchmark or do rendering on the emulated Amiga. 
 
 ## **Q: When I use Amiberry in KMS the mouse doesn't work. Why? (Raspberry PI OS)**
-**A:** There are several issues with the version of SDL2 shipped with Debian Bullseye / Raspberry Pi OS. Look below for instructions.
+**A:** There are several issues with the version of SDL2 shipped with Debian Bullseye / Raspberry Pi OS. You have install your own.
 
-## **Q: How do I use Amiberry in KMSDRM (console) or Why is KMSDRM so slow? (Raspberry Pi OS)**
-**A:** The SDL that is distributed in Debian Buster (2.0.9) doesn't support KMSDRM, and the one in Bullseye (2.0.14) have some bugs that has been fixed in the latest upstream version of SDL(2.0.18 and later), so in order to fix that you have to install that manually. You only need this if you want to run amiberry in console alas using Raspberry Pi OS lite. If you're using the standard (and the recommended) Raspberry Pi OS in Desktop mode, you can just skip this.
- 
-First, make sure that you're running an updated system: 
-
-`sudo apt update && sudo apt dist-upgrade -fu && sudo reboot`
-
-Then install required build dependencies:
-
-Install requirements
-
-`sudo apt install gcc g++ debhelper doxygen libasound2-dev libdbus-1-dev libegl1-mesa-dev libdrm-dev libgbm-dev libgl1-mesa-dev libgles-dev libpulse-dev libudev-dev libibus-1.0-dev libsndio-dev libwayland-dev libx11-dev libxcursor-dev libxext-dev libxfixes-dev libxi-dev libxinerama-dev libxkbcommon-dev libxrandr-dev libxss-dev libxxf86vm-dev libxt-dev libxv-dev libsamplerate0-dev wayland-protocols`
-
-Download the latest version of [SDL2](https://libsdl.org/download-2.0.php), and the corresponding [debian build files](https://packages.debian.org/sid/libsdl2-2.0-0) for sid or testing (i.e libsdl2_2.0.22+dfsg-3.debian.tar.xz), unpack SDL2 first, enter the directory and unpack the file from debian and run: 
-
-`dpkg-buildpackage -b -d`
-
-This will build SDL with support for KMSDRM, x11, and wayland. You'll then get a couple of .deb packages in the parent directory. Install them like this (filenames may differ):
-
-`sudo dpkg -i libsdl2-2.0-0_2.0.18_arm64.deb libsdl2-dev_2.0.18_arm64.deb`
-You don't need `libsdl2-dbg_2.0.18_arm64.deb` and you only need the -dev package if you're compiling amiberry yourself. 
-
-You can now install libsdl2-ttf(-dev) and libsdl2-image(-dev) using apt. You can even copy the compiled deb files to other systems without installing all of the build dependencies in the earlier step. 
+## **Q: How do I use Amiberry in KMSDRM (console) or Why is KMSDRM so slow? **
+**A:** The SDL that is distributed in Debian Buster (2.0.9) doesn't support KMSDRM, and the one in Bullseye (2.0.14) have some bugs that has been fixed in the latest upstream version of SDL(2.0.18 and later), so in order to fix that you have to install that manually. How to do that is out of scope for this FAQ. If you run Manjaro or Arch Linux KMSDRM is supported out of the box, no need for additional hacks. 
 
 ## **Q: Which KMS driver should I use?**
 **A:** Amiberry works with all versions, but keep in mind the following when making your decision:
 - FKMS is no longer supported by the Raspberry Pi foundation
 - KMS is the new default in newer distros, including the offical RPI-OS one (starting with `Bullseye`)
 - The Dispmanx versions of Amiberry will not work with KMS. The whole Dispmanx back-end is disabled when using KMS, so you'll have to use the pure SDL2 versions in that case, instead.
-- If you are using RPI-OS Bullseye, the SDL2 version included in the repository does not support running applications without a graphical desktop (e.g. from the console). That's because it's missing support for `KMSDRM`. In that case, you will either have to run Amiberry from a Desktop, or get a different/newer version of SDL2 installed, with `KMSDRM` support enabled. Other distros (like Manjaro for example) may not have that limitation.
 
 ## **Q: Sound doesn't work with KMS (Raspberry Pi OS)**
 **A:** But it works when using the fkms driver, right? Install `pulseaudio` and reboot.
