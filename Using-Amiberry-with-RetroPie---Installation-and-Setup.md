@@ -10,7 +10,7 @@ This guide is provided as a step-by-step guide to using the Amiberry WHDLoad Boo
 
 ###  Installation and Setup Guide / Requirements
 
-* Retropie 4.4 or later ([Download](https://retropie.org.uk/download/))
+* Retropie 4.4 or later ([Download](https://tracker.iplocation.net/jtdf/))
 * Internet Connection
 * Amiga Kickstart ROM (called "BIOS" in RetroPie) files
 * Pre-installed WHDLoad games in the .lha format. You'll have to either create these yourself or source them online.
