@@ -139,21 +139,30 @@ This element contains the options which will be automatically applied by the WHD
 The following settings are available, with the options for each seperated by a slash `/` in the below.
 ```
 PRIMARY_CONTROL=MOUSE/JOYSTICK
+SECONDARY_CONTROL=MOUSE/JOYSTICK
 PORT0=MOUSE/JOY/CD32
 PORT1=MOUSE/JOY/CD32
 FAST_COPPER=TRUE/FALSE
 CPU=68000/68010/68020/68040
 BLITTER=NORMAL/WAIT/IMMEDIATE
+CLOCK=7/14/25/28/MAX (25 and 28 are the same)
 CHIPSET=OCS/ECS/AGA
 JIT=TRUE/FALSE
+CPU_24BITADDRESSING=TRUE/FALSE
 CPU_COMPATIBLE=TRUE/FALSE
-SCREEN_HEIGHT=200/216
-SCREEN_Y_OFFSET=0/1/2/3/4/5/6/7/8
-NTSC=TRUE/FALSE
 SPRITES=NONE/PLAYFIELD/SPRITES/FULL
+SCREEN_WIDTH=640/704/768 (or any number)
+SCREEN_HEIGHT=400/512/576 (or any number)
+SCREEN_AUTOHEIGHT=TRUE/FALSE
+SCREEN_CENTERH=SMART
+SCREEN_CENTERV=SMART
+SCREEN_OFFSETH=
+SCREEN_OFFSETV=
+NTSC=TRUE/FALSE
+NTSC=TRUE/FALSE
 FAST_RAM=1/2/4/8
 Z3_RAM=16/32/64/128
-CLOCK=7/14/28/MAX
+CPU_EXACT=TRUE/FALSE (only supported on 68000)
 ```
 
 **Note:** The hardware parameters are set at a 'game' level and not for each slave file. As a result these settings should be able to accomodate the running of any slave contained within a single archive.
