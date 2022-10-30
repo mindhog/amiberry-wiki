@@ -174,8 +174,7 @@ CPU_EXACT=TRUE/FALSE (only supported on 68000)
 		PORT0=JOY
 		PORT1=JOY
 		JIT=FALSE
-		SCREEN_HEIGHT=216
-		SCREEN_Y_OFFSET=2
+		SCREEN_HEIGHT=512
 		
 		</hardware>
 ```
@@ -240,8 +239,7 @@ joyport2_amiberry_custom_none_south=Right Shift
 		PRIMARY_CONTROL=MOUSE
 		PORT0=MOUSE
 		PORT1=JOY
-		SCREEN_HEIGHT=200
-		SCREEN_Y_OFFSET=12
+		SCREEN_HEIGHT=400
 		
 		</hardware>
 	</game>
