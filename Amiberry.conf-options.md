@@ -12,6 +12,7 @@ Below is a description of what options are available and what their purpose is:
 ### **`Quickstart`**
 
 Controls if the Quickstart Panel should be the default, when opening the Amiberry GUI.
+If it's not set as the default, Configurations will be opened, instead.
 
 **Possible values:** `yes` (disabled) or `no` (enabled)
 
