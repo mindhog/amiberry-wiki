@@ -5,7 +5,6 @@ Use the included `RetroPie-Setup` tool and find Amiberry under the "Optional" pa
 
 You can use either "Update from binary" or "Update from source" to get the latest version.
 Please note that "Update from binary" will get you a binary version that the RetroPie team has compiled, so we have no control over that.
-"Update from source" is currently fixed to only deliver v3.3 from RetroPie-Setup, so until they update their script, you cannot get a newer version that way.
 
 ## DietPi
 Use the included `dietpi-software` tool to find Amiberry for a first installation.
