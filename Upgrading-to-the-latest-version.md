@@ -42,7 +42,7 @@ On all other distros, it should be possible to compile the latest version from s
 - Download the latest source updates: `git pull`
 
 ### Compile the sources
-- Compile for your target (e.g. for 64-bit RPI4 using SDL2 with Dispmanx): `make -j4 PLATFORM=rpi4-64-dmx`
+- Compile for your target (e.g. for 64-bit RPI4 using SDL2 with Dispmanx): `make -j4 PLATFORM=rpi4-64-dmx`. Please consult the [relevant Wiki page](https://github.com/midwan/amiberry/wiki/Available-Platforms) for the full list of available platforms. Alternatively, you can also check the Makefile itself for a full list of supported platforms.
 - When the process is finished, if no error has occurred, you should have a file named `amiberry` compiled in the same directory.
 - Assuming you have your production environment in ~/amiberry, you can do `cp amiberry ~/amiberry`, to copy the binary in that location.
 
