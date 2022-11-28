@@ -34,7 +34,7 @@ That's it, you can now launch the emulator as usual.
 On all other distros, it should be possible to compile the latest version from source as follows:
 
 ### If this is the first time you're doing this
-- Clone this repo: `git clone https://github.com/midwan/amiberry amiberry-master`
+- Clone this repo: `git clone https://github.com/BlitterStudio/amiberry amiberry-master`
 - Enter the newly created directory: `cd amiberry-master`
 
 ### If you already had cloned the repo before, you don't have to do that again. Instead, you can do this:
