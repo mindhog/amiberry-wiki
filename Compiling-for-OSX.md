@@ -4,17 +4,18 @@ Starting with Amiberry v5.0 (actually, from v4.2.0 but that was never released a
 
 Both targets require the same dependencies, so the process for compiling either one of them is identical.
 
-You will need Xcode with the Command Line tools installed.
-You will also need Homebrew installed (check here for instructions: https://docs.brew.sh/Installation), and after that you can use Homebrew to install all the required libraries (with `brew install <library>`):
+- Install Xcode from the App Store
+- Install the Command Line tools from within Xcode.
+- Install Homebrew(check here for instructions: https://docs.brew.sh/Installation)
 
-- sdl2
-- sdl2_ttf
-- sdl2_image
-- flac
-- mpg123
-- libmpeg2
-- dylibbundler
-- wget
+After that, open a new Console and you can use Homebrew to install all the required libraries (with `brew install <library>`):
+
+- `sdl2` (should automatically include `flac` and `mpg123 as dependencies)
+- `sdl2_ttf`
+- `sdl2_image`
+- `libmpeg2`
+- `dylibbundler`
+- `wget`
 
 Then you can compile Amiberry as usual, by specifying the PLATFORM option you want (either `osx-x86` or `osx-m1`).
 The process will generate an application bundle at the end of it, which can be copied into Applications.
