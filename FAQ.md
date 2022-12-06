@@ -1,19 +1,5 @@
 # Frequently Asked Questions
 
-## **Q: I am running Manjaro Linux, and after upgrading the kernel the mouse input is sluggish. What's wrong?**
-
-**A:** You've run into a known issue with the kernel: https://github.com/raspberrypi/linux/issues/4988
-
-You will have to switch from `fkms` to `kms` in your `/boot/config.txt` to resolve this. 
-However, doing that with the current `stable` branch of Manjaro, will result in poor performance (below 50 FPS in games). The current `unstable` branch which contains a newer kernel fixes this problem, so for the moment you can either a) not upgrade to the current kernel or b) change to the `unstable` branch and upgrade again. 
-
-Eventually the `unstable` kernel will make it's way into the `stable` branch as well, so this will resolve the problem at some point.
-
-Until then, you can follow these steps:
-
-- Switch from `fkms` to `kms` by editing your `/boot/config.txt` file, and changing the line `dtoverlay=vc4-fkms-v3d` to `dtoverlay=vc4-kms-v3d`. Save and reboot
-- Switch from the `stable` branch to `unstable`, but running: `sudo pacman-mirrors --api --set-branch unstable` and then upgrading your packages with: `sudo pacman -Syyu`. Reboot after this as well 
-
 ## **Q: I have a Competition Pro joystick but the mapping doesn't seem to be correct. What can I do?**
 
 **A:** The below is only an issue with older versions of Amiberry. Amiberry v5.x or newer already includes the correct mapping in the controllers file.
