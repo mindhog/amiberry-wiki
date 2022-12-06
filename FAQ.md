@@ -103,24 +103,6 @@ Note: Scanlines requires that Line Doubling is also enabled, which will cause a 
 ## **Q: Amiberry doesn't startup, but everything else looks normal**
 **A:** Check your gpu_mem settings. `gpu_mem` needs to be set to (minimum) 32 in `config.txt`
 
-## **Q: I have a DualShock PS4 controller and it shows as 2 entries in the Input list**
-**A:** The DS4 controller has motion sensors, that show up as a separate controller under SDL2. You can use these instructions to disable the motion sensors from showing up separately:
-
-* ssh into your RetroPie
-
-`sudo nano /etc/udev/rules.d/51-disable-DS3-and-DS4-motion-controls.rules`
-
-paste the following into the editor
-```
-#disable DS3/DS4 motion controls
-SUBSYSTEM=="input", ATTRS{name}=="*Motion Sensors", RUN+="/bin/rm %E{DEVNAME}", ENV{ID_INPUT_JOYSTICK}=""
-```
-
-Hit CTRL-x and y to save
-
-reboot and verify that motion controls are disabled. For example Emulationstation should only detect 1 controller per DS4 etc.
-
-
 ## **Q: I get a black screen as soon as I start Amiberry (Raspberry Pi). Why?**
 **A:** You're using the kms driver, while amiberry is compiled for DispmanX. Either recompile amiberry for sdl2 or change from kms to fkms in `config.txt`
 
