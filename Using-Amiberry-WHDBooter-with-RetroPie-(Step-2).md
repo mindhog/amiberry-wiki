@@ -19,16 +19,15 @@ The method for tranferring BIOS files is the same as transferring game ROMs for 
 
 **Be aware that A4000 or other Kickstart 3.1 Roms are not the same, and will not work for emulating A600 and A1200 models!**
 
-<Br><Br>
+<Br>
 
 <img src="http://www.ultimateamiga.co.uk/HostedProjects/RetroPieAmiga/guide/Pi_BIOS_folder2.png" width="600px">
 
 _Example BIOS folder loaded with Kickstart ROMs, from OSX_
 
 <br>
-<br>
 
-Due to existing copyright on the Amiga Kickstart files we cannot provide a download link for this. However, Google is your friend. Please note that I have also been advised that the sold Amiga Forever kickstart files are encrypted and will not work with Amiberry unless the key file is also used.
+Due to existing copyright on the Amiga Kickstart files, we cannot provide a download link for this.
 
 Some games also require certain kickstart roms (Kickstart 1.3 and Kickstart 3.1 in particular) to be copied to the DEVS: section of the booting drive.
 
@@ -75,7 +74,7 @@ If you encounter problems with Kickstart roms, such as 'red screen' or if the sy
 
 ![Paths Panel](https://github.com/midwan/amiberry/blob/master/docs/resources/PathsPanel.png?raw=true)
 
-<br> <br> 
+<br>
 
 
-Be sure to check the related areas of the Wiki for more information:  [Kickstart ROMs (BIOS)](https://github.com/midwan/amiberry/wiki/Kickstart-ROMs-(BIOS)) and the general [WHDLoad Auto Booter](https://github.com/midwan/amiberry/wiki/WHDLoad-Auto-booting) page.
+Be sure to check the related areas of the Wiki for more information: [Kickstart ROMs (BIOS)](https://github.com/midwan/amiberry/wiki/Kickstart-ROMs-(BIOS)) and the general [WHDLoad Auto Booter](https://github.com/midwan/amiberry/wiki/WHDLoad-Auto-booting) page.
