@@ -58,7 +58,7 @@ _An example of successfully symlinked files, shown from command line._
 
 It is strongly advised that you include all of the following Kickstart files in your BIOS or Kickstarts folder. 
 
-	- Kickstart v1.2 rev 33.180 (A5000
+	- Kickstart v1.2 rev 33.180 (A500)
 	- Kickstart 1.3 34.005 (A500)  *
 	- Kickstart 2.05 rev 37.300 (A600)
 	- Kickstart 3.1 rev 40.63 (A500)
