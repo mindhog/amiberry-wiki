@@ -17,9 +17,7 @@ You can use your usual method to transfer files for this, with the BIOS folder b
 
 The method for tranferring BIOS files is the same as transferring game ROMs for other systems, with the exception of using the BIOS folders. Please refer to [https://github.com/RetroPie/RetroPie-Setup/wiki/Transferring-Roms](the RetroPie guides here.)
 
-**Be aware tha A600 or A4000 or other Kickstart 3.1 Roms will not work!**
-
-
+**Be aware that A4000 or other Kickstart 3.1 Roms are not the same, and will not work for emulating A600 and A1200 models!**
 
 <Br><Br>
 
