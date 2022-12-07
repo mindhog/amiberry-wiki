@@ -1,6 +1,6 @@
-The WHDLoad AutoBooter is designed to allow games/demos installed via the [WHDLoad System](https://www.whdload.de) to be loaded by Amiberry in a single-file format (e.g. a ZIP or .LHA archive). The file should be specified from command line with the option `-autoload=<file>`
+The WHDLoad AutoBooter is designed to allow games/demos installed via the [WHDLoad System](https://www.whdload.de) to be loaded by Amiberry in a single-file format (e.g. a ZIP or .LHA archive). The file should be specified from command line with the option `--autoload=<file>`
 
-Note: Although Amiberry permits the parsing of .ZIP files into the command line, **RetroPie does not currently handle WHDLoad files in this format**, and we advise the use of .LHA format files only. Currently available resources for WHDLoad games are provided as LHA, and .ZIP is included for legacy compatibility only.
+Note: Although Amiberry permits the parsing of .ZIP files into the command line, **RetroPie does not currently handle WHDLoad files in this format**, and we advise the use of .LHA format files only. Currently available resources for WHDLoad games are provided as LHA, and .ZIP is included for legacy compatibility only. That being said, Amiberry will happily load WHDLoad packed games using the `.zip` file type, if you use `--autoload=<file>`.
 
 <br>
 
@@ -9,7 +9,7 @@ Note: Although Amiberry permits the parsing of .ZIP files into the command line,
 The following archive should exist adjacent to the Amiberry binary file: 
 (These folders/files are provided with Amiberry) 
 
-- `whdboot/boot-data.zip`  must contain the [Amiga WHDLoad Booter](https://en.wikipedia.org/wiki/WHDLoad) program.
+- `whdboot/boot-data.zip` must contain the [Amiga WHDLoad Booter](https://en.wikipedia.org/wiki/WHDLoad) program.
 
 However, an unpacked `whdboot/boot-data` folder may also be used.
  
@@ -24,17 +24,17 @@ The following directories must exist:
 
 ### How it Works:
 
-The booter will automatically mount the HD booter and the game data to the emulated system for easy loading. It will also attempt to select appropriate settings for the game, based on the information available.
+Amiberry will automatically mount the HD booter and the game data to the emulated system for easy loading. It will also attempt to select appropriate settings for the game, based on the information available.
 
-The WHDLoad booter uses an A1200 Kickstart 3.1 rom and will search for availability of this rom in the kickstarts path already selected on previous ROM scanning. **This is essential for the booter to work.**
+The WHDLoad booter will use an A600HD (Kickstart 2.05) config for OCS/ECS titles, and an A1200 (Kickstart 3.x) config for AGA titles. **These kickstarts are therefore essential for the booter to work.**
 
-Where a game requires a slower CPU (e.g. 68000) the A600HD Kickstart 2.05 rom will be searched for and used if available, otherwise the system will revert to a 68020 ECS setup.
+Some games might override these default options, if they require to do so for compatibility reasons. E.g. a non-AGA game might run better under an A1200 config, so Amiberry will consult with the "best-known" settings from the XML when choosing the settings to apply.
 
-<br><br>
+<br>
 
 ### A note on WHDLoad Kickstart files (Maximising Booter Compatibility)
 
-Some WHDLoad games require Kickstart files to be made available in `Devs:Kickstarts\`. These files should either be manually copied `save-data/Kickstarts`, or otherwise Amiberry will attempt to make 'symlinks'to these files if they are already available in the Kickstart paths location. 
+Some WHDLoad games require Kickstart files to be made available in `Devs:Kickstarts`. These files should either be manually copied `save-data/Kickstarts`, or otherwise Amiberry will attempt to make 'symlinks'to these files if they are already available in the Kickstart paths location. 
 
 For maximum compatibility it is recommended to have the following files, located in the position pointed to by the 'kickstart path' value, which can be set via the Paths panel.
 
@@ -46,7 +46,7 @@ Should you wish to create actual copies of these in `Devs/Kickstarts`, the renam
 
 The full list of compatibile / symlinked Kickstart files is detailed in the [Kickstart ROMS (BIOS)](https://github.com/midwan/amiberry/wiki/Kickstart-ROMs-(BIOS)) section of this Wiki.
 
-<br><br>
+<br>
 
 ## Game Specific Settings (Improving Game Compatibility)
 
@@ -54,7 +54,7 @@ The preferences from an individual game can be loaded in one of two ways;
 - From the `whdload_db.xml` file
 - When loading a game, if an equivalent .uae config  file for the game is found in the `whdboot/` Path, this (and only this) will be used for the game's individual preferences. This allows the user to create bespoke configurations for individual games, which will not be erased when updating the XML/Database files.
 
-<br><br>
+<br>
 
 ### Host Specific Settings (The User's Specific Requirements)
 
@@ -89,7 +89,6 @@ default_mouse2=joy0
 ```
 
 This would configure the emulator to use joystick 1 and joystick 2 when PRIMARY CONTROL = JOYSTICK in `whdload_db.xml` and to use the connected mouse mouse and joystick emulation by the keyboard when PRIMARY CONTROL = MOUSE (note that for anything requiring direct use of the keyboard as a keyboard, no mapping is necessary - the keyboard is treated as a fully integrated part of the [Amiga](https://https://en.wikipedia.org/wiki/Amiga), even if it may be connected as a peripheral in real-life applications)
-
 
 #### Setting Additional WHDLoad Options/Custom Settings
 
