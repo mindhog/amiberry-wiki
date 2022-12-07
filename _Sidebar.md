@@ -9,7 +9,6 @@
 
 ### Loading Amiga Programs
 - [WHDLoad auto-booting](https://github.com/midwan/amiberry/wiki/WHDLoad-Auto-booting)
-- [WHDBooter with RetroPie](https://github.com/midwan/amiberry/wiki/Using-Amiberry-with-RetroPie---Installation-and-Setup)
 - [WHDBooter F.A.Q.](https://github.com/midwan/amiberry/wiki/WHDLoad-Booter-(WHDBooter)-F.A.Q.)
 
 ### Inputs & Controls
