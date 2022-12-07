@@ -9,8 +9,6 @@
 - [Supported Platforms](https://github.com/midwan/amiberry/wiki/Available-Platforms)
 
 ### Loading Amiga Programs
-- [Loading from Disks (ADF)](https://github.com/midwan/amiberry/wiki/Dummy)
-- [Using Hard Drives (HDF and Folders)](https://github.com/midwan/amiberry/wiki/Dummy)
 - [WHDLoad auto-booting](https://github.com/midwan/amiberry/wiki/WHDLoad-Auto-booting)
 - [WHDBooter with RetroPie](https://github.com/midwan/amiberry/wiki/Using-Amiberry-with-RetroPie---Installation-and-Setup)
 - [WHDBooter F.A.Q.](https://github.com/midwan/amiberry/wiki/WHDLoad-Booter-(WHDBooter)-F.A.Q.)
