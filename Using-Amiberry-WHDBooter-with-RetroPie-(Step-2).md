@@ -15,7 +15,7 @@ Firstly you must obtain and install a copy of the **Amiga Kickstart Rom 3.1 (A12
 
 You can use your usual method to transfer files for this, with the BIOS folder being available via FTP/SMB etc.
 
-The method for tranferring BIOS files is the same as transferring game ROMs for other systems, with the exception of using the BIOS folders. Please refer to [https://github.com/RetroPie/RetroPie-Setup/wiki/Transferring-Roms](the RetroPie guides here.)
+The method for tranferring BIOS files is the same as transferring game ROMs for other systems, with the exception of using the BIOS folders. Please refer to [the RetroPie guides here](https://github.com/RetroPie/RetroPie-Setup/wiki/Transferring-Roms).
 
 **Be aware that A4000 or other Kickstart 3.1 Roms are not the same, and will not work for emulating A600 and A1200 models!**
 
