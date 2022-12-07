@@ -1,3 +1,5 @@
+# Newer versions have the changelog posted along their releases, this page is now only useful for historical reasons.
+
 # 4.0 (2020-04-01)
 * Check the history here: https://github.com/midwan/amiberry/releases/tag/v4.0
 
