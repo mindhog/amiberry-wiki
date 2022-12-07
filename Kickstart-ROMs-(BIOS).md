@@ -1,6 +1,6 @@
 It is essential that you obtain Kickstart ROM files (BIOS files) for running Amiberry. These are avaiable for purchase from the current Amiga rights holders, or you can extract an image of the Kickstart ROM for your existing machine.
 
-At a minimum, you should look to obtain the Kickstart 1.3 rom file in order to run Amiberry (for A500 emulation). **However, the A1200 3.1 Kickstart ROM is essential for running the WHDLoad Auto-Booter. To achieve maximum compatibility please obtain the  A600HD 2.05 ROM as well (eg. Barbarian from Palace won't run without it).**
+At a minimum, you should look to obtain the Kickstart 1.3 rom file in order to run Amiberry (for A500 emulation). **However, the A600HD 2.05 ROM and A1200 3.1 Kickstart ROM are essential for running the WHDLoad Auto-Booter.**
 
 Some known valid Kickstart ROMs are detailed below, and your files can be verified with an Online CRC32 Checker. It's recommended to ensure all files below are part of the setup for maximum compatibility and overall smooth user experience.
 
@@ -41,4 +41,4 @@ For maximum compatibilty, the following files are searched for:
 	</font></tbody>
 </table>
 
-For full information about the WHDLoad Booter, please refer to the relvant page: [WHDLoad AutoBooting](https://github.com/midwan/amiberry/wiki/WHDLoad-Auto-booting)
+For full information about the WHDLoad Booter, please refer to the relevant page: [WHDLoad AutoBooting](https://github.com/midwan/amiberry/wiki/WHDLoad-Auto-booting)
