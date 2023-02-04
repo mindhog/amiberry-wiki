@@ -8,7 +8,7 @@ Both targets require the same dependencies, so the process for compiling either 
 - Install the Command Line tools from within Xcode.
 - Install Homebrew(check here for instructions: https://docs.brew.sh/Installation)
 
-After that, open a new Console and you can use Homebrew to install all the required libraries (with `brew install <library>`):
+After that, open a new Terminal and use Homebrew to install all the required libraries (with `brew install <library>`):
 
 - `sdl2` (should automatically include `flac` and `mpg123 as dependencies)
 - `sdl2_ttf`
