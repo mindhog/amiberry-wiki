@@ -8,15 +8,9 @@ Both targets require the same dependencies, so the process for compiling either 
 - Install the Command Line tools from within Xcode.
 - Install Homebrew(check here for instructions: https://docs.brew.sh/Installation)
 
-After that, open a new Terminal and use Homebrew to install all the required libraries (with `brew install <library>`):
+After that, open a new Terminal and use Homebrew to install all the required libraries: 
 
-- `sdl2` (should automatically include `mpg123` as a dependency - if not, add it to the list as well)
-- `sdl2_ttf`
-- `sdl2_image`
-- `flac`
-- `libmpeg2`
-- `dylibbundler`
-- `wget`
+`brew install sdl2 mpg123 sdl2_ttf sdl2_image flac libmpeg2 dylibbundler wget`
 
 Then you can compile Amiberry as usual, by specifying the PLATFORM option you want (either `osx-x86` or `osx-m1`).
 The process will generate an application bundle at the end of it, which can be copied into Applications.
