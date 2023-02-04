@@ -10,9 +10,10 @@ Both targets require the same dependencies, so the process for compiling either 
 
 After that, open a new Terminal and use Homebrew to install all the required libraries (with `brew install <library>`):
 
-- `sdl2` (should automatically include `flac` and `mpg123` as dependencies)
+- `sdl2` (should automatically include `mpg123` as a dependency - if not, add it to the list as well)
 - `sdl2_ttf`
 - `sdl2_image`
+- `flac`
 - `libmpeg2`
 - `dylibbundler`
 - `wget`
