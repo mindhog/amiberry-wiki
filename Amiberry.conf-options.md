@@ -2,10 +2,10 @@
 Amiberry includes a generic config file named `amiberry.conf`, which controls several default options that apply before/without loading a specific `.uae` config.
 
 ## Location
-The `amiberry.conf` file is distributed with the release packages of Amiberry, but it's also recreated by Amiberry itself when you use the "Scan for ROMs" function. It's located in the `<amiberry>/conf/` directory, where `<amiberry>` is where you have the binary located.
+The `amiberry.conf` file is distributed with the release packages of Amiberry, but it's also recreated by Amiberry itself when you use the "Scan for ROMs" function or when it Quits. It's located in the `<amiberry>/conf/` directory, where `<amiberry>` is where you have the binary located.
 
 ## Options
-Below is a description of what options are available and what their purpose is:
+Below is a description of what options are available, what values they accept and what their purpose is:
 
 ***
 
@@ -554,4 +554,78 @@ This setting controls the default Sound Card Amiberry will use. The value needs 
 **Default value:** `0`
 
 **Example:** `default_soundcard=1`
+
+***
+
+### **`default_vkbd_enabled`**
+
+This setting controls if the Virtual Keyboard functionality will be enabled by default or not. The virtual keyboard needs to be enabled and also mapped to a hotkey (using Custom Controls), in order to work. Use this option if you want it always enabled by default. Please note that you still need to map the hotkey to toggle it, separately.
+
+**Possible values:** `yes/no`
+
+**Default value:** `no`
+
+**Example:** `default_vkbd_enabled=yes`
+
+***
+
+### **`default_vkbd_hires`**
+
+This setting controls the default version of the virtual keyboard, if it's enabled (see also option above). There are currently two versions: a normal one, and a "high-resolution" one, which is larger and might be easier to see. Enabling this option will use the "HiRes"/larger version of the virtual keyboard, when it's shown on-screen.
+
+**Possible values:** `yes/no`
+
+**Default value:** `no`
+
+**Example:** `default_vkbd_hires=yes`
+
+***
+
+### **`default_vkbd_exit`**
+
+This setting controls if the virtual keyboard should support Quitting Amiberry as well, by default. There's an extra button on the virtual keyboard that performs this task, if this setting is enabled. This allows you to Quit the emulator using your controller, after opening up the virtual keyboard.
+
+**Possible values:** `yes/no`
+
+**Default value:** `no`
+
+**Example:** `default_vkbd_exit=yes`
+
+***
+
+### **`default_vkbd_language`**
+
+This setting controls the default language layout for the virtual keyboard. Currently there are four language options available: US, UK, FR and DE. If no setting is provided, it will default to the `US` keyboard layout.
+
+**Possible values:** `US`, `UK`, `FR` or `DE`
+
+**Default value:** nothing (defaults to `US` internally)
+
+**Example:** `default_vkbd_language=DE`
+
+***
+
+### **`default_vkbd_style`**
+
+This setting controls the default theme/style of the virtual keyboard, when shown. Currently there are four styles available: Original, Warm, Cool and Dark.
+
+**Possible values:** `Original`, `Warm`, `Cool`, `Dark`
+
+**Default value:** nothing (defaults to `Original` internally)
+
+**Example:** `default_vkbd_style=Warm`
+
+***
+
+### **`default_vkbd_transparency`**
+
+This setting controls the default transparency amount the virtual keyboard will have, when shown on-screen. The range of values is from 0 (no transparency, i.e. solid) to 100 % (full transparency, you won't be able to see the keyboard!). The default value if not specified here is zero (solid).
+
+
+**Possible values:** `0...100`
+
+**Default value:** `0`
+
+**Example:** `default_vkbd_transparency=50` (will set it at 50% transparency)
+
 
