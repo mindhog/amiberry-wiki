@@ -390,6 +390,18 @@ You can use this option to control if the RetroArch Reset feature should be Enab
 
 ***
 
+### **`default_retroarch_vkbd`**
+
+You can use this option to control if the Virtual Keyboard mapping should come from the RetroArch config (if available) by default. Please note that if you want to use RetroArch mapping for virtual keyboard, you should clear out the `default_vkbd_toggle` option to ensure there are no conflicts.
+
+**Possible values:** yes/no
+
+**Default value:** `no`
+
+**Example:** `default_retroarch_vkbd=yes`
+
+***
+
 ### **`default_controller1`**
 
 This setting is used by the WHDLoad booter function, to control the default first controller for WHDLoad games, that use a **Joystick** as Primary Control. The available options are: `mouse` (for the default mouse), `joy0` (first connected game controller), `joy1` (second connected game controller), etc.
