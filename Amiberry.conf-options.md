@@ -559,7 +559,7 @@ This setting controls the default Sound Card Amiberry will use. The value needs 
 
 ### **`default_vkbd_enabled`**
 
-This setting controls if the Virtual Keyboard functionality will be enabled by default or not. The virtual keyboard needs to be enabled and also mapped to a hotkey (using Custom Controls), in order to work. Use this option if you want it always enabled by default. Please note that you still need to map the hotkey to toggle it, separately.
+This setting controls if the Virtual Keyboard functionality will be enabled by default or not. The virtual keyboard needs to be enabled and also mapped to a controller button (either by using Custom Controls, or separately in the relevant option), in order to work. Use this option if you want it always enabled by default. Please note that you still need to map the button to toggle it, separately.
 
 **Possible values:** `yes/no`
 
