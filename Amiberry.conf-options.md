@@ -621,11 +621,21 @@ This setting controls the default theme/style of the virtual keyboard, when show
 
 This setting controls the default transparency amount the virtual keyboard will have, when shown on-screen. The range of values is from 0 (no transparency, i.e. solid) to 100 % (full transparency, you won't be able to see the keyboard!). The default value if not specified here is zero (solid).
 
-
 **Possible values:** `0...100`
 
 **Default value:** `0`
 
 **Example:** `default_vkbd_transparency=50` (will set it at 50% transparency)
 
+***
+
+### **`default_vkbd_toggle`**
+
+This setting allows you to configure a default controller button for toggling the virtual keyboard on/off. The values used are the same as with the custom events, and come from SDL2's controller button strings. The default value is the `guide` button in XBox/PS style controllers (Xbox/PS4 button in the middle).
+
+**Possible values:** text representation of controller button
+
+**Default value:** `guide`
+
+**Example:** `default_vkbd_toggle=leftstick` (set the Left Stick button)
 
