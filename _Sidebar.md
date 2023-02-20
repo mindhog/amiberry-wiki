@@ -12,7 +12,7 @@
 - [WHDBooter F.A.Q.](https://github.com/midwan/amiberry/wiki/WHDLoad-Booter-(WHDBooter)-F.A.Q.)
 
 ### Amiberry GUI
-- [About]()
+- [About](https://github.com/BlitterStudio/amiberry/wiki/GUI:-About)
 - [Paths]()
 - [Quickstart]()
 - [Configurations]()
