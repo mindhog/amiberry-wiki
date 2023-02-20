@@ -13,7 +13,7 @@
 
 ### Amiberry GUI
 - [About](https://github.com/BlitterStudio/amiberry/wiki/GUI:-About)
-- [Paths]()
+- [Paths](https://github.com/BlitterStudio/amiberry/wiki/GUI:-Paths)
 - [Quickstart]()
 - [Configurations]()
 - [CPU and FPU]()
