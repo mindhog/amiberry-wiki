@@ -16,7 +16,7 @@
 - [Paths](https://github.com/BlitterStudio/amiberry/wiki/GUI:-Paths)
 - [Quickstart](https://github.com/BlitterStudio/amiberry/wiki/GUI:-Quickstart)
 - [Configurations](https://github.com/BlitterStudio/amiberry/wiki/GUI:-Configurations)
-- [CPU and FPU]()
+- [CPU and FPU](https://github.com/BlitterStudio/amiberry/wiki/GUI:-CPU)
 - [Chipset]()
 - [ROM]()
 - [RAM]()
