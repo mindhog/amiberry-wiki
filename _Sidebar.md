@@ -20,7 +20,7 @@
 - [Chipset](https://github.com/BlitterStudio/amiberry/wiki/GUI:-Chipset)
 - [ROM](https://github.com/BlitterStudio/amiberry/wiki/GUI:-ROM)
 - [RAM](https://github.com/BlitterStudio/amiberry/wiki/GUI:-RAM)
-- [Floppy Drives]()
+- [Floppy Drives](https://github.com/BlitterStudio/amiberry/wiki/GUI:-Floppy)
 - [Hard drives/CD]()
 - [Expansions]()
 - [RTG board]()
