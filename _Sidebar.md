@@ -25,7 +25,7 @@
 - [Expansions](https://github.com/BlitterStudio/amiberry/wiki/GUI:-Expansions)
 - [RTG board](https://github.com/BlitterStudio/amiberry/wiki/GUI:-RTG)
 - [Hardware info](https://github.com/BlitterStudio/amiberry/wiki/GUI:-HardwareInfo)
-- [Display]()
+- [Display](https://github.com/BlitterStudio/amiberry/wiki/GUI:-HardwareInfo)
 - [Sound]()
 - [Input]()
 - [IO Ports]()
