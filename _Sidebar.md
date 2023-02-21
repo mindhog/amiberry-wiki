@@ -23,7 +23,7 @@
 - [Floppy Drives](https://github.com/BlitterStudio/amiberry/wiki/GUI:-Floppy)
 - [Hard drives/CD](https://github.com/BlitterStudio/amiberry/wiki/GUI:-HDD)
 - [Expansions](https://github.com/BlitterStudio/amiberry/wiki/GUI:-Expansions)
-- [RTG board]()
+- [RTG board](https://github.com/BlitterStudio/amiberry/wiki/GUI:-RTG)
 - [Hardware info]()
 - [Display]()
 - [Sound]()
