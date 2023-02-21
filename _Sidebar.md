@@ -30,7 +30,7 @@
 - [Input](https://github.com/BlitterStudio/amiberry/wiki/GUI:-Input)
 - [IO Ports](https://github.com/BlitterStudio/amiberry/wiki/GUI:-IOPorts)
 - [Custom controls](https://github.com/BlitterStudio/amiberry/wiki/GUI:-Custom)
-- [Disk swapper]()
+- [Disk swapper](https://github.com/BlitterStudio/amiberry/wiki/GUI:-DiskSwapper)
 - [Miscellaneous]()
 - [Priority]()
 - [Savestates]()
