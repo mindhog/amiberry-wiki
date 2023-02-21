@@ -32,7 +32,7 @@
 - [Custom controls](https://github.com/BlitterStudio/amiberry/wiki/GUI:-Custom)
 - [Disk swapper](https://github.com/BlitterStudio/amiberry/wiki/GUI:-DiskSwapper)
 - [Miscellaneous](https://github.com/BlitterStudio/amiberry/wiki/GUI:-Misc)
-- [Priority]()
+- [Priority](https://github.com/BlitterStudio/amiberry/wiki/GUI:-Priority)
 - [Savestates]()
 - [Virtual Keyboard]()
 
