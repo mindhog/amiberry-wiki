@@ -33,7 +33,7 @@
 - [Disk swapper](https://github.com/BlitterStudio/amiberry/wiki/GUI:-DiskSwapper)
 - [Miscellaneous](https://github.com/BlitterStudio/amiberry/wiki/GUI:-Misc)
 - [Priority](https://github.com/BlitterStudio/amiberry/wiki/GUI:-Priority)
-- [Savestates]()
+- [Savestates](https://github.com/BlitterStudio/amiberry/wiki/GUI:-Savestates)
 - [Virtual Keyboard]()
 
 ### Inputs & Controls
