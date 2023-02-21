@@ -29,7 +29,7 @@
 - [Sound](https://github.com/BlitterStudio/amiberry/wiki/GUI:-Sound)
 - [Input](https://github.com/BlitterStudio/amiberry/wiki/GUI:-Input)
 - [IO Ports](https://github.com/BlitterStudio/amiberry/wiki/GUI:-IOPorts)
-- [Custom controls]()
+- [Custom controls](https://github.com/BlitterStudio/amiberry/wiki/GUI:-Custom)
 - [Disk swapper]()
 - [Miscellaneous]()
 - [Priority]()
