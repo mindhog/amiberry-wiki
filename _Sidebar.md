@@ -21,7 +21,7 @@
 - [ROM](https://github.com/BlitterStudio/amiberry/wiki/GUI:-ROM)
 - [RAM](https://github.com/BlitterStudio/amiberry/wiki/GUI:-RAM)
 - [Floppy Drives](https://github.com/BlitterStudio/amiberry/wiki/GUI:-Floppy)
-- [Hard drives/CD]()
+- [Hard drives/CD](https://github.com/BlitterStudio/amiberry/wiki/GUI:-HDD)
 - [Expansions]()
 - [RTG board]()
 - [Hardware info]()
