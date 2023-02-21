@@ -19,7 +19,7 @@
 - [CPU and FPU](https://github.com/BlitterStudio/amiberry/wiki/GUI:-CPU)
 - [Chipset](https://github.com/BlitterStudio/amiberry/wiki/GUI:-Chipset)
 - [ROM](https://github.com/BlitterStudio/amiberry/wiki/GUI:-ROM)
-- [RAM]()
+- [RAM](https://github.com/BlitterStudio/amiberry/wiki/GUI:-RAM)
 - [Floppy Drives]()
 - [Hard drives/CD]()
 - [Expansions]()
