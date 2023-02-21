@@ -4,8 +4,8 @@ The Configurations panel of Amiberry, allows you to see all previously saved con
 
 A Configuration file (`.uae`) contains all the emulator settings available in it. Loading such a file, will apply those settings to Amiberry immediately. Accordingly, you can Save your current settings in a file, for future use.
 
-- Load: Allows you to load the currently selected file from the list.
-- Save: Saves the current configuration with the config name and description currently populated in the fields above. In other words, if you want to save a configuration, ensure you have filled in the name and description first, _then_ click this button.
-- Delete: as you'd expect, this will delete the currently selected configuration file from the disk (and the list).
+- **Load**: Allows you to load the currently selected file from the list.
+- **Save**: Saves the current configuration with the config name and description currently populated in the fields above. In other words, if you want to save a configuration, ensure you have filled in the name and description first, _then_ click this button.
+- **Delete**: as you'd expect, this will delete the currently selected configuration file from the disk (and the list).
 
 Please note that if you have already started the emulation, then loading a configuration file will disable the `Start` button automatically. You can perform a `Reset` in that case, instead.
