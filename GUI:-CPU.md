@@ -7,10 +7,10 @@ Please note that these options are modified automatically from the Quickstart pa
 - CPU: You can select the CPU model here. For example, the Amiga 500 used an 68000 CPU with 24-bit addressing running at 7 MHz, and no FPU.
 - 24-bit addressing: depending on the CPU model, this can be enabled to increase the emulation accuracy. If you choose `More compatible`, it will be automatically enabled when relevant and you won't be able to change it.
 - More compatible: enable more accurate but slower emulation of the CPU. Sometimes this is useful for certain games/demos that will show glitches otherwise. By default, the most common A500 configuration has these options enabled, to maximize compatibility.
-- JIT: Enable the Just In Time compiler for the CPU. This option is only available if you are emulating an 68020 or higher, and will increase the performance dramatically. However, it's only really recommended for system-friendly apps, not games or demos (though some might work just fine with it, or even benefit from it).
+- JIT: Enable the Just In Time compiler for the CPU. This option is only available if you are emulating an 68020 or higher, and will increase the performance dramatically. However, it's only really recommended for system-friendly apps, not games or demos (though some might work just fine with it, or even benefit from it). **Note**: JIT is currently only enabled for ARM-based devices.
 
 - FPU: Here you can select the FPU model you wish to emulate, if any. On 68040 CPUs the FPU was Internal. For other models, you can choose between 68881 or 68882.
-- FPU JIT: Here you can enable the Just In Time compiler for FPU operations as well, providing a significant boost in performance. Again, compatibility is not guaranteed with this.
+- FPU JIT: Here you can enable the Just In Time compiler for FPU operations as well, providing a significant boost in performance. Again, compatibility is not guaranteed with this. **Note**: JIT FPU is currently only enabled for ARM-based devices.
 
 - CPU Speed: These are options for the approximate speed of the emulated CPU. Use `7 MHz` for A500 speed, `14 MHz` for A1200, or higher depending on your needs. Please note that `Fastest` will mean "give all available cycles to the CPU", which could cause slowdowns in some cases, if there are not resources available for the custom chip emulation. In other words, not recommended to use when running games/demos, in most cases.
 
