@@ -28,7 +28,7 @@
 - [Display](https://github.com/BlitterStudio/amiberry/wiki/GUI:-Display)
 - [Sound](https://github.com/BlitterStudio/amiberry/wiki/GUI:-Sound)
 - [Input](https://github.com/BlitterStudio/amiberry/wiki/GUI:-Input)
-- [IO Ports]()
+- [IO Ports](https://github.com/BlitterStudio/amiberry/wiki/GUI:-IOPorts)
 - [Custom controls]()
 - [Disk swapper]()
 - [Miscellaneous]()
