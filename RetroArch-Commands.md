@@ -1,4 +1,4 @@
-If you have enabled RetroArch controller mapping, via the [Setting up Input Controllers](https://github.com/midwan/amiberry/wiki/Setting-up-Input-Controllers) then 
+If you have enabled RetroArch controller mapping, via the [Setting up Input Controllers](https://github.com/BlitterStudio/amiberry/wiki/Setting-up-Input-Controllers) then 
 
 
 ## Setting a HotKey
@@ -20,7 +20,7 @@ input_exit_emulator_btn = "3"
 
 It is common-place, although not mandatory, that the HotKey button is in the 'Select' button position on common controller layouts (Playstation, Nintendo etc), and often combined with 'Start' button to quit the emulator. (Creating the common START+SELECT quit option)
 
-Additional functions can be mapped to unused or disables HotKey combinations, and can be set by the using the [Customised Controls](https://github.com/midwan/amiberry/wiki/Customised-Controls) panel.
+Additional functions can be mapped to unused or disables HotKey combinations, and can be set by the using the [Customised Controls](https://github.com/BlitterStudio/amiberry/wiki/GUI:-Custom) panel.
 
 ## Available HotKey Functions
 
