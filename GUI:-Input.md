@@ -41,4 +41,7 @@ When you enable this option, you can also choose the mouse cursors to be visible
 ### Magic Mouse untrap
 This option will enable automatic detection of the position of the mouse pointer, and it will try to release the mouse if it goes outside the bounds of the Amiberry window, and capture it again when it enters it. It's mostly useful in situations where Amiberry is running in Windowed mode, and you want to swap from Amiberry to Linux and back easily.
 
+### Remap
 ![PanelInput-Remap](https://user-images.githubusercontent.com/3877365/220441873-21f52168-2e4b-4372-bea7-e8da15b5b9c5.png)
+
+You can also choose to create a custom mapping for your controller here, by using this button. This will open a new window, with a guide to go through all the available buttons on your controller. Once you're finished, a new mapping will be saved to disk for this controller and will be used automatically from now on. Custom user mappings are added to the `controllers/gamecontrollerdb_user.txt` file.
