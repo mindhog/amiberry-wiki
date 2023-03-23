@@ -23,9 +23,9 @@ This guide is provided as a step-by-step guide to using the Amiberry WHDLoad Boo
 
 ###  The Guide...
 
-* [Step 0: Installing  of Retropie](https://github.com/midwan/amiberry/wiki/Using-Amiberry-WHDBooter-with-RetroPie---Installation-and-Setup)
-* [Step 1: Installing Amiberry](https://github.com/midwan/amiberry/wiki/Using-Amiberry-WHDBooter-with-RetroPie-(Step-1))
-* [Step 2: Install Kickstart Roms (aka Amiga BIOS files) files ](https://github.com/midwan/amiberry/wiki/Using-Amiberry-WHDBooter-with-RetroPie-(Step-2))
-* [Step 3: Install game data files](https://github.com/midwan/amiberry/wiki/Using-Amiberry-WHDBooter-with-RetroPie-(Step-3))
-* [Step 4: Tips and Trick on Running](https://github.com/midwan/amiberry/wiki/Using-Amiberry-WHDBooter-with-RetroPie-(Step-4))
-* [Step 5: Feedback and Improvements](https://github.com/midwan/amiberry/wiki/Using-Amiberry-WHDBooter-with-RetroPie-(Step-5))
+* [Step 0: Installing  of Retropie](https://github.com/BlitterStudio/amiberry/wiki/Using-Amiberry-WHDBooter-with-RetroPie---Installation-and-Setup)
+* [Step 1: Installing Amiberry](https://github.com/BlitterStudio/amiberry/wiki/Using-Amiberry-WHDBooter-with-RetroPie-(Step-1))
+* [Step 2: Install Kickstart Roms (aka Amiga BIOS files) files ](https://github.com/BlitterStudio/amiberry/wiki/Using-Amiberry-WHDBooter-with-RetroPie-(Step-2))
+* [Step 3: Install game data files](https://github.com/BlitterStudio/amiberry/wiki/Using-Amiberry-WHDBooter-with-RetroPie-(Step-3))
+* [Step 4: Tips and Trick on Running](https://github.com/BlitterStudio/amiberry/wiki/Using-Amiberry-WHDBooter-with-RetroPie-(Step-4))
+* [Step 5: Feedback and Improvements](https://github.com/BlitterStudio/amiberry/wiki/Using-Amiberry-WHDBooter-with-RetroPie-(Step-5))
