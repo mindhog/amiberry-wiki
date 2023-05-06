@@ -118,7 +118,7 @@ Note: Scanlines requires that Line Doubling is also enabled, which will cause a 
 ## **Q: When I use Amiberry in KMS the mouse doesn't work. Why? (Raspberry PI OS)**
 **A:** There are several issues with the version of SDL2 shipped with Debian Bullseye / Raspberry Pi OS. You have install your own.
 
-## **Q: How do I use Amiberry in KMSDRM (console) or Why is KMSDRM so slow? **
+## **Q: How do I use Amiberry in KMSDRM (console) or Why is KMSDRM so slow?**
 **A:** The SDL that is distributed in Debian Buster (2.0.9) doesn't support KMSDRM, and the one in Bullseye (2.0.14) have some bugs that has been fixed in the latest upstream version of SDL(2.0.18 and later), so in order to fix that you have to install that manually. How to do that is out of scope for this FAQ. If you run Manjaro or Arch Linux KMSDRM is supported out of the box, no need for additional hacks. 
 
 ## **Q: Which KMS driver should I use?**
