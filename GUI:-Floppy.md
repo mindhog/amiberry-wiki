@@ -1,4 +1,4 @@
-![PanelFloppy](https://user-images.githubusercontent.com/3877365/220437604-2523411f-a6bf-43fe-9aac-8aa6a411aee5.png)
+![PanelFloppy](https://github.com/BlitterStudio/amiberry/assets/3877365/ca515bb2-54bf-4fcc-b523-c343f429aa75)
 
 Amiberry supports up to 4 emulated floppy drives. There is also support for physical floppy drives connected over USB, with a few different drivers (currently: Drawbridge aka Arduino Reader/Writer, GreaseWeazle and SuperCard Pro).
 
