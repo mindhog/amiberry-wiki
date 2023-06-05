@@ -46,7 +46,7 @@ From left to right, the various LEDs indicate the following:
 ### Assigning keys/buttons
 You can also assign some common keys or buttons here:
 - **Open GUI**: The key to open the main Amiberry GUI. By default, this is `F12`.
-- **Quick Key**: A key to quit Amiberry immediately. None is set by default
+- **Quit Key**: A key to quit Amiberry immediately. None is set by default
 - **Action Replay**: A key to open the Action Replay/HRTmon. The default one is the `Pause` key.
 - **FullScreen**: A key to toggle Full-screen/Fullwindow and Windowed mode. None is set by default
 - **Minimize**: A key to minimize Amiberry. None is set by default
