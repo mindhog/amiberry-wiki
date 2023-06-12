@@ -1,6 +1,6 @@
 ![PanelMisc](https://user-images.githubusercontent.com/3877365/220442009-b50b81e0-8a23-4ebc-a057-7bbd6410c3f2.png)
 
-In this panel, you can control various emulator options that didn't fit in any of the previous panels.
+In this panel, you can control various emulator options that didn't fit in any of the previous panels. Changes made here can be saved to a `.uae` config file and override any defaults that may exist in the `amiberry.conf` file.
 
 - **Untrap = middle button**: This option enables the use of the mouse middle button to release control of the mouse pointer, in Amiberry. If you enable this, the middle mouse button cannot be used under AmigaOS, however. It will always release the mouse.
 - **Show GUI on startup**: This option controls if the GUI should be shown on startup, when a configuration is loaded. If you want to start emulating immediately when loading a config file, you can disable this option. This is useful if you launch Amiberry from the command line, passing a parameter of a config file to load.
