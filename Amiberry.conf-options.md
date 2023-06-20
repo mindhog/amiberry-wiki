@@ -197,7 +197,7 @@ You can use this option to enable Smart Horizontal Centering by default.
 
 **Possible values:** yes/no
 
-**Default value:** `yes`
+**Default value:** `no`
 
 **Example:** `default_horizontal_centering=yes`
 
