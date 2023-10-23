@@ -116,10 +116,10 @@ Note: Scanlines requires that Line Doubling is also enabled, which will cause a 
 **A:** KMSDRM makes it possible to run Amiberry in console, without running X11 or wayland. It squeezes a little bit of extra performance. That said, the performance gain from running in KMSDRM is neglectable for most use cases. You'll probably wont see the difference unless you're running benchmark or do rendering on the emulated Amiga. 
 
 ## **Q: When I use Amiberry in KMS the mouse doesn't work. Why? (Raspberry PI OS)**
-**A:** There are several issues with the version of SDL2 shipped with Debian Bullseye / Raspberry Pi OS. You have install your own.
+**A:** There are several issues with the version of SDL2 shipped with Debian Bullseye / Raspberry Pi OS. You have install your own, unless you upgrade to the latest Raspberry Pi OS (Bookworm). Th
 
 ## **Q: How do I use Amiberry in KMSDRM (console) or Why is KMSDRM so slow?**
-**A:** The SDL that is distributed in Debian Buster (2.0.9) doesn't support KMSDRM, and the one in Bullseye (2.0.14) have some bugs that has been fixed in the latest upstream version of SDL(2.0.18 and later), so in order to fix that you have to install that manually. How to do that is out of scope for this FAQ. If you run Manjaro or Arch Linux KMSDRM is supported out of the box, no need for additional hacks. 
+**A:** The SDL that is distributed in Debian Buster (2.0.9) doesn't support KMSDRM, and the one in Bullseye (2.0.14) have some bugs that has been fixed in the latest upstream version of SDL(2.0.18 and later), so in order to fix that you have to install that manually. How to do that is out of scope for this FAQ. If you run Manjaro or Arch Linux KMSDRM is supported out of the box, no need for additional hacks. The latest Raspberry Pi OS (Bookworm) also works. 
 
 ## **Q: Which KMS driver should I use?**
 **A:** Amiberry works with all versions, but keep in mind the following when making your decision:
