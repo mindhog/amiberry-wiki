@@ -113,22 +113,23 @@ Note: Scanlines requires that Line Doubling is also enabled, which will cause a 
 **A:** The binary is not broken, but Apple OS does for some strange reason not allow non-signed apps to be run if you download it with a browser. There are two workarounds: Download the zip file with wget or run "xattr -rd com.apple.quarantine Amiberry.app"
 
 ## **Q: What is KMSDRM and should I use it?**
-**A:** KMSDRM makes it possible to run Amiberry in console, without running X11 or wayland. It squeezes a little bit of extra performance. That said, the performance gain from running in KMSDRM is neglectable for most use cases. You'll probably wont see the difference unless you're running benchmark or do rendering on the emulated Amiga. 
+**A:** KMSDRM makes it possible to run Amiberry in console, without running X11 or wayland. It might squeezes a little bit of extra performance. That said, the performance gain from running in KMSDRM is neglectable for most use cases. You'll probably wont see the difference unless you're running benchmark or do rendering on the emulated Amiga. 
 
 ## **Q: When I use Amiberry in KMS the mouse doesn't work. Why? (Raspberry PI OS)**
-**A:** There are several issues with the version of SDL2 shipped with Debian Bullseye / Raspberry Pi OS. You have install your own, unless you upgrade to the latest Raspberry Pi OS (Bookworm). Th
+**A:** There are several issues with the version of SDL2 shipped with Debian Bullseye / Raspberry Pi OS. You have install your own, or upgrade to the latest Raspberry Pi OS (Bookworm) which doesn't have this issue.
 
 ## **Q: How do I use Amiberry in KMSDRM (console) or Why is KMSDRM so slow?**
 **A:** The SDL that is distributed in Debian Buster (2.0.9) doesn't support KMSDRM, and the one in Bullseye (2.0.14) have some bugs that has been fixed in the latest upstream version of SDL(2.0.18 and later), so in order to fix that you have to install that manually. How to do that is out of scope for this FAQ. If you run Manjaro or Arch Linux KMSDRM is supported out of the box, no need for additional hacks. The latest Raspberry Pi OS (Bookworm) also works. 
 
 ## **Q: Which KMS driver should I use?**
 **A:** Amiberry works with all versions, but keep in mind the following when making your decision:
-- FKMS is no longer supported by the Raspberry Pi foundation
 - KMS is the new default in newer distros, including the offical RPI-OS one (starting with `Bullseye`)
-- The Dispmanx versions of Amiberry will not work with KMS. The whole Dispmanx back-end is disabled when using KMS, so you'll have to use the pure SDL2 versions in that case, instead.
 
 ## **Q: Sound doesn't work with KMS (Raspberry Pi OS)**
 **A:** But it works when using the fkms driver, right? Install `pulseaudio` and reboot.
+
+## **Q: I was told that the speed of the Pi5 was great, but it's slow for me**
+**A:** There seem to be a problem with Wayland which is default on Raspberry PI OS Bookworm. Switch to X11 (raspi-config -> 6 Advanced Options  -> Wayland -> W1 X11     Openbox window manager with X11 backend) - Either that, or run it directly in the console/KMS. 
  
 ## **Q: How to I enable support for IPF files**
 **A:** In order to do this, Amiberry needs an external library (capsimg). 
