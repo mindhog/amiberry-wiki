@@ -129,7 +129,7 @@ Note: Scanlines requires that Line Doubling is also enabled, which will cause a 
 **A:** But it works when using the fkms driver, right? Install `pulseaudio` and reboot.
 
 ## **Q: I was told that the speed of the Pi5 was great, but it's slow for me**
-**A:** There seem to be a problem with Wayland which is default on Raspberry PI OS Bookworm. Switch to X11 (raspi-config -> 6 Advanced Options  -> Wayland -> W1 X11     Openbox window manager with X11 backend) - Either that, or run it directly in the console/KMS. 
+**A:** There seem to be a problem with SDL so that it prefers X11/Xorg over Wayland, and as long as Xwayland is running, SDL uses that instead of it's wayland driver. This slows down SDL (and therefore also Amiberry). You can either switch to X11 (raspi-config -> 6 Advanced Options  -> Wayland -> W1 X11     Openbox window manager with X11 backend) - or start amiberry like this: `SDL_VIDEODRIVER=wayland ./amiberry` 
  
 ## **Q: How to I enable support for IPF files**
 **A:** In order to do this, Amiberry needs an external library (capsimg). 
