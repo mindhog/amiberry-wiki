@@ -1,4 +1,5 @@
-![PanelDisplay](https://user-images.githubusercontent.com/3877365/220441235-60c5be29-e928-4dcf-a712-af61f317a5b4.png)
+![PanelDisplay](https://github.com/BlitterStudio/amiberry/assets/3877365/d818619b-8476-4935-8af9-1f1a17f0199d)
+
 
 In this panel, you can configure the various Display options for Amiberry.
 
