@@ -18,6 +18,8 @@ In this panel, you can configure the various Display options for Amiberry.
 
 - **Borderless**: Only useful in a graphical environment (i.e. not when running in console). This will make the Amiberry window Borderless, with no window controls around it.
 
+- **VSync**: enabling VSync will use the refresh rate of your monitor to do screen updates. This might reduce tearing, but requires that your monitor supports the same refresh rate that's being emulated (e.g. 50Hz for PAL).
+
 - **H. Offset / V. Offset**: These options allow you to manually fine-tune the offset of the generated screen, both horizontally and vertically. It might be useful in cases where you don't want to use Centering, but instead manually adjust where the image is shown.
 
 - **Scaling Method**: This option allows you to select which scaling method Amiberry will use, when scaling the native resolutions to full screen. The available options are: `Auto` (automatically choose between `Pixelated` and `Smooth`, depending on the aspect ratio of the resolution. If it can be shown without distortion using `Pixelated`, it will prefer that), `Pixelated` (use nearest neighbor scaling always) or `Smooth` (use linear scaling always).
