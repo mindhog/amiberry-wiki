@@ -1,5 +1,11 @@
 # Frequently Asked Questions
 
+## **Q: I'm getting a black screen when starting emulation, on Debian Bookworm**
+**A:** There seems to be a problem with Debian Bookworm on the Raspberry Pi platform, when the SDL2 multi-threaded option is enabled. You can disable that option for now, until a solution becomes available, by setting `use_sdl2_render_thread=no` in the `amiberry.conf` file.
+
+## **Q: I was told that the speed of the Pi5 was great, but it's slow for me**
+**A:** There seem to be a problem with SDL so that it prefers X11/Xorg over Wayland, and as long as Xwayland is running, SDL uses that instead of it's wayland driver. This slows down SDL (and therefore also Amiberry). You can either switch to X11 (raspi-config -> 6 Advanced Options  -> Wayland -> W1 X11     Openbox window manager with X11 backend) - or start amiberry like this: `SDL_VIDEODRIVER=wayland ./amiberry` 
+
 ## **Q: I have a Competition Pro joystick but the mapping doesn't seem to be correct. What can I do?**
 
 **A:** The below is only an issue with older versions of Amiberry. Amiberry v5.x or newer already includes the correct mapping in the controllers file.
@@ -127,9 +133,6 @@ Note: Scanlines requires that Line Doubling is also enabled, which will cause a 
 
 ## **Q: Sound doesn't work with KMS (Raspberry Pi OS)**
 **A:** But it works when using the fkms driver, right? Install `pulseaudio` and reboot.
-
-## **Q: I was told that the speed of the Pi5 was great, but it's slow for me**
-**A:** There seem to be a problem with SDL so that it prefers X11/Xorg over Wayland, and as long as Xwayland is running, SDL uses that instead of it's wayland driver. This slows down SDL (and therefore also Amiberry). You can either switch to X11 (raspi-config -> 6 Advanced Options  -> Wayland -> W1 X11     Openbox window manager with X11 backend) - or start amiberry like this: `SDL_VIDEODRIVER=wayland ./amiberry` 
  
 ## **Q: How to I enable support for IPF files**
 **A:** In order to do this, Amiberry needs an external library (capsimg). 
