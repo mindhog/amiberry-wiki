@@ -1,5 +1,5 @@
 Before start testing make sure that *all* automated builds are green. 
-Prerequisites: A machine to test on, kickstarts (1.2 until 3.2.2) for A500, A1200 and A4000T. Workbench 3.1,3.1.4 or 3.2. Some Amiga and amiberry knowledge.
+Prerequisites: A machine to test on, kickstarts (1.2 until 3.2.2) for A500, A1200, A3000, A4000 and A4000T. Workbench 3.1,3.1.4 or 3.2. Some Amiga and amiberry knowledge.
 
 Ensure Amiberry builds from a *clean* environment using method described in README.MD.
 
@@ -7,7 +7,7 @@ Do the following in both KMS, Wayland and Xorg. None of steps should fail.
 1. Start Amiberry. Configuration GUI should appear.
 2. Configure path to kickstarts, and use quickstart to configure a A500. Start emulation and wait a few seconds before the kickstart screen appears. Go back to GUI and resume emulation again. Go to back to GUI yet again and turn on Status Line native. Go back to emulation and ensure you get at least 50 fps. 
 4. Exit Amiberry, and start it again (not restart) and load configuration. Ensure that correct machine / configuration was loaded.
-5. Do 2-4 with A1200, and A4000T. 
+5. Do 2-4 with A1200, A3000, A4000 and A4000T. Ensure that correct rom is selected on the rom page.
 
 Boot with a ADF (game, or workbench disk doesn't matter)
 Change floppy drive speed and repeat the above. 
