@@ -15,4 +15,4 @@ After that, open a new Terminal and use Homebrew to install all the required lib
 Then you can compile Amiberry as usual, by specifying the PLATFORM option you want (either `osx-x86` or `osx-m1`).
 The process will generate an application bundle at the end of it, which can be copied into Applications.
 
-On OSX, Amiberry will create a new folder in the user's Documents folder, named Amiberry. That folder will contain all Amiberry related subfolders, such as Configurations, Data, Whdboot, etc. You can make changes to the `amiberry.conf` file there (under Configurations/amiberry.conf), if you wish.
+On macOS, Amiberry will create a new folder in the user's Documents folder, named Amiberry. That folder will contain all the related subfolders, such as Configurations, Data, Whdboot, etc. You can make changes to the `amiberry.conf` file there (under Configurations/amiberry.conf), if you wish.
