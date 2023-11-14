@@ -14,6 +14,8 @@ Change floppy drive speed and repeat the above.
 
 Check Z2 and Z3 memory works by first booting with only Z2 memory, then with Z2 and Z3, and then with only Z3.
 
+Boot the AmigaOS 3.2 iso. Hold both mouse buttons when you start emulation and choose CD0 as boot device.
+
 Install Workbench to a directory (Hard drives/CD, Add directory) and make sure it boots and works.
 
 Create a HDF file (`truncate -s 1G System.hdf`
@@ -24,6 +26,6 @@ Create a HDF file `truncate -s 1G System.hdf`
 Add it with A600/A1200/A4000 IDE as controller, make sure you can partition it and format it when you start from the Install workbench disk.
 Install workbench to it, make sure if boots and works properly.
 
-Boot the AmigaOS 3.2 iso. Hold both mouse buttons when you start emulation and choose CD0 as boot device.
 
 
+Add a UAE Zorro III card and install P96. Make sure RTG is working. 
