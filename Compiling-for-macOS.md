@@ -6,7 +6,7 @@ Both targets require the same dependencies, so the process for compiling either 
 
 - Install Xcode from the App Store
 - Install the Command Line tools from within Xcode.
-- Install Homebrew(check here for instructions: https://docs.brew.sh/Installation)
+- Install Homebrew (check here for instructions: https://docs.brew.sh/Installation)
 
 After that, open a new Terminal and use Homebrew to install all the required libraries: 
 
