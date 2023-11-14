@@ -32,6 +32,6 @@ Create a HDF file `truncate -s 1G System.hdf`
 Add it with A600/A1200/A4000 IDE as controller, make sure you can partition it and format it when you start from the Install workbench disk.
 Install workbench to it, make sure if boots and works properly.
 
-
+Boot to workbench and use the three finger salute in order to reboot the emulated Amiga. Ensure that the keyboard works after workbench is loaded again. 
 
 Add a UAE Zorro III card and install P96. Make sure RTG is working. 
