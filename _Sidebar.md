@@ -40,4 +40,4 @@
 - [Setting up Input Controllers](https://github.com/midwan/amiberry/wiki/Setting-up-Input-Controllers)
 - [Setting up Keyboard Controllers](https://github.com/midwan/amiberry/wiki/Setting-up-Keyboard-Controllers)
 - [RetroArch Commands](https://github.com/midwan/amiberry/wiki/RetroArch-Commands)
-
+- [Custom Events](https://github.com/BlitterStudio/amiberry/wiki/Custom-Events)
