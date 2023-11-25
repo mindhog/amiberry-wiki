@@ -651,3 +651,76 @@ This setting allows you to configure a default controller button for toggling th
 
 **Example:** `default_vkbd_toggle=leftstick` (set the Left Stick button)
 
+***
+
+### **`gui_theme_font_name`**
+
+This setting allows you to override the default font name used in Amiberry's GUI. The full font name is required, and it must be a TrueType font. The file must be placed inside the `data` directory of Amiberry, in order to be loaded on startup. This value will default to `AmigaTopaz.ttf`, which is the default font used, if nothing else is specified.
+
+**Possible values:** the filename of the font, placed in `data`
+
+**Default value:** `AmigaTopaz.ttf`
+
+**Example:** `gui_theme_font_name=MicroFont.ttf`
+
+***
+
+### **`gui_theme_font_size`**
+
+This setting allows you to change the font size used in Amiberry's GUI. The default value here is 15, which is designed to go together with the default font used (see option above).
+
+**Possible values:** any number higher than 0
+
+**Default value:** `15`
+
+**Example:** `gui_theme_font_size=16`
+
+***
+
+### **`gui_theme_base_color`**
+
+This setting allows you to change the RGB values of the base color in Amiberry's GUI. The values must be comma-separated, and within the range of 0-255 each. At least 3 values (RGB) are required, but you can optionally also specify a fourth one for the alpha channel, if transparency is required. The default value for the Alpha channel is 255 (opaque). The default base color value is the AmigaOS 3.x Grey.
+
+**Possible values:** Three numbers between 0-255, comma-separated
+
+**Default value:** `170, 170, 170`
+
+**Example:** `gui_theme_base_color=170, 170, 170`
+
+***
+
+### **`gui_theme_selector_inactive`**
+
+This setting allows you to change the color of the inactive selector in Amiberry's GUI, in RGB values. The values must be comma-separated, and within the range of 0-255 each. At least 3 values (RGB) are required, but you can optionally also specify a fourth one for the alpha channel, if transparency is required. The default value for the Alpha channel is 255 (opaque). The default base color value is the AmigaOS 3.x Grey.
+
+**Possible values:** Three numbers between 0-255, comma-separated
+
+**Default value:** `170, 170, 170`
+
+**Example:** `gui_theme_selector_inactive=170, 170, 170`
+
+***
+
+### **`gui_theme_selector_active`**
+
+This setting allows you to change the color of the active selector in Amiberry's GUI, in RGB values. The values must be comma-separated, and within the range of 0-255 each. At least 3 values (RGB) are required, but you can optionally also specify a fourth one for the alpha channel, if transparency is required. The default value for the Alpha channel is 255 (opaque). The default base color value is the AmigaOS 3.x Blue.
+
+**Possible values:** Three numbers between 0-255, comma-separated
+
+**Default value:** `103, 136, 187`
+
+**Example:** `gui_theme_selector_active=103, 136, 187`
+
+***
+
+### **`gui_theme_textbox_background`**
+
+This setting allows you to change the color of the textbox backgrounds in Amiberry's GUI, in RGB values. The values must be comma-separated, and within the range of 0-255 each. At least 3 values (RGB) are required, but you can optionally also specify a fourth one for the alpha channel, if transparency is required. The default value for the Alpha channel is 255 (opaque). The default base color value is the AmigaOS 3.x White.
+
+**Possible values:** Three numbers between 0-255, comma-separated
+
+**Default value:** `220, 220, 220`
+
+**Example:** `gui_theme_textbox_background=220, 220, 220`
+
+***
