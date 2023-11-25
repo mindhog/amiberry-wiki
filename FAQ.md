@@ -1,6 +1,20 @@
 # Frequently Asked Questions
 
-## **Q: I'm getting a black screen when starting emulation, on Debian Bookworm**
+## **Q: On Debian Bookworm, the performance when running in Full-Window is terrible. But it's much faster in Windowed mode. What is going on?**
+**A:** This is due to SDL2's choice of back-ends. The current versions seem to prefer X11, even when Wayland is used in the system (Bookworm is using Wayland by default). You can override this manually, by telling SDL2 to use a specific back-end, or change the order of priority it should use.
+
+First, test running Amiberry like this (from the console): `SDL_VIDEODRIVER=wayland ./amiberry`
+Does this fix the performance issue while in Full-Window modes? If so, you can make this change apply whenever you login, by doing the following:
+- Open a console, and type `sudo nano /etc/profile.d/sdl2_fix.sh` - provide the root password if requested.
+- In the text editor that opens, type the following:
+```
+#!/bin/bash
+export SDL_VIDEODRIVER=kmsdrm,wayland,x11
+```
+- Press Ctrl-X and then Enter (or Y), to save the changes to the file.
+- Log out and log back in, for the changes to take effect.
+
+## **Q: I'm getting a black screen when starting emulation, on Debian Bookworm. What can I do?**
 **A:** There seems to be a problem with Debian Bookworm on the Raspberry Pi platform, when the SDL2 multi-threaded option is enabled. You can disable that option for now, until a solution becomes available, by setting `use_sdl2_render_thread=no` in the `amiberry.conf` file.
 
 ## **Q: I was told that the speed of the Pi5 was great, but it's slow for me**
