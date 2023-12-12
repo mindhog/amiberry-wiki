@@ -1,4 +1,4 @@
-![PanelIOPorts](https://user-images.githubusercontent.com/3877365/220441590-5f83d4bd-5bb5-4f6f-976b-7a7bfeb0ec9e.png)
+![PanelIOPorts](https://github.com/BlitterStudio/amiberry/assets/3877365/297495c8-ced4-45bf-99a6-7853243ab2f8)
 
 In this panel, you can configure the various I/O Ports that Amiberry can emulate.
 Some of these options will depend on what hardware you have available in your system (e.g. serial ports).
