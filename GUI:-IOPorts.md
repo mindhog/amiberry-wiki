@@ -20,6 +20,7 @@ You can use this option if you want to use multiple serial ports, by mapping Ami
 
 ### MIDI Out/In
 If you have any MIDI devices connected, you can select them here. Amiberry uses the PortMidi library to send and receive MIDI messages.
+Amiberry also offers the option to emulate a Roland MT-32 MIDI device, if you have the required ROMs installed. The dropdown will indicate if the required ROM files were detected or not. Please note that the path Amiberry will look for, is hardcoded to be `<your kickstarts directory>/mt32-roms`. If the ROMs were detected, you can set the MIDI Out to an MT-32 option and use any software that makes use of it (e.g. several Sierra games). The audio output is mixed with Paula's output.
 
 ### Route MIDI In to MIDI Out
 This option will reroute the MIDI In to the MIDI Out port, as the name implies.
