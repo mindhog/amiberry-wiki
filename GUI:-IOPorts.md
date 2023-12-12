@@ -1,13 +1,28 @@
 ![PanelIOPorts](https://user-images.githubusercontent.com/3877365/220441590-5f83d4bd-5bb5-4f6f-976b-7a7bfeb0ec9e.png)
 
-In this panel, you can configure the various Input/Output ports that Amiberry will use.
+In this panel, you can configure the various I/O Ports that Amiberry can emulate.
+Some of these options will depend on what hardware you have available in your system (e.g. serial ports).
+
+### Sampler 
+This dropdown will be populated with any Recording devices detected in your system. You can select such a device, to use it as a Sampler in the emulated Amiga.
 
 ### Serial port
-Here you can select one of the detected UART devices in your system. If you have a USB to Serial device, it should show up here.
-Selecting a device other than `None`, will also enabled the additional options like `RTS/CTS`, `Direct` and `uaeserial.device`.
+If you have any physical serial ports connected to your computer, they will be shown in this dropdown. You can select one, to use as the emulated Amiga serial port. You can also use USB to Serial adapters for this purpose. Only standard 7/8-bit serial protocols are supported, as the 9-bit serial protocol is not supported by PC hardware.
 
-### Sampler
-Select a recording device to use as an emulated Sampler. If you don't have any recording devices in your system, none will show up in the dropdown here.
+### RTS/CTS
+If you require handshake signals, you can enable this checkbox. This is usually required by certain hardware, like modems or other physical devices.
+
+### Direct
+If you are connecting directly to another instance of Amiberry, you can use this option, to emulate a null-modem cable connection. Some games supported this feature.
+
+### uaeserial.device
+You can use this option if you want to use multiple serial ports, by mapping Amiga side unit X = host serial port X.
+
+### MIDI Out/In
+If you have any MIDI devices connected, you can select them here. Amiberry uses the PortMidi library to send and receive MIDI messages.
+
+### Route MIDI In to MIDI Out
+This option will reroute the MIDI In to the MIDI Out port, as the name implies.
 
 ### Protection dongle
-Here you can choose to emulate some of the various protection dongles that some games/applications used, in case you need them.
+This option allows you to emulate such a dongle, which some software required in order to work.
