@@ -85,11 +85,11 @@ If either one of this options is enabled, the RCtrl key will function as the RAm
 
 **A:** Please refer to the specific FAQ for this: [WHDLoad Booter F.A.Q](https://github.com/midwan/amiberry/wiki/WHDLoad-Booter-(WHDBooter)-F.A.Q.)
 
-## **Q: Amibery v2.19 was faster in benchmarks, when using JIT and Fastest Possible/Turbo mode, than the latest version!**
+## **Q: Amiberry v2.19 was faster in benchmarks, when using JIT and Fastest Possible/Turbo mode, than the latest version!**
 
-**A:** The reason for this change is that we implemented more instructions in the JIT engine, in versions of Amiberry after v2.19. Those instructions were not implemented in older versions, and they were instead empty "no-op" placeholders. So of course, benchmarks run faster since those instructions were not doing any actual work in the background. However, with these implementations we improved compatibility in several areas (e.g. 3D Raytracing software) which had issues before.
+**A:** The reason for this change is that we implemented more instructions in the JIT engine, in versions of Amiberry after v2.19. Those instructions were not implemented in older versions, and they were instead empty "no-op" placeholders. So of course, benchmarks run faster since those instructions were not doing any actual work in the background. However, with these implementations we improved compatibility in several areas (e.g. 3D Ray-tracing software) which had issues before.
 
-## **Q: Audio is noticable distorted when playing back with USB audio device instead of 3.5mm audio jack**
+## **Q: Audio is noticeable distorted when playing back with USB audio device instead of 3.5mm audio jack**
 
 **A:** Check if you're using a [GPIO kernel](https://github.com/recalbox/mk_arcade_joystick_rpi/issues/67) module, which imposes some latency. Normally there shouldn't be any difference in audio latency from Amiberry, regardless if you're using the 3.5mm audio jack, HDMI-out, or a USB audio card.
 
@@ -128,8 +128,8 @@ Note: Scanlines requires that Line Doubling is also enabled, which will cause a 
 ## **Q: Can I change the directory Amiberry will look for its data files?**
 **A:** Yes, if you set the environment variable `EXTERNAL_FILES_DIR` to any valid path, Amiberry will automatically use that to lookup the required subdirectories, instead of the current dir you started it from.
 
-## **Q: Mac OS M1 App is broken. Why?**
-**A:** The binary is not broken, but Apple OS does for some strange reason not allow non-signed apps to be run if you download it with a browser. There are two workarounds: Download the zip file with wget or run "xattr -rd com.apple.quarantine Amiberry.app"
+## **Q: Mac OS M1 App is broken or it says it is not compatible. Why?**
+**A:** The binary is not broken, but Apple OS does for some strange reason not allow non-signed apps to be run if you download it with a browser. There are two workarounds: Download the zip file with wget or run "xattr -rd com.apple.quarantine Amiberry.app". Also, make sure you're using the latest and macOS and that it is up to date. 
 
 ## **Q: What is KMSDRM and should I use it?**
 **A:** KMSDRM makes it possible to run Amiberry in console, without running X11 or wayland. It might squeezes a little bit of extra performance. That said, the performance gain from running in KMSDRM is neglectable for most use cases. You'll probably wont see the difference unless you're running benchmark or do rendering on the emulated Amiga. 
