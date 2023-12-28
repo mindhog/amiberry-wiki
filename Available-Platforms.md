@@ -117,11 +117,11 @@ RPI4/Pi400: `PLATFORM=rpi4-64-sdl2`
 
 `PLATFORM=s812`
 
-## MacOS X, M1, 64-bit, SDL2 (experimental, no JIT support) - Requirements: https://github.com/midwan/amiberry/wiki/Compiling-for-OSX
+## MacOS X, M1, 64-bit, SDL2 (experimental, no JIT support) - Requirements: https://github.com/BlitterStudio/amiberry/wiki/Compiling-for-macOS
 
 `PLATFORM=osx-m1`
 
-## MacOS X, x86-64, 64-bit, SDL2 (experimental, no JIT support) - Requirements: https://github.com/midwan/amiberry/wiki/Compiling-for-OSX
+## MacOS X, x86-64, 64-bit, SDL2 (experimental, no JIT support) - Requirements: https://github.com/BlitterStudio/amiberry/wiki/Compiling-for-macOS
 
 `PLATFORM=osx-x86`
 
