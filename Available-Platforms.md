@@ -132,3 +132,7 @@ RPI1: `PLATFORM=rpi1`
 ## Generic x86-64 target, 64-bit, SDL2 (experimental, no JIT support)
 
 `PLATFORM=x86-64`
+
+## Generic RISC-V target, 64-bit, SDL2 (experimental, no JIT support)
+
+`PLATFORM=riscv64`
