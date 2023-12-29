@@ -15,17 +15,17 @@ On the latest versions of the KMS Driver, and latest versions of the SDL2 librar
 
 Below is a list of the currently available platforms and what parameters you can use:
 
-## Raspberry Pi models, 32-bit, SDL2 with Dispmanx
+## Raspberry Pi models, 64-bit
 
-RPI4: `PLATFORM=rpi4`
+RPI5: `PLATFORM=rpi5-64-sdl2`
 
-RPI3: `PLATFORM=rpi3`
+RPI4: `PLATFORM=rpi4-64-sdl2`
 
-RPI2: `PLATFORM=rpi2`
+RPI3: `PLATFORM=rpi3-64-sdl2`
 
-RPI1: `PLATFORM=rpi1`
+## Raspberry Pi models, 32-bit
 
-## Raspberry Pi models, 32-bit, SDL2
+RPI5: `PLATFORM=rpi5-sdl2`
 
 RPI4: `PLATFORM=rpi4-sdl2`
 
@@ -35,17 +35,21 @@ RPI2: `PLATFORM=rpi2-sdl2`
 
 RPI1: `PLATFORM=rpi1-sdl2`
 
-## Raspberry Pi models, 64-bit, SDL2 with Dispmanx
+## Raspberry Pi models, 64-bit, Dispmanx (deprecated)
 
 RPI3: `PLATFORM=rpi3-64-dmx`
 
-RPI4/Pi400: `PLATFORM=rpi4-64-dmx`
+RPI4: `PLATFORM=rpi4-64-dmx`
 
-## Raspberry Pi models, 64-bit, SDL2
+## Raspberry Pi models, 32-bit, Dispmanx (deprecated)
 
-RPI3: `PLATFORM=rpi3-64-sdl2`
+RPI4: `PLATFORM=rpi4`
 
-RPI4/Pi400: `PLATFORM=rpi4-64-sdl2`
+RPI3: `PLATFORM=rpi3`
+
+RPI2: `PLATFORM=rpi2`
+
+RPI1: `PLATFORM=rpi1`
 
 ## OrangePi (cortex-a7), 32-bit, SDL2
 
