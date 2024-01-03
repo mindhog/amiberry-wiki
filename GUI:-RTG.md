@@ -3,7 +3,7 @@
 This panel allows you add a graphics card to your emulated Amiga (otherwise known as an RTG card).
 Currently on the UAE Zorro II and Zorro III options are available, as Board types. These correspond to the "uaegfx" driver of the P96 package. Both the free Aminet version or the newer iComp one of P96 can be used, as both as supported.
 
-The color modes dropdowns allow you to choose which pixel format will be used. In Amiberry, only the default ones are supported (marked with an asterisk) for now, for performance reasons. Please note that the default 32-bit mode is _not_ the same as in WinUAE (Amiberry uses RGBA, WinUAE uses BGRA).
+The color modes dropdowns allow you to choose which pixel format will be used. Please note that for performance reasons, the default 32-bit mode is _not_ the same as in WinUAE (Amiberry uses RGBA, WinUAE uses BGRA).
 
 Some options here are not implemented, so they appear as disabled.
 
