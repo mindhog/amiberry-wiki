@@ -1,4 +1,5 @@
-Since version 5.6.5, Amiberry has DBUS support, for triggering events from external applications.
+Since version 5.6.5, Amiberry has optional DBUS support, for triggering events from external applications.
+This is enabled only if `USE_DBUS` is defined in compilation (both the Makefile and CMakeLists.txt have support for it).
 Currently, the list of events is limited (but can always be expanded) to the following:
 
 - Quit
