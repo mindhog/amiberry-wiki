@@ -677,6 +677,18 @@ This setting allows you to change the font size used in Amiberry's GUI. The defa
 
 ***
 
+### **`gui_theme_font_color`**
+
+This setting allows you to change the RGB values of the font color that will be used in Amiberry's GUI. The values must be comma-separated, and within the range of 0-255 each. At least 3 values (RGB) are required, but you can optionally also specify a fourth one for the alpha channel, if transparency is required. The default value for the Alpha channel is 255 (opaque). The default color is black.
+
+**Possible values:** Three numbers between 0-255, comma-separated
+
+**Default value:** `0, 0, 0`
+
+**Example:** `gui_theme_font_color=255, 255, 255`
+
+***
+
 ### **`gui_theme_base_color`**
 
 This setting allows you to change the RGB values of the base color in Amiberry's GUI. The values must be comma-separated, and within the range of 0-255 each. At least 3 values (RGB) are required, but you can optionally also specify a fourth one for the alpha channel, if transparency is required. The default value for the Alpha channel is 255 (opaque). The default base color value is the AmigaOS 3.x Grey.
@@ -710,6 +722,18 @@ This setting allows you to change the color of the active selector in Amiberry's
 **Default value:** `103, 136, 187`
 
 **Example:** `gui_theme_selector_active=103, 136, 187`
+
+***
+
+### **`gui_theme_selection_color`**
+
+This setting allows you to change the selection color of dropdown widgets in Amiberry's GUI, in RGB values. The values must be comma-separated, and within the range of 0-255 each. At least 3 values (RGB) are required, but you can optionally also specify a fourth one for the alpha channel, if transparency is required. The default value for the Alpha channel is 255 (opaque). The default color value is a light blue.
+
+**Possible values:** Three numbers between 0-255, comma-separated
+
+**Default value:** `195, 217, 217`
+
+**Example:** `gui_theme_selection_color=103, 136, 187`
 
 ***
 
