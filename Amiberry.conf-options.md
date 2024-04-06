@@ -82,18 +82,6 @@ Amiberry will initialize and use the first detected controller for navigation in
 
 ***
 
-### **`use_sdl2_render_thread`**
-
-Use a separate thread when rendering SDL2 textures. This might provide a performance boost, but it's not supported in all SDL2 back-ends (e.g. works fine under X11 but fails on KMSDRM/console on RPI4).
-
-**Possible values:** `yes` or `no`
-
-**Default value:** `no` (or `yes`, depends on selected target)
-
-**Example:** `use_sdl2_render_thread=yes`
-
-***
-
 ### **`default_multithreaded_drawing`**
 
 Use a separate thread for drawing the native chipset output. This helps the performance, but it may cause glitches in some cases (e.g. flickering screens in Jesus on E's demo). This controls the default behavior if the relevant option in the Chipset panel is not configured.
