@@ -52,7 +52,7 @@ The full list of compatibile / symlinked Kickstart files is detailed in the [Kic
 
 The preferences from an individual game can be loaded in one of two ways; 
 - From the `whdload_db.xml` file
-- When loading a game, if an equivalent .uae config file for the game is found in the `whdboot/` Path, this (and only this) will be used for the game's individual preferences. This allows the user to create bespoke configurations for individual games, which will not be erased when updating the XML/Database files. Note that for this to work, the filename of the config file must match that of the .LHA one exactly (minus the filename extension, of course).
+- When loading a game, if an equivalent .uae config file for the game is found in the configurations Path, this (and only this) will be used for the game's individual preferences. This allows the user to create bespoke configurations for individual games, which will not be erased when updating the XML/Database files. Note that for this to work, the filename of the config file must match that of the .LHA one exactly (minus the filename extension, of course).
 
 <br>
 
