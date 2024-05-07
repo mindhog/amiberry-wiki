@@ -1,9 +1,12 @@
-![PanelMisc](https://user-images.githubusercontent.com/3877365/220442009-b50b81e0-8a23-4ebc-a057-7bbd6410c3f2.png)
+![PanelMisc](https://github.com/BlitterStudio/amiberry/assets/3877365/92ee6812-2222-48bd-87ad-bc5476ca6c3c)
+
 
 In this panel, you can control various emulator options that didn't fit in any of the previous panels. Changes made here can be saved to a `.uae` config file and override any defaults that may exist in the `amiberry.conf` file.
 
 - **Untrap = middle button**: This option enables the use of the mouse middle button to release control of the mouse pointer, in Amiberry. If you enable this, the middle mouse button cannot be used under AmigaOS, however. It will always release the mouse.
 - **Show GUI on startup**: This option controls if the GUI should be shown on startup, when a configuration is loaded. If you want to start emulating immediately when loading a config file, you can disable this option. This is useful if you launch Amiberry from the command line, passing a parameter of a config file to load.
+- **Always on top**: Sets the Amiberry window to be always on top of other windows.
+- **GUI Always on top**: Sets the Amiberry GUI window to be always on top of other windows.
 - **Synchronize clock**: Syncs the Amiga clock to the host time
 - **One second reboot pause**: This option inserts a one-second delay, during reboots. Useful if the emulation is too fast for you, and you want to enter the Early Startup Menu by holding down both mouse buttons, for example.
 - **Faster RTG**: This option will skip parts of the custom chipset emulation, when RTG modes are active. This will help performance with RTG modes, and it's enabled by default.
@@ -23,6 +26,7 @@ In this panel, you can control various emulator options that didn't fit in any o
 - **Warp mode reset**: This option enables "Warp mode" during resets, to speed-up the reset process.
 - **Use RetroArch Quit button**: If this option is enabled, then a retroarch mapping for Quit will be allowed (if found)
 - **Use RetroArch Menu button**: If this option is enabled, then a retroarch mapping for Opening the GUI will be allowed (if found)
+- **Use RetroArch Reset button**: If this option is enabled, then a retroarch mapping for Resetting the emulation will be allowed (if found)
 
 ### Status Line
 This is an example of how the Status Line looks like:
