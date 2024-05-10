@@ -20,6 +20,7 @@ You can adjust the options for the sound output below, if you want to tune thing
 - Stereo separation: the default value is 70%, which sounds good in most cases.
 - Interpolation: The default value is `Anti`. Different of interpolation have a different impact on performance.
 - Frequency: The default frequency is 44100 Hz, which most sound cards support.
+- Swap channels: Swap the left/right channels, for Paula, AHI or both.
 - Stereo delay: By default, there is no stereo delay at all.
 - Filter: Depending on the model you selected, the relevant filter option will be set here by default.
 
