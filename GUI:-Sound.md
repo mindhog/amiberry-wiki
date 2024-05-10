@@ -11,7 +11,7 @@ Here you can select if Sound will be Disabled, Disabled but emulated or Enabled.
 
 ### Volume
 
-Here you can select the output volume for the various options.
+Here you can select the output volume for the various emulated devices.
 
 ### Options
 
