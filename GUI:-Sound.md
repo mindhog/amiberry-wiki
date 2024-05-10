@@ -15,10 +15,10 @@ Here you can select the output volume for the various emulated devices.
 
 ### Options
 
-You can also adjust the options for the sound output below. Feel free to experiment and change the default values, if you want to tune things to your liking:
+You can adjust the options for the sound output below, if you want to tune things to your liking:
 - Channel mode: Mono, Stereo and other configurations are supported.
 - Stereo separation: the default value is 70%, which sounds good in most cases.
-- Interpolation: The default value is `Anti`
+- Interpolation: The default value is `Anti`. Different of interpolation have a different impact on performance.
 - Frequency: The default frequency is 44100 Hz, which most sound cards support.
 - Stereo delay: By default, there is no stereo delay at all.
 - Filter: Depending on the model you selected, the relevant filter option will be set here by default.
