@@ -13,6 +13,8 @@ Here you can select if Sound will be Disabled, Disabled but emulated or Enabled.
 
 Here you can select the output volume for the various options.
 
+### Options
+
 You can also adjust the options for the sound output below. Feel free to experiment and change the default values, if you want to tune things to your liking:
 - Channel mode: Mono, Stereo and other configurations are supported.
 - Stereo separation: the default value is 70%, which sounds good in most cases.
