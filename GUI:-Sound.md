@@ -1,19 +1,20 @@
-![PanelSound](https://user-images.githubusercontent.com/3877365/220441386-d58b09d4-f9d9-49e6-84dc-e7df6f96ff68.png)
+![PanelSound](https://github.com/BlitterStudio/amiberry/assets/3877365/cd9c0641-f2eb-4a62-9a96-05dda1316f50)
 
 In this panel you can configure the audio output options of Amiberry.
 
-The top dropdown, allows you to select the sound card Amiberry will use. The dropdown is populated automatically with every device capable of sound output found in your system, which can include USB cards or even some game controllers that include headset support.
+The top dropdown, allows you to select the sound card Amiberry will use. The dropdown is populated automatically with every detected device capable of sound output found in your system, which can include USB cards or even some game controllers that include headset support.
+The `System default` checkbox, will instead use whatever audio output device is configured as the default in your system. In some cases, some devices will not show up in the dropdown at all. Using this checkbox might help use those devices as well.
 
 ### Sound emulation
 
-Here you can select if Sound will be Disabled, Disabled but emulated or Enabled. If no sound card is found in your system, Amiberry will automatically disable the sound emulation as well.
+Here you can select if Sound will be Disabled, Disabled but emulated or Enabled. If no sound card is found in your system during the startup enumeration, Amiberry will automatically disable the sound emulation as well.
 
 ### Volume
 
-Here you can select the output volume for the various options. Currently, only Paula (the native sound output) is available in Amiberry.
+Here you can select the output volume for the various options.
 
 You can also adjust the options for the sound output below. Feel free to experiment and change the default values, if you want to tune things to your liking:
-- Channel mode: Mono or Stereo are supported.
+- Channel mode: Mono, Stereo and other configurations are supported.
 - Stereo separation: the default value is 70%, which sounds good in most cases.
 - Interpolation: The default value is `Anti`
 - Frequency: The default frequency is 44100 Hz, which most sound cards support.
