@@ -4,7 +4,7 @@ The Chipset panel of Amiberry's GUI, allows you to control the various options o
 
 - **OCS/ECS/AGA**: These options control which chipset is emulated. The A500 used the OCS chipset, while the A1200 used AGA, for example.
 
-- **Cycle Exact**: These options allow you to enable Cycle Exact mode for the Chipset. This will increase compatibility, but also requires significantly more resources to emulate, so it's not enabled by default. Currently only available for A500 emulation.
+- **Cycle Exact**: These options allow you to enable Cycle Exact mode for the Chipset. This will increase compatibility, but also requires significantly more resources to emulate, so it's not enabled by default. Currently only available for A500 emulation. Note: This is different in the newer v6.x versions, where the option is enabled by default, when selecting a standard A500/A1200 configuration.
 
 - **Chipset Extra**: Depending on the model emulated, this will automatically enable any additional settings of the relevant chipset.
 
