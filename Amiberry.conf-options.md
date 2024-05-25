@@ -9,18 +9,6 @@ Below is a description of what options are available, what values they accept an
 
 ***
 
-### **`single_window_mode`**
-
-This option configures if Amiberry will use the old, single-window behavior (as it was in older versions 5.x), or the newer multi-window one. Multi-window means that the GUI opens in a separate window, leaving the emulation window open at the same time. Single window mode, will re-use the same window (and resize it if necessary), for both GUI and emulation.
-
-**Possible values:** `yes` (single-window mode) or `no` (multi-window mode)
-
-**Default value:** `no` (multi-window mode)
-
-**Example:** `single_window_mode=yes`
-
-***
-
 ### **`window_scaling`**
 
 This option configures the scaling multiplier of the GUI window. By default, this is set to 1.0, so a normal scaling of 100% is used. It might be useful to increase this for higher resolution monitors (e.g. 4K), if the GUI window appears too small.
