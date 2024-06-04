@@ -2,11 +2,11 @@ Amiberry includes various platforms in the Makefile, for compiling it from sourc
 
 The syntax for compiling one of these platforms is: `make PLATFORM=<XYZ>` (note: PLATFORM should be in capital letters, as shown!)
 
-Where `<XYZ>` is the platform name, based on what is supported. For example, `make PLATFORM=rpi3` will compile a version suitable for RPI3 32-bit, using Dispmanx.
+Where `<XYZ>` is the platform name, based on what is supported. For example, `make PLATFORM=rpi5-sdl2` will compile a version suitable for the RPI5.
 
 **Tip:** You can speed up the compilation process by using multiple CPU cores in parallel. To do that, you can include the option `-j<X>`, where `<X>` is the number of CPU cores you want to utilize when compiling. Don't use more than 2 if you only have 1GB of RAM (RPI3 or some RPI4 models), otherwise you can use as many as your CPU has (e.g. 4 on the RPI4).
 
-For the Raspberry Pi platform specifically, we also offer a special Dispmanx version, but that requires the `fkms` driver to be used. However, please keep in mind that Dispmanx is disabled when using the newer `kms` driver (which is now the default from Bullseye onwards):
+For the Raspberry Pi platform specifically, we also offered a special "DispmanX" version (up to Amiberry v5.7.1), but that requires the `fkms` driver to be used. However, please keep in mind that "DispmanX" is disabled when using the newer `kms` driver (which is the default from Debian Bullseye onwards):
 
 - SDL2 with DispmanX back-end for graphics - RPI platforms only. Needs the `fkms` driver enabled.
 - SDL2 with whatever back-end it was configured with (e.g. KMS, OpenGL, X11, etc.) - all platforms.
@@ -33,23 +33,11 @@ RPI3: `PLATFORM=rpi3-sdl2`
 
 RPI2: `PLATFORM=rpi2-sdl2`
 
-RPI1: `PLATFORM=rpi1-sdl2`
-
 ## Raspberry Pi models, 64-bit, Dispmanx (deprecated)
 
 RPI3: `PLATFORM=rpi3-64-dmx`
 
 RPI4: `PLATFORM=rpi4-64-dmx`
-
-## Raspberry Pi models, 32-bit, Dispmanx (deprecated)
-
-RPI4: `PLATFORM=rpi4`
-
-RPI3: `PLATFORM=rpi3`
-
-RPI2: `PLATFORM=rpi2`
-
-RPI1: `PLATFORM=rpi1`
 
 ## OrangePi (cortex-a7), 32-bit, SDL2
 
