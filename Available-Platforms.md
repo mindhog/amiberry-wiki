@@ -117,10 +117,10 @@ RPI4: `PLATFORM=rpi4-64-dmx`
 
 `PLATFORM=osx-x86`
 
-## Generic x86-64 target, 64-bit, SDL2 (experimental, no JIT support)
+## Generic x86-64 target, 64-bit, SDL2 (JIT support only in Preview versions)
 
 `PLATFORM=x86-64`
 
-## Generic RISC-V target, 64-bit, SDL2 (experimental, no JIT support)
+## Generic RISC-V target, 64-bit, SDL2 (no JIT support)
 
 `PLATFORM=riscv64`
