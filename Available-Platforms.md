@@ -103,11 +103,11 @@ RPI2: `PLATFORM=rpi2-sdl2`
 
 `PLATFORM=s812`
 
-## MacOS X, M1, 64-bit, SDL2 (experimental, no JIT support) - Requirements: https://github.com/BlitterStudio/amiberry/wiki/Compiling-for-macOS
+## MacOS, Apple Silicon, 64-bit, SDL2 (no JIT support) - Requirements: https://github.com/BlitterStudio/amiberry/wiki/Compiling-for-macOS
 
 `PLATFORM=osx-m1`
 
-## MacOS X, x86-64, 64-bit, SDL2 (experimental, no JIT support) - Requirements: https://github.com/BlitterStudio/amiberry/wiki/Compiling-for-macOS
+## MacOS, x86-64, 64-bit, SDL2 (no JIT support) - Requirements: https://github.com/BlitterStudio/amiberry/wiki/Compiling-for-macOS
 
 `PLATFORM=osx-x86`
 
