@@ -33,12 +33,6 @@ RPI3: `PLATFORM=rpi3-sdl2`
 
 RPI2: `PLATFORM=rpi2-sdl2`
 
-## Raspberry Pi models, 64-bit, Dispmanx (deprecated)
-
-RPI3: `PLATFORM=rpi3-64-dmx`
-
-RPI4: `PLATFORM=rpi4-64-dmx`
-
 ## OrangePi (cortex-a7), 32-bit, SDL2
 
 `PLATFORM=orangepi-pc`
