@@ -1,27 +1,40 @@
 # Requirements
 
-* Raspbian Buster or later
-* These extra libraries: `libsdl2-2.0-0 libsdl2-ttf-2.0-0 libsdl2-image-2.0-0 flac mpg123 libmpeg2-4 libserialport0 libportmidi`
-* Your own Amiga Kickstart ROMs. You can use the encrypted Amiga Forever ones as well, if you include the "key.rom" file with them in the same directory.
+* Raspbian Bullseye or later, or macOS if you're running that.
+* These extra libraries: `libsdl2-2.0-0 libsdl2-ttf-2.0-0 libsdl2-image-2.0-0 flac mpg123 libmpeg2-4 libserialport0 libportmidi`. MacOS users need to install these using Homebrew (check installation instructions here: https://github.com/BlitterStudio/amiberry/wiki/Compiling-for-macOS
+* Your own Amiga Kickstart ROMs. You can use the encrypted Amiga Forever ones as well, if you include the "key.rom" file with them in the same directory. Newer versions of Amiga Forever don't include a key, but they require you to run Amiga Forever once, to decrypt them. Copy them over after that step.
 
-# So many targets, which one should I pick?
+# Which version should I pick?
 
-We have several targets available to cover different scenarios.
-You can follow the below guide to choose the right one for you:
+Amiberry nowadays has two versions available: 
 
-### If you're using a Raspberry Pi:
+## **v5.x**
 
-- On 32-bit OS and older Raspberry Pi models, use the Dispmanx target for the best performance. However, it won't work if you have the Full KMS back-end (Dispmanx only works with Legacy and fake KMS). On a 64-bit OS (e.g. Manjaro), the SDL2 version is just as fast.
-- If you want to use Full KMS driver, then you should pick the **SDL2** target instead.
+* Based on WinUAE 4.4.0.
 
-### If you're using another board:
+* Good balance of compatibility and performance (but not perfect).
 
-- Just pick the SDL2 target for your platform
+* Includes "Fast Copper" hack, to speed up certain games that might benefit from it. Might cause glitches elsewhere!
 
-### If your platform doesn't have a dedicated target in the Makefile:
+* Cycle accurate for 68000 mode only, stripped down CPU emulation for other models. Models higher than 020 (030-040) don't use proper CPU cycles, they are just faked using 020 (they still show up as the selected model under emulation, of course). No 68060 support.
 
-- Depending on your platforms architecture (CPU, FPU, GPU), one of the existing SDL2 targets might work for you. You'll have to experiment a bit and see.
+* Includes JIT for ARM (not on MacOS). 
 
-### If you want your platform added in the list of officially supported targets:
+* Recommended for slower hardware (up to RPI4), or if you want JIT for ARM.
 
-- We'd be happy to have Amiberry running on as many devices as possible. Please donate a board for development and we can try to port Amiberry on it!
+## **v6.x (Preview)**
+
+* Based on the latest WinUAE available. 
+
+* Most accurate version, but heavier on CPU requirements than v5.x. 
+
+* Includes full CPU (68000-68060) cycle-accurate emulation, latest chipset emulation updates. 
+
+* JIT for x86_64 (not on MacOS).
+
+* MMU support.
+
+* Debugger (console-based).
+
+* Recommended for all platforms faster than the RPI4, including all macOS and x86_64 platforms
+
