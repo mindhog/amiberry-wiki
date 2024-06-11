@@ -217,7 +217,7 @@ You can use this option to enable Smart Vertical Centering by default.
 
 You can use this option to set the desired Scaling method to use by default.
 
-**Possible values:** -1 (Auto), 0 (Nearest neighbor) or 1 (Linear)
+**Possible values:** -1 (Auto), 0 (Nearest neighbor), 1 (Linear) or 2 (Integer)
 
 **Default value:** `-1`
 
