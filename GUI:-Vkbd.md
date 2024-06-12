@@ -1,4 +1,4 @@
-![PanelVkbd](https://user-images.githubusercontent.com/3877365/220442210-727c065d-7072-4934-a45d-04fb071e4e5d.png)
+![PanelVkbd](https://github.com/BlitterStudio/amiberry/assets/3877365/fc6ce93c-f2c0-437a-ad35-493e36ee1d99)
 
 In this panel, you can configure the various options for Amiberry's On-screen (virtual) keyboard.
 
