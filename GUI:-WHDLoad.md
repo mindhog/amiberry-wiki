@@ -22,4 +22,6 @@ Most of the fields here are read-only, but with a few exceptions.
 
 - Custom Fields: This button allows you to edit the Custom Fields 1-5 that can be included with each slave. A new window will open up, containing the defined fields in the slave itself, and their types.
 
+![image](https://github.com/BlitterStudio/amiberry/assets/3877365/32c341cb-8595-4cb2-9112-1f326157f60e)
+
 - Global options: Here you can configure the global options that the WHDBooter will use. As implied, these will apply to all WHDLoad titles, not just the selected one.
