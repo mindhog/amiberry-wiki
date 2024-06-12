@@ -1,4 +1,4 @@
-![PanelSavestates](https://user-images.githubusercontent.com/3877365/220442154-0600d74a-5744-4b18-a796-693bc64e124e.png)
+![PanelSavestates](https://github.com/BlitterStudio/amiberry/assets/3877365/dc91fb69-07ca-4ee1-9b93-001d685df9b4)
 
 In this panel, you can create new Save States or Load existing ones that you have previously saved.
 
