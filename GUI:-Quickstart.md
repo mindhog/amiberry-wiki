@@ -1,4 +1,4 @@
-![PanelQuickstart](https://user-images.githubusercontent.com/3877365/220186464-1e65a79e-487c-48fa-be1e-96bd9dba34c3.png)
+![PanelQuickstart](https://github.com/BlitterStudio/amiberry/assets/3877365/217cafba-59a6-4a92-80a2-d8862b00023a)
 
 The Quickstart panel allows you to get started with a few basic options quickly, without having to go through every panel for basic settings.
 It will use some sensible defaults based on your options here, instead.
