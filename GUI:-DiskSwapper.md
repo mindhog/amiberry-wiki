@@ -1,4 +1,4 @@
-![PanelDiskSwapper](https://user-images.githubusercontent.com/3877365/220441943-e23a430a-4ee2-4eaa-9789-ea71d6e71303.png)
+![PanelDiskSwapper](https://github.com/BlitterStudio/amiberry/assets/3877365/b44d778b-f9f9-4c26-a393-fb4dc0105744)
 
 You can use this panel to insert multiple floppy disk images (e.g. ADF files) to the multiple slots, and quickly swap between them with hotkey combinations. The Drive column has a button, which will cycle through the enable Floppy Drives in the current configuration (e.g. DF0, DF1). Setting an entry to a Floppy drive, will insert that disk image to the appropriate drive.
 
