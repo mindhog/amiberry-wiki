@@ -35,6 +35,7 @@
 - [Priority](https://github.com/BlitterStudio/amiberry/wiki/GUI:-Priority)
 - [Savestates](https://github.com/BlitterStudio/amiberry/wiki/GUI:-Savestates)
 - [Virtual Keyboard](https://github.com/BlitterStudio/amiberry/wiki/GUI:-Vkbd)
+- [WHDLoad](https://github.com/BlitterStudio/amiberry/wiki/GUI:-WHDLoad)
 
 ### Inputs & Controls
 - [Setting up Input Controllers](https://github.com/midwan/amiberry/wiki/Setting-up-Input-Controllers)
