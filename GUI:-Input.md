@@ -1,4 +1,4 @@
-![PanelInput](https://user-images.githubusercontent.com/3877365/220441510-5851e993-e37d-455d-b82f-2e66ff7a9ac6.png)
+![PanelInput](https://github.com/BlitterStudio/amiberry/assets/3877365/8245fe0d-0ba2-4f93-a8b4-93d4eecf5b1b)
 
 In this panel, you can configure all the Input options for Amiberry (e.g. Mouse and Gamepad).
 
