@@ -1,4 +1,4 @@
-![PanelAbout](https://user-images.githubusercontent.com/3877365/220183398-6164920f-951e-4b61-8b58-1fca57e8b798.png)
+![PanelAbout](https://github.com/BlitterStudio/amiberry/assets/3877365/1816be40-9ff3-424f-93b4-508b04e955b4)
 
 The About panel contains information about the version of Amiberry, when it was changed, which version of SDL2 it was compiled against and which version it's currently using.
 
