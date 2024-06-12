@@ -1,4 +1,4 @@
-![PanelDisplay](https://github.com/BlitterStudio/amiberry/assets/3877365/d818619b-8476-4935-8af9-1f1a17f0199d)
+![PanelDisplay](https://github.com/BlitterStudio/amiberry/assets/3877365/a9127421-74eb-4651-94a5-2a85c75c5ca2)
 
 
 In this panel, you can configure the various Display options for Amiberry.
@@ -12,20 +12,28 @@ In this panel, you can configure the various Display options for Amiberry.
 - **Fullscreen**: Amiberry will switch resolution and use the configured one set above, in the `Fullscreen` dropdown. This is useful if you want to use a different resolution that the one you are currently running under on Linux/MacOS.
 - **Full-window**: Amiberry will use the native resolution currently configured, and open a full-window scaled to fill the whole picture. This is usually the best option in most cases.
 
-- **Width**: Set the emulated screen width, in pixels. Even though there is a slider to help you easily set the most common values, you can also type any value you want in the textbox next to it.
-- **Height**: Set the emulated screen height, in pixels. As in width, you can use the slider but you can also type in any value you want in the textbox, as well.
+- **Manual Crop**: If enabled, allows you to manually crop the image width and height, along with any offsets necessary.
+- **Width**: Set the emulated screen width, in pixels. Even though there is a slider to help you easily set the most common values, you can also type any value you want in the textbox next to it. Only enabled if Manual Crop is selected.
+- **Height**: Set the emulated screen height, in pixels. As in width, you can use the slider but you can also type in any value you want in the textbox, as well. Only enabled if Manual Crop is selected.
 
 - **Auto Crop**: This feature enables a special function in Amiberry, which will try to detect the drawn width/height for each frame, and crop the image to those values accordingly. The result is that you can eliminate black borders that appear in some games/demos, which didn't use the full width/height of the screen. However, please keep in mind that this is not possible in all situations and it may show incorrect results in some cases. You can also assign this function to a custom control, and use it once with a press of a button, instead of having it permanently turned on here.
 
 - **Borderless**: Only useful in a graphical environment (i.e. not when running in console). This will make the Amiberry window Borderless, with no window controls around it.
 
-- **VSync**: enabling VSync will use the refresh rate of your monitor to do screen updates. This might reduce tearing, but requires that your monitor supports the same refresh rate that's being emulated (e.g. 50Hz for PAL).
+- **VSync**: Amiberry uses V-Sync internally always, to sync to your monitor's refresh rate. This option will only change this status internally, in the emulated environment.
 
-- **H. Offset / V. Offset**: These options allow you to manually fine-tune the offset of the generated screen, both horizontally and vertically. It might be useful in cases where you don't want to use Centering, but instead manually adjust where the image is shown.
+- **H. Offset / V. Offset**: These options allow you to manually fine-tune the offset of the generated screen, both horizontally and vertically. It might be useful in cases where you don't want to use Centering, but instead manually adjust where the image is shown. Only enabled if Manual Crop is selected.
 
-- **Scaling Method**: This option allows you to select which scaling method Amiberry will use, when scaling the native resolutions to full screen. The available options are: `Auto` (automatically choose between `Pixelated` and `Smooth`, depending on the aspect ratio of the resolution. If it can be shown without distortion using `Pixelated`, it will prefer that), `Pixelated` (use nearest neighbor scaling always) or `Smooth` (use linear scaling always).
+- **Scaling Method**: This option allows you to select which scaling method Amiberry will use, when scaling the native resolutions to full screen. The available options are: 
 
-- **Resolution**: This option determines how the lines will be drawn for native modes. The default option is `HighRes`, which is the normal mode of operation. You can change it to `LowRes` or `SuperHiRes` instead.
+* `Auto` (automatically choose between `Pixelated` and `Smooth`, depending on the aspect ratio of the resolution. If it can be shown without distortion using `Pixelated`, it will prefer that)
+* `Pixelated` (Nearest neighbor scaling) 
+* `Smooth` (Linear scaling)
+* `Integer` (Integer scaling)
+
+- **Resolution**: This option determines the horizontal resolution used when drawing the native screen. The default option is `HighRes`, which is the normal mode of operation. You can change it to `LowRes` or `SuperHiRes` instead.
+
+- **Res. Autoswitch**: This option allows you to have Amiberry change the Horizontal and Vertical resolution options automatically, depending on what is currently being used in the emulation. For example, if a LowRes mode is opened, it will change the `Resolution` option to `LowRes` accordingly. If an Interlaced mode is opened, it will switch on `Double Line` mode automatically. When this option is enabled, the manual selection of `Line mode` is not possible. Enable this option along with Auto-Crop, for the best Integer Scaling results.
 
 - **Blacker than black**: Even though the name is a bit misleading, this has been kept for consistency with WinUAE. This option boosts the gamma for the black areas, so that the border around them will look darker.
 
