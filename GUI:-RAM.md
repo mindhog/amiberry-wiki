@@ -1,4 +1,4 @@
-![PanelRAM](https://user-images.githubusercontent.com/3877365/220436702-35b47195-6b3c-4910-9ed3-944849013290.png)
+![PanelRAM](https://github.com/BlitterStudio/amiberry/assets/3877365/65f005f2-e84f-4057-8d4f-076d7cb25ff1)
 
 In this panel, you can configure the various RAM options for the emulated system.
 
@@ -11,3 +11,7 @@ In this panel, you can configure the various RAM options for the emulated system
 - **Motherboard Fast RAM**: Some Amiga models had on-board memory as well. Here you can set how much of that you want to allocate, if any.
 
 - **Processor slot Fast RAM**: Big-box Amigas supported Fast RAM on the Processor slot as well, up to 128MB. You can allocate that here.
+
+### For v6.x only
+
+- **32-bit Chip RAM**: This never existed for actual Amiga hardware, but you can enable it for emulation.
