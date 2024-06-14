@@ -1,8 +1,8 @@
-## Description
-Amiberry includes a generic config file named `amiberry.conf`, which controls several default options that apply before/without loading a specific `.uae` config.
+# Description
+Amiberry includes a generic config file named `amiberry.conf`, which controls several default options that apply before/without loading a specific `.uae` config. The contents of `.uae` files are loaded after this, so they can always override what is specified here.
 
 ## Location
-The `amiberry.conf` file is distributed with the release packages of Amiberry, but it's also recreated by Amiberry itself when you use the "Scan for ROMs" function or when it Quits. It's located in the `<amiberry>/conf/` directory, where `<amiberry>` is where you have the binary located.
+The `amiberry.conf` file is distributed with the release packages of Amiberry, but it's also recreated by Amiberry itself when you use the "Scan for ROMs" function or when it Quits. By default, it's located in the `<amiberry>/conf/` directory, where `<amiberry>` is where you have the binary located.
 
 ## Options
 Below is a description of what options are available, what values they accept and what their purpose is:
@@ -222,6 +222,18 @@ You can use this option to set the desired Scaling method to use by default.
 **Default value:** `-1`
 
 **Example:** `default_scaling_method=0` to enable Nearest neighbor scaling by default
+
+***
+
+### **`default_gfx_autoresolution`**
+
+You can use this option to control the state of the Resolution Auto-Switch option, by default.
+
+**Possible values:** 0 (Disabled), 1 (Always On), 33 (33%), 66 (66%).
+
+**Default value:** `0`
+
+**Example:** `default_gfx_autoresolution=1` to enable the feature by default
 
 ***
 
