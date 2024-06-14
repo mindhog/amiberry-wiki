@@ -12,6 +12,8 @@ Amiberry has support for Integer Scaling since versions 6.3.3 and 5.7.3
 
 ## How to enable Integer Scaling in Amiberry
 
+![DisplayPanel](https://github.com/BlitterStudio/amiberry/assets/3877365/a22cad90-e0d4-4abc-aa41-287170b5f16d)
+
 To enable Integer Scaling in Amiberry, it's enough to choose the relevant option from the Display panel -> Scaling method. However, there are a few more options you can use, to get the best results out of this method:
 
 * Enable `Integer` as the scaling method, in Display -> Scaling method. This can also be set as the default option if you want, by modifying the relevant option in `amiberry.conf`: set `default_scaling_method=2` there.
