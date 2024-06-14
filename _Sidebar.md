@@ -6,6 +6,7 @@
 - [Frequently Asked Questions](https://github.com/midwan/amiberry/wiki/FAQ)
 - [Default Options](https://github.com/midwan/amiberry/wiki/Amiberry.conf-options)
 - [Supported Platforms](https://github.com/midwan/amiberry/wiki/Available-Platforms)
+- [How to enable Integer Scaling](https://github.com/BlitterStudio/amiberry/wiki/Howto:-Enable-Integer-Scaling)
 
 ### Loading Amiga Programs
 - [WHDLoad auto-booting](https://github.com/midwan/amiberry/wiki/WHDLoad-Auto-booting)
