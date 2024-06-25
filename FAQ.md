@@ -160,12 +160,11 @@ git submodule update --init
 make capsimg
 ```
 
-If all went well, you should have the library file compiled in the current directory:
+If all went well, you should have the library file compiled and copied in the `plugins` directory:
 
 `capsimg.so`
 
-You will need to copy the file above into the same directory your **amiberry** binary is located, so it can open it on startup.
-
-E.g. if you're running RetroPie: `sudo cp capsimg.so /opt/retropie/emulators/amiberry/`
+Please note that older versions of Amiberry expected this file in the same location as the `amiberry` binary.
+That is no longer the case, as all such external libraries now go in the `plugins` directory.
 
 Start the emulator and try to load IPF images as disks (either from the Quickstart or the Floppy panels).
