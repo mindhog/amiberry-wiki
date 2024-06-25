@@ -157,12 +157,21 @@ Go in the directory where you have cloned the amiberry sources, then follow this
 ```
 sudo apt install autoconf  
 git submodule update --init  
-make capsimg
+cd external/capsimg
+./bootstrap
+./configure
+make
 ```
 
-If all went well, you should have the library file compiled and copied in the `plugins` directory:
+If all went well, you should have the library file compiled:
 
 `capsimg.so`
+
+Now you just need to copy it into the `plugins` directory:
+
+```
+cp capsimg.so ../../plugins
+```
 
 Please note that older versions of Amiberry expected this file in the same location as the `amiberry` binary.
 That is no longer the case, as all such external libraries now go in the `plugins` directory.
