@@ -148,32 +148,6 @@ Note: Scanlines requires that Line Doubling is also enabled, which will cause a 
 **A:** But it works when using the fkms driver, right? Install `pulseaudio` and reboot.
  
 ## **Q: How to I enable support for IPF files**
-**A:** In order to do this, Amiberry needs an external library (capsimg). 
-If you have downloaded a pre-compiled release, the library is already included in the archive.
-But if you have compiled Amiberry from source yourself, you may be missing it.
-You can follow these steps to build that library manually:
-
-Go in the directory where you have cloned the amiberry sources, then follow this:
-```
-sudo apt install autoconf  
-git submodule update --init  
-cd external/capsimg
-./bootstrap
-./configure
-make
-```
-
-If all went well, you should have the library file compiled:
-
-`capsimg.so`
-
-Now you just need to copy it into the `plugins` directory:
-
-```
-cp capsimg.so ../../plugins
-```
-
-Please note that older versions of Amiberry expected this file in the same location as the `amiberry` binary.
-That is no longer the case, as all such external libraries now go in the `plugins` directory.
-
-Start the emulator and try to load IPF images as disks (either from the Quickstart or the Floppy panels).
+**A:** In order to do this, Amiberry needs an external library (libcapsimage). 
+If you have downloaded a pre-compiled release, the library is already included in the archive, under the `plugins` directory.
+If you're building from source, the Makefile and CMakeLists.txt will automatically build this for you, and place it where it's expected.
