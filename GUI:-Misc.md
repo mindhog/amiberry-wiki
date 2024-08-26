@@ -6,7 +6,7 @@ In this panel, you can control various emulator options that didn't fit in any o
 - **Untrap = middle button**: This option enables the use of the mouse middle button to release control of the mouse pointer, in Amiberry. If you enable this, the middle mouse button cannot be used under AmigaOS, however. It will always release the mouse.
 - **Show GUI on startup**: This option controls if the GUI should be shown on startup, when a configuration is loaded. If you want to start emulating immediately when loading a config file, you can disable this option. This is useful if you launch Amiberry from the command line, passing a parameter of a config file to load.
 - **Always on top**: Sets the Amiberry window to be always on top of other windows.
-- **GUI Always on top**: Sets the Amiberry GUI window to be always on top of other windows.
+- **GUI Always on top**: Sets the Amiberry GUI window to be always on top of other windows. When using Fullscreen mode in X11, enable this option to promote the GUI window
 - **Synchronize clock**: Syncs the Amiga clock to the host time
 - **One second reboot pause**: This option inserts a one-second delay, during reboots. Useful if the emulation is too fast for you, and you want to enter the Early Startup Menu by holding down both mouse buttons, for example.
 - **Faster RTG**: This option will skip parts of the custom chipset emulation, when RTG modes are active. This will help performance with RTG modes, and it's enabled by default.
