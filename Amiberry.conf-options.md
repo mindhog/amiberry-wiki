@@ -46,7 +46,7 @@ Controls if Amiberry should open each config file and read the Description field
 
 ### **`write_logfile`**
 
-If set to `yes`, Amiberry will attempt to write a logfile named `amiberry_log.txt` with information during normal operation. This is mostly useful for debugging and troubleshooting purposes. The logfile will be written in the same directory Amiberry is in, so make sure the user has permissions to create a new file there (otherwise it will silently fail to create it).
+If set to `yes`, Amiberry will attempt to write a logfile named `amiberry_log.txt` with information during normal operation. This is mostly useful for debugging and troubleshooting purposes. The logfile will be written in the configured directory (see paths below).
 
 **Possible values:** `yes` or `no`
 
