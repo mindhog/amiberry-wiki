@@ -38,7 +38,7 @@ export SDL_VIDEODRIVER=kmsdrm,wayland,x11
 If you prefer to switch to X11 instead, you can do that by going to raspi-config -> 6 Advanced Options  -> Wayland -> W1 X11     Openbox window manager with X11 backend.
 
 ## **Q: I'm getting a black screen when starting emulation, on Debian Bookworm. What can I do?**
-**A:** There seems to be a problem with Debian Bookworm on the Raspberry Pi platform, when the SDL2 multi-threaded option is enabled. You can disable that option for now, until a solution becomes available, by setting `use_sdl2_render_thread=no` in the `amiberry.conf` file.
+**A:** There seems to be a problem with Debian Bookworm on the Raspberry Pi platform, when the SDL2 multi-threaded option is enabled. You can disable that option by setting `use_sdl2_render_thread=no` in the `amiberry.conf` file. Note: Newer versions of Amiberry no longer have that option, after the issues it caused.
 
 ## **Q: I have a Competition Pro joystick but the mapping doesn't seem to be correct. What can I do?**
 
