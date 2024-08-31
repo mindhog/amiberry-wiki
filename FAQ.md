@@ -2,7 +2,9 @@
 
 ## **Q: Where does Amiberry look for it's files? Can I change that?**
 **A:** Amibery has traditionally behaved as a "Portable" app, meaning that it was designed to expect everything under the same directory. The startup path would determine where it would look for all the required sub-dirs and files (e.g. `data`, `conf` etc.).
+
 This has changed since versions 5.7.4 and 6.3.4. The `data` folder is now handled separately from the `home` folder, instead of expecting everything under the same path. There is still the default mechanism of a Portable app as a fallback, of course (so no breaking changes).
+
 Specifically, this is the logic that Amiberry follows on startup, to initialize the paths:
 
 For the DATA folder (where the `data` folder and sub-dirs reside)
