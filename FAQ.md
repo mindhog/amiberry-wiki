@@ -1,5 +1,21 @@
 # Frequently Asked Questions
 
+## **Q: Where does Amiberry look for it's files? Can I change that?**
+**A:** Amibery has traditionally behaved as a "Portable" app, meaning that it was designed to expect everything under the same directory. The startup path would determine where it would look for all the required sub-dirs and files (e.g. `data`, `conf` etc.).
+This has changed since versions 5.7.4 and 6.3.4. The `data` folder is now handled separately from the `home` folder, instead of expecting everything under the same path. There is still the default mechanism of a Portable app as a fallback, of course (so no breaking changes).
+Specifically, this is the logic that Amiberry follows on startup, to initialize the paths:
+
+For the DATA folder (where the `data` folder and sub-dirs reside)
+- If an ENV variable named `AMIBERRY_DATA_DIR` is set, it will check if that contains the `data` folder, and if so, use it.
+- If there is no such ENV variable set, it will next look at the standard `/usr/share/amiberry` directory, for a `data` folder. If found, that will be used.
+- If the above check also fails, it will also check if the `XDG_DATA_HOME` ENV variable is set, and use that if found.
+- Finally, if all the above fail, it will use the fallback method of expecting everything under the current directory (Portable mode).
+
+For the HOME folder (where user-configurable files and folders reside, like `conf`, `floppies`, `controllers`, `whdboot` etc.)
+- If an ENV variable named `AMIBERRY_HOME_DIR` is set, it will be used as the home directory.
+- If the above doesn't exist, it will look for `$HOME/.amiberry` instead. If that exists, it will be used.
+- Finally, if all the above fail, it will use the fallback method of expecting everything under the current directory (Portable mode).
+
 ## **Q: On Debian Bookworm, the performance when running in Full-Window is terrible. But it's much faster in Windowed mode. What is going on?**
 **A:** This is due to SDL2's choice of back-ends. The current versions seem to prefer X11, even when Wayland is used in the system (Bookworm is using Wayland by default). You can override this manually, by telling SDL2 to use a specific back-end, or change the order of priority it should use. Alternatively, you can switch to X11 instead of Wayland (read further to see how to do that).
 
@@ -124,9 +140,6 @@ Note: Scanlines requires that Line Doubling is also enabled, which will cause a 
 
 ## **Q: I get a black screen as soon as I start Amiberry (Raspberry Pi). Why?**
 **A:** You're using the kms driver, while amiberry is compiled for DispmanX. Either recompile amiberry for sdl2 or change from kms to fkms in `config.txt`
-
-## **Q: Can I change the directory Amiberry will look for its data files?**
-**A:** Yes, if you set the environment variable `EXTERNAL_FILES_DIR` to any valid path, Amiberry will automatically use that to lookup the required subdirectories, instead of the current dir you started it from.
 
 ## **Q: Mac OS M1 App is broken or it says it is not compatible. Why?**
 **A:** The binary is not broken, but Apple OS does for some strange reason not allow non-signed apps to be run if you download it with a browser. There are two workarounds: Download the zip file with wget or run "xattr -rd com.apple.quarantine Amiberry.app". Also, make sure you're using the latest and macOS and that it is up to date. 
