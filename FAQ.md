@@ -10,7 +10,7 @@ Specifically, this is the logic that Amiberry follows on startup, to initialize 
 For the DATA folder (where the `data` folder and sub-dirs reside)
 - If an ENV variable named `AMIBERRY_DATA_DIR` is set, it will check if that contains the `data` folder, and if so, use it.
 - If there is no such ENV variable set, it will next look at the standard `/usr/share/amiberry` directory, for a `data` folder. If found, that will be used.
-- If the above check also fails, it will also check if the `XDG_DATA_HOME` ENV variable is set, and use that if found.
+- If the above check also fails, it will then look for the `XDG_DATA_HOME` ENV variable and if set, use that.
 - Finally, if all the above fail, it will use the fallback method of expecting everything under the current directory (Portable mode).
 
 For the HOME folder (where user-configurable files and folders reside, like `conf`, `floppies`, `controllers`, `whdboot` etc.)
