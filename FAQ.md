@@ -18,6 +18,9 @@ For the HOME folder (where user-configurable files and folders reside, like `con
 - If the above doesn't exist, it will look for `$HOME/.amiberry` instead. If that exists, it will be used.
 - Finally, if all the above fail, it will use the fallback method of expecting everything under the current directory (Portable mode).
 
+This standardizes the behavior as a normal Linux application, still allows the possibility to manually override the default locations, and remains backwards compatible with the Portable mode as before.
+Note: keep in mind that the rest of the paths are all configurable inside `amiberry.conf` itself, so the above are only used until Amiberry loads that file and the settings contained there, or as the default values (e.g. when that file doesn't yet exist).
+
 ## **Q: On Debian Bookworm, the performance when running in Full-Window is terrible. But it's much faster in Windowed mode. What is going on?**
 **A:** This is due to SDL2's choice of back-ends. The current versions seem to prefer X11, even when Wayland is used in the system (Bookworm is using Wayland by default). You can override this manually, by telling SDL2 to use a specific back-end, or change the order of priority it should use. Alternatively, you can switch to X11 instead of Wayland (read further to see how to do that).
 
