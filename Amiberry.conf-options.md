@@ -543,6 +543,18 @@ This setting is used by the WHDLoad booter function, to enable running AmiQuit a
 
 ***
 
+### **`use_jst_instead_of_whd`**
+
+This setting allows you to switch from WHDLoad to JST, as the binary to launch WHDLoad titles. This can be useful in case you prefer to use that alternative. Keep in mind some options are not supported under JST, so the startup-sequence generated will be slightly different, to compensate.
+
+**Possible values:** yes/no
+
+**Default value:** `no`
+
+**Example:** `use_jst_instead_of_whd=yes`
+
+***
+
 ### **`disable_shutdown_button`**
 
 This setting controls if the Shutdown button in the GUI should be Disabled or not.
