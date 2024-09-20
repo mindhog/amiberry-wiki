@@ -147,7 +147,7 @@ Note: Scanlines requires that Line Doubling is also enabled, which will cause a 
 **A:** You're using the kms driver, while amiberry is compiled for DispmanX. Either recompile amiberry for sdl2 or change from kms to fkms in `config.txt`
 
 ## **Q: Mac OS M1 App is broken or it says it is not compatible. Why?**
-**A:** The binary is not broken, but Apple OS does for some strange reason not allow non-signed apps to be run if you download it with a browser. There are two workarounds: Download the zip file with wget or run "xattr -rd com.apple.quarantine Amiberry.app". Also, make sure you're using the latest and macOS and that it is up to date. 
+**A:** The binary is not broken, but Apple OS does for some strange reason not allow non-signed apps to be run if you download it with a browser. There are two workarounds: Download the zip file with wget or run "xattr -rd com.apple.quarantine Amiberry.app". Also, make sure you're using the latest macOS and that it is up to date. 
 
 ## **Q: What is KMSDRM and should I use it?**
 **A:** KMSDRM makes it possible to run Amiberry in console, without running X11 or Wayland. It might squeeze a little bit of extra performance. That said, the performance gain from running in KMSDRM is neglectable for most use cases. You'll probably wont see the difference unless you're running a benchmark or do rendering on the emulated Amiga. 
