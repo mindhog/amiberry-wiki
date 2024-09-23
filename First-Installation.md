@@ -1,14 +1,14 @@
 # Requirements
 
-* Any recent Linux OS (Debian Bullseye or later), or macOS for Apple hardware (x86/apple silicon) if you're running that.
-* These extra libraries: `libsdl2-2.0-0 libsdl2-ttf-2.0-0 libsdl2-image-2.0-0 flac mpg123 libmpeg2-4 libserialport0 libportmidi`. MacOS users need to install these using Homebrew (check installation instructions here: https://github.com/BlitterStudio/amiberry/wiki/Compiling-for-macOS
+* Any recent Linux OS (Debian Bullseye or later), or macOS for Apple hardware (intel/Apple Silicon).
+* Amiberry uses these extra libraries: `libsdl2-2.0-0 libsdl2-ttf-2.0-0 libsdl2-image-2.0-0 flac mpg123 libmpeg2-4 libserialport0 libportmidi`. MacOS users need to install these using Homebrew (check installation instructions here: https://github.com/BlitterStudio/amiberry/wiki/Compiling-for-macOS. Debian users can use the `.deb` package, which should install all requirements automatically.
 * Your own Amiga Kickstart ROMs. You can use the encrypted Amiga Forever ones as well, if you include the "key.rom" file with them in the same directory. Newer versions of Amiga Forever don't include a key, but they require you to run Amiga Forever once, to decrypt them. Copy them over after that step.
 
 # Which version should I pick?
 
 Amiberry nowadays has two versions available: 
 
-## **v5.x**
+## **Amiberry-Lite**
 
 * Based on WinUAE 4.4.0.
 
@@ -22,7 +22,7 @@ Amiberry nowadays has two versions available:
 
 * Recommended for slower hardware (up to RPI4), or if you want JIT for ARM.
 
-## **v6.x (Preview)**
+## **Amiberry**
 
 * Based on the latest WinUAE available. 
 
