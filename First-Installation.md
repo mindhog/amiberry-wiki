@@ -22,6 +22,8 @@ Amiberry nowadays has two versions available:
 
 * Recommended for slower hardware (up to RPI4), or if you want JIT for ARM.
 
+* This version lives in a separate repository: https://github.com/BlitterStudio/amiberry-lite
+
 ## **Amiberry**
 
 * Based on the latest WinUAE available. 
@@ -38,3 +40,4 @@ Amiberry nowadays has two versions available:
 
 * Recommended for all platforms faster than the RPI4, including all macOS and x86_64 platforms
 
+* This version can be found on the main repository: https://github.com/BlitterStudio/amiberry
