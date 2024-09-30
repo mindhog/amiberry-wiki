@@ -1,6 +1,6 @@
 Starting with Amiberry v5.0 (actually, from v4.2.0 but that was never released as a binary), there are two macOS targets available:
-- osx-x86 (for Intel macOS)
-- osx-m1 (for Apple Silicon)
+- for Intel macOS
+- for Apple Silicon
 
 Both targets require the same dependencies, so the process for compiling either one of them is identical.
 
