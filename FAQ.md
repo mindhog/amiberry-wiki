@@ -10,7 +10,7 @@ Specifically, this is the logic that Amiberry follows on startup, to initialize 
 
 For the DATA directory (where the `data` folder and sub-dirs reside)
 - If an ENV variable named `AMIBERRY_DATA_DIR` is set, it will check if that contains the `data` folder, and if so, use it.
-- If there is no such ENV variable set, it will next look at the standard `/usr/share/amiberry` directory, for a `data` folder. If found, that will be used. This is also where the DEB package will install them.
+- If there is no such ENV variable set, it will next look at the standard `/usr/share/amiberry` directory (or any other PREFIX you may have used, if you installed it manually), for a `data` folder. If found, that will be used. This is also where the DEB package will install them.
 - If the above check also fails, it will then look for the `XDG_DATA_HOME` ENV variable and if set, use that.
 - Finally, if all the above checks failed, it will use the fallback method of expecting everything under the current directory + `/data`.
 
@@ -28,8 +28,7 @@ For the CONFIG directory (where the application configs are saved, what used to 
 
 For the PLUGINS directory (where any extra plugin libraries are placed, like capsimage and libfloppybridge)
 - If an ENV variable named `AMIBERRY_PLUGINS_DIR` is found, it will be used.
-- Otherwise, if `/usr/local/lib/amiberry/` is found, it will be used. This is useful if you compile and install it locally, using CMake.
-- Otherwise, if `/usr/lib/amiberry/` is found, it will be used. This is the location the .DEB package will use, and the most common scenario.
+- Otherwise, it will use the LIB prefix used during installation - by default that would be `/usr/local/lib/amiberry` if you installed it locally, or `/usr/lib/amiberry/` if you used the .DEB package to install it.
 - Otherwise, if the ENV varialbe `HOME` is found, it will use that and create a sub-directory `/Amiberry/plugins` under it.
 - In the unlikely scenario that all the above checks failed, it will use the fallback of expecting it under the current directory + `/plugins`.
 
