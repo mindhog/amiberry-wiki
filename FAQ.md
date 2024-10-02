@@ -140,11 +140,11 @@ Note: Scanlines requires that Line Doubling is also enabled, which will cause a 
 
 **A:** This is due to a known bug in libdrm (https://bugs.launchpad.net/raspbian/+bug/1656930). It's harmless and you can ignore it.
 
-## **Q: Mac OS App is "damaged" or it says it is not compatible. Why? **
+## **Q: Mac OS App is "damaged" or it says it is not compatible. Why?**
 
 **A:** The binary is not broken, but Apple OS does not allow apps that don't come from a "recognized developer" to be run if you download it with a browser. You can whitelist the app manually, however. Open a console and run `xattr -rd com.apple.quarantine Amiberry.app`.
 
-## **Q: What is KMSDRM and should I use it? **
+## **Q: What is KMSDRM and should I use it?**
 
 **A:** KMSDRM makes it possible to run Amiberry in console, without running X11 or Wayland. It might squeeze a little bit of extra performance. That said, the performance gain from running in KMSDRM is neglectable for most use cases. You'll probably wont see the difference unless you're running a benchmark or do rendering on the emulated Amiga. 
 
