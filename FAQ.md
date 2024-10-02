@@ -52,7 +52,7 @@ export SDL_VIDEODRIVER=kmsdrm,wayland,x11
 
 If you prefer to switch to X11 instead, you can do that by going to raspi-config -> 6 Advanced Options  -> Wayland -> W1 X11     Openbox window manager with X11 backend.
 
-## **Q: I have a Competition Pro joystick, but the mapping doesn't seem to be correct. What can I do? **
+## **Q: I have a Competition Pro joystick, but the mapping doesn't seem to be correct. What can I do?**
 
 **A:** The below is only an issue with older versions of Amiberry. Amiberry v5.x or newer already includes the correct mapping in the controllers file.
 Starting with v4.x of Amiberry, we use SDL2's "gamecontrollerdb.txt" file for mappings of known controllers. It seems that the Competition Pro is re-using a gamepad USB ID, so it gets an incorrect mapping from that file. To fix the problem, you'll need to edit the file `conf/gamecontrollerdb.txt` with a text editor, and find the line starting with the following ID:
