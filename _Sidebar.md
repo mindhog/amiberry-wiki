@@ -6,7 +6,6 @@
 - [Compiling from source](https://github.com/BlitterStudio/amiberry/wiki/Compile-from-source)
 - [Frequently Asked Questions](https://github.com/midwan/amiberry/wiki/FAQ)
 - [Default Options](https://github.com/midwan/amiberry/wiki/Amiberry.conf-options)
-- [Supported Platforms](https://github.com/midwan/amiberry/wiki/Available-Platforms)
 - [How to enable Integer Scaling](https://github.com/BlitterStudio/amiberry/wiki/Howto:-Enable-Integer-Scaling)
 
 ### Loading Amiga Programs
