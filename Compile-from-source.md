@@ -49,6 +49,8 @@ Or combine it with a PREFIX to install it in a specific directory (the default i
 
       sudo cmake --install build --prefix /usr
 
+Note: look above regarding the `CMAKE_INSTALL_PREFIX`, as when you built Amiberry it will include that path. You'll probably want to use the same value here, otherwise you'll be installing the files in a different directory than the one it will be looking for.
+
 ### Packaging
 
 The following will create both a TAR.GZ archive and DEB package for Debian-based distros, or a DMG package on macOS:
