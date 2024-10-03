@@ -3,6 +3,7 @@
 - [RetroPie Installation](https://github.com/midwan/amiberry/wiki/Using-Amiberry-with-RetroPie---Installation-and-Setup)
 - [Kickstart ROMs (BIOS)](https://github.com/midwan/amiberry/wiki/Kickstart-ROMs-(BIOS))
 - [Upgrading to the latest version](https://github.com/midwan/amiberry/wiki/Upgrading-to-the-latest-version)
+- [Compiling from source](https://github.com/BlitterStudio/amiberry/wiki/Compile-from-source)
 - [Frequently Asked Questions](https://github.com/midwan/amiberry/wiki/FAQ)
 - [Default Options](https://github.com/midwan/amiberry/wiki/Amiberry.conf-options)
 - [Supported Platforms](https://github.com/midwan/amiberry/wiki/Available-Platforms)
