@@ -33,7 +33,7 @@ You can also use Ninja, if you prefer:
 
 Note: The default install PREFIX that CMake uses, is `/usr/local/`. Amiberry will use that internally, so if you want to change it, you should specify one during the configure stage. 
 
-E.g. for installing things under `/usr`, like the DEB package does, you should use:
+E.g. for installing things under `/opt`, like the DEB package does, you should use:
 
 ```
 cmake -B build -G Ninja -DCMAKE_INSTALL_PREFIX=/usr && cmake --build build
@@ -47,9 +47,7 @@ You can use the following command to install Amiberry locally:
 
 Or combine it with a PREFIX to install it in a specific directory (the default is /usr/local/):
 
-      sudo cmake --install build --prefix /usr
-
-Note: look above regarding the `CMAKE_INSTALL_PREFIX`, as when you built Amiberry it will include that path. You'll probably want to use the same value here, otherwise you'll be installing the files in a different directory than the one it will be looking for.
+      sudo cmake --install build --prefix /opt
 
 ### Packaging
 
