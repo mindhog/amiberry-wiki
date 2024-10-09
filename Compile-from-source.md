@@ -55,6 +55,12 @@ Or combine it with a PREFIX to install it in a specific directory (the default i
 
 ### Packaging
 
-The following will create both a TAR.GZ archive and DEB package for Debian-based distros, or a DMG package on macOS:
+There are currently several packaging options configured:
+- tar.gz archive
+- DragNDrop DMG image (macOS only)
+- DEB package (Linux only)
+- RPM package (Linux only)
 
-    cpack --config build/CPackConfig.cmake
+By default, all the available packaging options for the platform will be built, unless you request a specific one. If you only want a specific one, use the `-G <package>` parameter. For example, the following will only build the `DEB` package on Linux:
+
+    cpack --config build/CPackConfig.cmake -G DEB
