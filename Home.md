@@ -4,6 +4,10 @@
 
 **Amiberry** is an optimized Amiga emulator for Linux, designed originally for low-powered ARM-based SoC devices (like the Raspberry Pi). Nowadays, it has grown to be ported to a multitude of devices, including macOS (x86_64 and Apple Silicon).
 
+AmiKit uses Amiberry to offer you a modern retro experience:
+
+![Screenshot_2021-01-13_09-20-55](https://github.com/user-attachments/assets/79586083-be34-4002-a19a-dbed7582d1d0)
+
 Amiberry's GUI is designed to be similar to that of WinUAE, but with some differences where needed:
 
 ![Amiberry-GUI-Quickstart](https://github.com/BlitterStudio/amiberry/assets/3877365/399ca178-18a1-4e1a-ab7b-9163d5835b51)
