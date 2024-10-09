@@ -64,3 +64,5 @@ There are currently several packaging options configured:
 By default, all the available packaging options for the platform will be built, unless you request a specific one. If you only want a specific one, use the `-G <package>` parameter. For example, the following will only build the `DEB` package on Linux:
 
     cpack --config build/CPackConfig.cmake -G DEB
+
+More documentation regarding packaging with CPack can be found [here](https://cmake.org/cmake/help/book/mastering-cmake/chapter/Packaging%20With%20CPack.html).
