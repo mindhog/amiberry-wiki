@@ -53,9 +53,15 @@ Or combine it with a PREFIX to install it in a specific directory (the default i
 
       sudo cmake --install build --prefix /opt
 
+After installation, you may want to update the relevant desktop, mime, and man databases accordingly, since that won't be done from CMake itself. For example (replace `@CMAKE_INSTALL_PREFIX@` with your prefix):
+
+      update-desktop-database
+      update-mime-database "@CMAKE_INSTALL_PREFIX@/share/mime"
+      gtk-update-icon-cache -f -t "@CMAKE_INSTALL_PREFIX@/share/icons/hicolor"
+
 ### Packaging
 
-There are currently several packaging options configured:
+There are currently several packaging options configured with CPack:
 - tar.gz archive
 - DragNDrop DMG image (macOS only)
 - DEB package (Linux only)
