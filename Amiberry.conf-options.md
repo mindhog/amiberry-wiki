@@ -1,8 +1,8 @@
 # Description
-Amiberry includes a generic config file named `amiberry.conf`, which controls several default options that apply before/without loading a specific `.uae` config. The contents of `.uae` files are loaded after this, so they can always override what is specified here.
+Amiberry uses a generic config file named `amiberry.conf`, which controls several default options that apply before/without loading a specific `.uae` config. The contents of `.uae` files are loaded after this, so they can always override what is specified here.
 
 ## Location
-The `amiberry.conf` file is distributed with the release packages of Amiberry, but it's also recreated by Amiberry itself when you use the "Scan for ROMs" function or when it Quits. By default, it's located in the `<amiberry>/conf/` directory, where `<amiberry>` is where you have the binary located.
+The `amiberry.conf` file is created by Amiberry itself when you use the "Scan for ROMs" function or when you quit the application. By default, it's located in the `CONFIG/conf/` directory, where `CONFIG` is the detected CONFIG location (see [here](https://github.com/BlitterStudio/amiberry/wiki/Amiberry-directories) for more details on that).
 
 ## Options
 Below is a description of what options are available, what values they accept and what their purpose is:
