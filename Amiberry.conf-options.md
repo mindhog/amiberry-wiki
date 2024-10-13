@@ -9,16 +9,6 @@ Below is a description of what options are available, what values they accept an
 
 ***
 
-### **`window_scaling`**
-
-This option configures the scaling multiplier of the GUI window. By default, this is set to 1.0, so a normal scaling of 100% is used. It might be useful to increase this for higher resolution monitors (e.g. 4K), if the GUI window appears too small.
-
-**Possible values:** floating point values, like 1.25 (125%), 1.5 (150%, 2.0 (200%) etc.
-
-**Example:** `window_scaling=1.50` (will set window scaling to 150% of the original size)
-
-***
-
 ### **`Quickstart`**
 
 Controls if the Quickstart Panel should be the default, when opening the Amiberry GUI.
