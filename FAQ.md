@@ -1,8 +1,10 @@
 # Frequently Asked Questions
 
-## **Q: Where does Amiberry look for it's files on Linux? Can I change that?**
+## **Q: Where does Amiberry look for its files on Linux? Can I change that?**
 
-**A:** Amiberry has traditionally behaved as a "Portable" app, meaning that it was designed to expect everything under the same directory. The startup path would determine where it would look for all the required sub-dirs and files (e.g. `data`, `conf` etc.). This has changed since versions 5.7.4 and 6.3.4. The `data` folder is now handled separately from the `home` folder, instead of expecting everything under the same path. 
+**A:** Amiberry has traditionally behaved as a "Portable" app, meaning that it was designed to expect everything under the same directory. The startup path would determine where it would look for all the required sub-dirs and files (e.g. `data`, `conf` etc.). This has changed after versions 5.7.4 and 6.3.4. Below, you'll find a detailed description of all the changes.
+
+The `data` folder is now handled separately from the `home` folder, instead of expecting everything under the same path. 
 
 Amiberry is now installed system-wide and can be launched from anywhere. The empty directories that used to be included are now created on startup, _usually_ under the user's HOME directory (see below for exceptions). Shared components are installed system wide.
 
