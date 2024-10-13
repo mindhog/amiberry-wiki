@@ -46,8 +46,8 @@ Instead, this will now be placed under `$XDG_CONFIG_HOME/amiberry/amiberry.conf`
 ### Directories in XDG_DATA_HOME
 
 The following directories are now created inside `$XDG_DATA_HOME` (or `~/.local/share/amiberry` if that variable isn't set):
-- controllers
-- whdboot
+- controllers (the bundled `gamecontrollerdb.txt` is copied in there when this is created)
+- whdboot (the bundled `whdboot` directory is copied there when this is created)
 - savestates
 - ripper
 - inputrecordings
@@ -62,7 +62,7 @@ The following directories are now created in the configured `HOME` path:
 - floppies
 - harddrives
 - cdroms
-- roms
+- roms (the bundled AROS roms are copied in there when this is created)
 - rp9
 As well as the logfile (amiberry.log)
 
