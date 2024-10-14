@@ -49,7 +49,7 @@ You can use the following command to install Amiberry locally:
 
       sudo cmake --install build
 
-Or combine it with a PREFIX to install it in a specific directory (the default is /usr/local/):
+Or combine it with the same PREFIX you used in the configure step, to install it in a specific directory:
 
       sudo cmake --install build --prefix /opt
 
