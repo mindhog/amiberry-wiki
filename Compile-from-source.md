@@ -62,7 +62,7 @@ After installation, you may want to update the relevant desktop, mime, and man d
 ### Packaging
 
 There are currently several packaging options configured with CPack:
-- tar.gz archive
+- TGZ (tar.gz) archive
 - DragNDrop DMG image (macOS only)
 - DEB package (Linux only)
 - RPM package (Linux only)
