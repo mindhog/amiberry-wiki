@@ -4,7 +4,7 @@
 
 You'll need the development version of the required packages. For example, on Debian-based distros:
 
-      sudo apt install cmake libsdl2-dev libsdl2-ttf-dev libsdl2-image-dev libflac-dev libmpg123-dev libpng-dev libmpeg2-4-dev libserialport-dev libportmidi-dev
+      sudo apt install gcc g++ cmake libsdl2-dev libsdl2-ttf-dev libsdl2-image-dev libflac-dev libmpg123-dev libpng-dev libmpeg2-4-dev libserialport-dev libportmidi-dev
 
 On Distros that use RPM instead (e.g. Fedora):
 
