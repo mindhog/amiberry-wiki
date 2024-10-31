@@ -18,7 +18,7 @@ Or if you're using an Arch-based distro (e.g. Manjaro), the relevant packages ar
 
 Under macOS, you will need to install the required libraries using [Homebrew](https://docs.brew.sh/Installation):
 
-        brew install cmake sdl2 mpg123 sdl2_ttf sdl2_image flac libmpeg2 libserialport portmidi libenet dylibbundler wget
+        brew install cmake sdl2 mpg123 sdl2_ttf sdl2_image flac libmpeg2 libserialport portmidi enet dylibbundler wget
 
 ### Clone this repository locally
 
