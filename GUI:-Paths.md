@@ -2,7 +2,7 @@
 
 The Paths panel is where you can configure various paths for Amiberry resources:
 
-- **System ROMs**: The Amiga Kickstart files are by default located under `kickstarts`.
+- **System ROMs**: The Amiga Kickstart files and other expansion ROM files, are by default located under `roms`.
 
 - **Configuration files**: These are located under `conf` by default. This is where your configurations will be stored, but also where Amiberry keeps the special `amiberry.conf` file, which contains the default settings the emulator uses when it starts up.
 
