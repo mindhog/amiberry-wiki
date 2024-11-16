@@ -43,6 +43,10 @@ E.g. for installing things under `/opt`, you should use:
 cmake -B build -G Ninja -DCMAKE_INSTALL_PREFIX=/opt && cmake --build build
 ```
 
+#### Debug build
+By default, the build type is `Release`. If you want to change that to debug, add this to CMake:
+`-DCMAKE_BUILD_TYPE=Debug`
+
 ### Local installation
 
 You can use the following command to install Amiberry locally:
