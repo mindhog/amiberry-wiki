@@ -1,4 +1,4 @@
-![PanelPaths](https://github.com/BlitterStudio/amiberry/assets/3877365/a35372b8-bf3d-4c73-a566-f5aefd82889b)
+![PanelPaths](https://github.com/user-attachments/assets/00ad446e-b615-45ca-a53c-6972ba50a5fc)
 
 The Paths panel is where you can configure various paths for Amiberry resources:
 
