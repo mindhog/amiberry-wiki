@@ -134,7 +134,7 @@ Note: Scanlines requires that Line Doubling is also enabled, which will cause a 
 
 **A:** But it works when using the fkms driver, right? Install `pulseaudio` and reboot.
 
-## **Q: I'm using sway, a tiling window manager, and amiberry doesn't behave as it should
+## Q: I'm using sway, a tiling window manager, and amiberry doesn't behave as it should
 
 **A:** Add this to your config file:
 ```
