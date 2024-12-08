@@ -6,7 +6,7 @@
 
 ## **Q: On Raspberry Pi OS Bookworm, the performance when running in Full-Window is terrible. But it's much faster in Windowed mode. What is going on?**
 
-**A:** This is due to SDL2's choice of back-ends. SDL 2 prefer X11, even when Wayland is used in the system (Raspberry PI OS is using Wayland by default). You can override this manually, by telling SDL2 to use a specific back-end, or change the order of priority it should use. Alternatively, you can switch to X11 instead of Wayland (read further to see how to do that).
+**A:** This is due to SDL2's choice of back-ends. SDL 2 prefer X11, even when Wayland is used (Starting from Raspberry PI OS Bookworm it is using Wayland by default). You can override this manually, by telling SDL2 to use a specific back-end, or change the order of priority it should use. Alternatively, you can switch to X11 instead of Wayland using `rpi-config`).
 
 First, test running Amiberry like this (from the terminal): `SDL_VIDEODRIVER=wayland ./amiberry`
 Does this fix the performance issue while in Full-Window modes? If so, you can make this change apply whenever you login, by doing the following:
@@ -19,7 +19,7 @@ export SDL_VIDEODRIVER=kmsdrm,wayland,x11
 - Press Ctrl-X and then Enter (or Y), to save the changes to the file.
 - Log out and log back in, for the changes to take effect.
 
-If you prefer to switch to X11 instead, you can do that by going to raspi-config -> 6 Advanced Options  -> Wayland -> W1 X11     Openbox window manager with X11 backend.
+This will make SDL first try the kmsdrm backend, then wayland before falling back on x11.
 
 ## **Q: I have a Competition Pro joystick, but the mapping doesn't seem to be correct. What can I do?**
 
@@ -115,7 +115,7 @@ Note: Scanlines requires that Line Doubling is also enabled, which will cause a 
 
 ## **Q: What is KMSDRM and should I use it?**
 
-**A:** KMSDRM makes it possible to run Amiberry in console, without running X11 or Wayland. It might squeeze a little bit of extra performance. That said, the performance gain from running in KMSDRM is neglectable for most use cases. You'll probably wont see the difference unless you're running a benchmark or do rendering on the emulated Amiga. 
+**A:** KMSDRM makes it possible to run Amiberry in console, without running X11 or Wayland. It might squeeze a little bit of extra performance. That said, the performance gain from running in KMSDRM is neglect-able for most use cases. You'll probably wont see the difference unless you're running a benchmark or do rendering on the emulated Amiga. 
 
 ## **Q: When I use Amiberry in KMS the mouse doesn't work. Why? (Raspberry PI OS)**
 
@@ -133,4 +133,10 @@ Note: Scanlines requires that Line Doubling is also enabled, which will cause a 
 ## **Q: Sound doesn't work with KMS (Raspberry Pi OS)**
 
 **A:** But it works when using the fkms driver, right? Install `pulseaudio` and reboot.
+
+## **Q: I'm using sway, a tiling window manager, and amiberry doesn't behave as it should
+**A:** Add this to your config file:
+```
+for_window [app_id="amiberry"] floating enable
+for_window [title="Amiberry GUI"] focus```
  
