@@ -138,5 +138,6 @@ Note: Scanlines requires that Line Doubling is also enabled, which will cause a 
 **A:** Add this to your config file:
 ```
 for_window [app_id="amiberry"] floating enable
-for_window [title="Amiberry GUI"] focus```
+for_window [title="Amiberry GUI"] focus
+```
  
