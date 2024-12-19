@@ -7,7 +7,7 @@ The `System default` checkbox, will instead use whatever audio output device is 
 
 ### Sound emulation
 
-Here you can select if Sound will be Disabled, Disabled but emulated or Enabled. If the selected sound card could not be initialized during startup, Amiberry will automatically disable the sound emulation.
+Here you can select if Sound will be Disabled, Disabled but emulated or Enabled. If the selected sound card could not be initialized during startup, Amiberry will automatically disable the sound emulation. Autoswitching allows the emulator to automatically switch from one mode to another (Enabled/Disabled), depending on whether there is something in the audio buffer or not.
 
 ### Volume
 
