@@ -23,6 +23,8 @@ You can select the Path to the hardfile, and set some of the properties here as 
 
 - **Add Hard Drive**: You can use this button to connect a real HDD (or SDcard or similar) device to the emulated Amiga. This will allow you to connect an Amiga-formatted drive for example, or even any other drive that you can then partition and format from inside Amiberry, if you want. Please note that you will need to have read/write permissions to the device you select here, in order for Amiberry to be able to use it properly.
 
+The controller, unit and type dropdowns, allow you to select the (emulated) device the hard drive will be connected to, inside the emulated environment. One built-in device is provided (`uaehf.device`), along with the available emulated devices (IDE and SCSI, depending on what hardware you've chosen to emulate).
+
 ![PanelHDD-AddHDD](https://user-images.githubusercontent.com/3877365/227314906-dfc0b06e-1f61-4cf8-955c-afca88f4121f.png)
 
 - **Create HardFile**: You can use this button to create a new Hardfile, which you can then attach to the emulated Amiga and use it as a hard drive device.
