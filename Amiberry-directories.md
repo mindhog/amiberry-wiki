@@ -68,6 +68,7 @@ The following directories are now created in the configured `HOME` path:
 - cdroms
 - roms (the bundled AROS roms are copied in there when this is created)
 - rp9
+
 As well as the logfile (amiberry.log)
 
 This standardizes the behavior as a normal Linux application, still allows the possibility to manually override the default locations if necessary.
