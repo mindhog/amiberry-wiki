@@ -2,9 +2,9 @@ The CPU panel as seen in version 5.x
 
 ![PanelCPU_v5](https://github.com/BlitterStudio/amiberry/assets/3877365/59dda504-ad12-4a42-a068-4e02d1630636)
 
-The CPU panel as seen in version 6.x
+The CPU panel as seen in version 7.x
 
-![PanelCPU_v6](https://github.com/BlitterStudio/amiberry/assets/3877365/1fdc40d7-befa-425e-ac34-b949b10393e3)
+![PanelCPU_v7](https://github.com/user-attachments/assets/f322522c-f463-47ba-a470-eeabb0fa4230)
 
 The CPU and FPU panel allow you to configure the specific model of CPU and FPU you wish to emulate. Here, you can also change the speed of the emulated CPU, enable the Just In Time (JIT) compiler for each one (CPU/FPU), enable Cycle-Exact modes and tune the idle timing. This panel is different between versions 5.x and 6.x, since version 6.x has more features implemented.
 
