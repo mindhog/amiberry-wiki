@@ -1,5 +1,4 @@
-![PanelMisc](https://github.com/BlitterStudio/amiberry/assets/3877365/92ee6812-2222-48bd-87ad-bc5476ca6c3c)
-
+![PanelMisc](https://github.com/user-attachments/assets/3929d91e-c7af-4028-9884-04da439418c3)
 
 In this panel, you can control various emulator options that didn't fit in any of the previous panels. Changes made here can be saved to a `.uae` config file and override any defaults that may exist in the `amiberry.conf` file.
 
