@@ -1,4 +1,4 @@
-![PanelExpansions](https://user-images.githubusercontent.com/3877365/220440839-56edc5d8-7b9f-41f9-8f56-31e75a16557d.png)
+![PanelExpansions](https://github.com/user-attachments/assets/bab72122-b47b-4c89-8afc-817040b32df6)
 
 In this panel, you can configure various expansion boards that will be connected to the emulated Amiga.
 
