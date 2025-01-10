@@ -1,4 +1,4 @@
-![PanelConfig](https://user-images.githubusercontent.com/3877365/220188633-5272b592-2a76-48cc-9a5c-bd8d3bdad810.png)
+![PanelConfig](https://github.com/user-attachments/assets/c75bb199-2258-40d2-a5bf-bb67d4be9a99)
 
 The Configurations panel of Amiberry, allows you to see all previously saved configurations you have. You can Load, Save and Delete configurations from this list.
 
