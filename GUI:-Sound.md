@@ -1,4 +1,4 @@
-![PanelSound](https://github.com/BlitterStudio/amiberry/assets/3877365/cd9c0641-f2eb-4a62-9a96-05dda1316f50)
+![PanelSound](https://github.com/user-attachments/assets/5fa225a6-7982-4cad-9e67-46b0f2fff48a)
 
 In this panel you can configure the audio output options of Amiberry.
 
