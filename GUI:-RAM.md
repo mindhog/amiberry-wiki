@@ -1,4 +1,4 @@
-![PanelRAM](https://github.com/BlitterStudio/amiberry/assets/3877365/65f005f2-e84f-4057-8d4f-076d7cb25ff1)
+![PanelRAM](https://github.com/user-attachments/assets/32842274-755b-4cbe-9e08-895bb73f00e1)
 
 In this panel, you can configure the various RAM options for the emulated system.
 
