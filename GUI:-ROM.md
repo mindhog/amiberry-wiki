@@ -1,4 +1,4 @@
-![PanelROM](https://github.com/BlitterStudio/amiberry/assets/3877365/95041edd-8b9b-4339-a2f3-af1aafad9dc6)
+![PanelROM](https://github.com/user-attachments/assets/4739379a-0a12-40a4-aae3-a2067ff58c09)
 
 This panel allows you to control the various options related to ROMs that Amiberry will use.
 
