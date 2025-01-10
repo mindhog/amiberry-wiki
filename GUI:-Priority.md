@@ -1,4 +1,4 @@
-![PanelPrio](https://user-images.githubusercontent.com/3877365/220442070-277630c1-321d-4572-8102-3080c4ee0ad6.png)
+![PanelPrio](https://github.com/user-attachments/assets/b25386b0-d4ca-403e-9a36-fd8de8142051)
 
 In this panel you can configure the task priority for Amiberry, under different scenarios.
 In most cases, the defaults work fine here.
