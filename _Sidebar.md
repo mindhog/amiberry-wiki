@@ -36,6 +36,7 @@
 - [Savestates](https://github.com/BlitterStudio/amiberry/wiki/GUI:-Savestates)
 - [Virtual Keyboard](https://github.com/BlitterStudio/amiberry/wiki/GUI:-Vkbd)
 - [WHDLoad](https://github.com/BlitterStudio/amiberry/wiki/GUI:-WHDLoad)
+- [Themes](https://github.com/BlitterStudio/amiberry/wiki/GUI:-Themes)
 
 ### Inputs & Controls
 - [Setting up Input Controllers](https://github.com/midwan/amiberry/wiki/Setting-up-Input-Controllers)
