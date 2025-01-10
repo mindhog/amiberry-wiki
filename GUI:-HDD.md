@@ -1,4 +1,4 @@
-![PanelHDD](https://user-images.githubusercontent.com/3877365/220440575-630b3cd1-deef-47c7-b2b0-9973a2b953c1.png)
+![PanelHDD](https://github.com/user-attachments/assets/153bd4f3-5fad-47f2-a78c-ed8fd114e670)
 
 In this panel, you can add hard drives (or a CD drive) to the emulated Amiga.
 The drives can be a Directory, a Hardfile or even a real HDD device each.
@@ -6,18 +6,18 @@ Additionally, you can create a new Hardfile with the relevant button here.
 
 - **Add Directory**: You can use this button to select a directory on the filesystem, that will be used as a Hard drive inside the emulated Amiga.
 
-![PanelHDD-AddDir](https://user-images.githubusercontent.com/3877365/227313326-07f18165-3cb4-4f8e-a0c5-8fba8e72f3b2.png)
+![PanelHDD-AddDir](https://github.com/user-attachments/assets/2b3b03f2-da7d-43a3-adba-bd31bceaa9ff)
 
 You can provide the Device name (e.g. DH0:) the Volume Label (e.g. System), and the read/write and bootable properties for the drive here. You can also set the Boot priority (the default is 0). 
 
-![PanelHDD-AddDir-SelectFolder](https://user-images.githubusercontent.com/3877365/227313799-faff9b0c-49dd-4c11-be44-a2fd2c2a1dd9.png)
+![PanelHDD-AddDir-SelectFolder](https://github.com/user-attachments/assets/a2efb66c-4f33-484f-9b38-0db02986170f)
 
 And of course, you will have to select the path to the directory you want to use.
 Please note, that once you select a directory, the folder name of that directory will automatically be used as the Volume Name for convenience (you can of course change it if you don't want that).
 
 - **Add Hardfile**: You can use this button to select a hardfile (e.g. *.hdf) to use as a hard drive inside the emulated Amiga.
 
-![PanelHDD-AddHardfile](https://user-images.githubusercontent.com/3877365/227314201-de4f8f66-92a8-40fa-be7e-d4fa55cbdf13.png)
+![PanelHDD-AddHardfile](https://github.com/user-attachments/assets/d210872b-66ee-473b-a6e7-bc48610560c1)
 
 You can select the Path to the hardfile, and set some of the properties here as well. The drive information (surfaces, sectors, etc.) will automatically be parsed from the hardfile itself, and usually don't have to be modified.
 
@@ -25,10 +25,14 @@ You can select the Path to the hardfile, and set some of the properties here as 
 
 The controller, unit and type dropdowns, allow you to select the (emulated) device the hard drive will be connected to, inside the emulated environment. One built-in device is provided (`uaehf.device`), along with the available emulated devices (IDE and SCSI, depending on what hardware you've chosen to emulate).
 
-![PanelHDD-AddHDD](https://user-images.githubusercontent.com/3877365/227314906-dfc0b06e-1f61-4cf8-955c-afca88f4121f.png)
+![PanelHDD-AddHDD](https://github.com/user-attachments/assets/a0e61c50-82f7-4006-8c9d-d2f1ce146080)
+
+- **Add Tape Drive**: You can use this button to attach a virtual Tape Drive to the Amiga you're emulating. The tape drive can be either a directory or an image file.
+
+![PanelHDD-AddTapeDrive](https://github.com/user-attachments/assets/31045ed8-f069-41a7-9b83-44c6b83c2aa3)
 
 - **Create HardFile**: You can use this button to create a new Hardfile, which you can then attach to the emulated Amiga and use it as a hard drive device.
 
-![PanelHDD-CreateHardfile](https://user-images.githubusercontent.com/3877365/227315078-c9229f13-10c9-43da-93e4-14a5654437b6.png)
+![PanelHDD-CreateHardfile]](https://github.com/user-attachments/assets/8380a438-b738-4951-be85-e99756f6ae0e)
 
-You can set a few options here, like the Device name, the boot priority, the size of the hardfile, and if it will be a Dynamic VHD one. A Dynamic hardfile can grow in side dynamically, instead of having a hard-coded size defined on creation.
+You can set a few options here, like the Device name, the boot priority, the size of the hardfile, and if it will be a Dynamic VHD one. A Dynamic hardfile can grow in size dynamically, instead of having a hard-coded size defined on creation.
