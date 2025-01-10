@@ -2,9 +2,9 @@ The Chipset panel, as it appears in v5.x
 
 ![PanelChipset_v5](https://github.com/BlitterStudio/amiberry/assets/3877365/6695452c-edce-4cac-939a-b994981fd807)
 
-The Chipset panel, as it appears in v6.x
+The Chipset panel, as it appears in v7.x
 
-![PanelChipset_v6](https://github.com/BlitterStudio/amiberry/assets/3877365/844618ae-0a3f-4432-aefd-7a88dc6b8a30)
+![PanelChipset_v7](https://github.com/user-attachments/assets/2022e019-f315-44d7-920d-375f55e53c88)
 
 The Chipset panel of Amiberry's GUI, allows you to control the various options of the emulated custom chipset. This panel is different between versions 5.x and 6.x of Amiberry, since the newer versions support more features.
 
