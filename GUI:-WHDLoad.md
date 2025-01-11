@@ -25,3 +25,5 @@ Most of the fields here are read-only, but with a few exceptions.
 ![image](https://github.com/BlitterStudio/amiberry/assets/3877365/32c341cb-8595-4cb2-9112-1f326157f60e)
 
 - Global options: Here you can configure the global options that the WHDBooter will use. As implied, these will apply to all WHDLoad titles, not just the selected one.
+
+Note: You must load the same whdload.lha file, to be able to change/edit the Custom/Global settings here, when an associated .uae config is being used....ie; you cannot change these Custom/Global settings. by loading the associated config.uae file alone ~ you must first load the whdload.lha file itself, to change these settings, then save to the associated config.uae file (which will be auto-selected if it exists).
