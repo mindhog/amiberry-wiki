@@ -33,6 +33,6 @@ The controller, unit and type dropdowns, allow you to select the (emulated) devi
 
 - **Create HardFile**: You can use this button to create a new Hardfile, which you can then attach to the emulated Amiga and use it as a hard drive device.
 
-![PanelHDD-CreateHardfile]](https://github.com/user-attachments/assets/8380a438-b738-4951-be85-e99756f6ae0e)
+![PanelHDD-CreateHardfile](https://github.com/user-attachments/assets/8380a438-b738-4951-be85-e99756f6ae0e)
 
 You can set a few options here, like the Device name, the boot priority, the size of the hardfile, and if it will be a Dynamic VHD one. A Dynamic hardfile can grow in size dynamically, instead of having a hard-coded size defined on creation.
