@@ -1,7 +1,7 @@
 ![PanelHDD](https://github.com/user-attachments/assets/153bd4f3-5fad-47f2-a78c-ed8fd114e670)
 
-In this panel, you can add hard drives (or a CD drive) to the emulated Amiga.
-The drives can be a Directory, a Hardfile or even a real HDD device each.
+In this panel, you can add hard drives, tape drives or a CD drive to the emulated Amiga.
+The drives can be a Directory, a Hardfile or even a real HDD device (system permissions needed, in that case).
 Additionally, you can create a new Hardfile with the relevant button here.
 
 - **Add Directory**: You can use this button to select a directory on the filesystem, that will be used as a Hard drive inside the emulated Amiga.
@@ -36,3 +36,10 @@ The controller, unit and type dropdowns, allow you to select the (emulated) devi
 ![PanelHDD-CreateHardfile](https://github.com/user-attachments/assets/8380a438-b738-4951-be85-e99756f6ae0e)
 
 You can set a few options here, like the Device name, the boot priority, the size of the hardfile, and if it will be a Dynamic VHD one. A Dynamic hardfile can grow in size dynamically, instead of having a hard-coded size defined on creation.
+
+You can enable the `CDFS automount CD/DVD drives` option to automatically mount CD/DVD drives on Workbench, when a CD/DVD is inserted.
+
+Use `CD drive/image` to connect a CD drive. You can select an iso/cue file to or use the `Eject` button to remove the CD from the drive.
+Additionally, you can use `End + F5` inside emulation to open a dialog to select a CD image to insert in the drive.
+
+You can enable the `CDTV/CDTV-CR/CD32 turbo CD read speed` option to speed up the CD read speed.
