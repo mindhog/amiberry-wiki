@@ -45,17 +45,15 @@ The PLUGINS directory (where any extra plugin libraries are placed, like capsima
 ### Amiberry.conf
 
 The Application-generated `amiberry.conf` file, where global Amiberry settings are saved, is no longer placed inside the `conf` directory.
-Instead, this will now be placed under `$XDG_CONFIG_HOME/amiberry/amiberry.conf` (which by default, would translate to `~/.config/amiberry/amiberry.conf`)
+Instead, this will now be placed under `$XDG_CONFIG_HOME/amiberry/amiberry.conf` which by default, would translate to `~/.config/amiberry/amiberry.conf`, or in the case of a Flatpak installation: ~/.var/app/com.blitterstudio.amiberry/config/`
 
 ### Directories in XDG_DATA_HOME
 
 The following directories are now created inside `$XDG_DATA_HOME` (or `~/.local/share/amiberry` if that variable isn't set):
 - controllers (the bundled `gamecontrollerdb.txt` is copied in there when this is created)
 - whdboot (the bundled `whdboot` directory is copied there when this is created)
-- savestates
 - ripper
 - inputrecordings
-- screenshots
 - nvram
 - videos
 
@@ -68,6 +66,8 @@ The following directories are now created in the configured `HOME` path:
 - cdroms
 - roms (the bundled AROS roms are copied in there when this is created)
 - rp9
+- savestates
+- screenshots
 
 As well as the logfile (amiberry.log)
 
