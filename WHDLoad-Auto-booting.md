@@ -1,21 +1,19 @@
-The WHDLoad AutoBooter is designed to allow games/demos installed via the [WHDLoad System](https://www.whdload.de) to be loaded by Amiberry in a single-file format (e.g. a ZIP or .LHA archive). The file should be specified from command line with the option `--autoload <file>`
+The WHDLoad AutoBooter is designed to allow games/demos installed via the [WHDLoad System](https://www.whdload.de) to be loaded by Amiberry in a single-file format (e.g. a ZIP or LHA archive). The file should be specified from command line with the option `--autoload <file>`. In newer versions of Amiberry (after v7.x and after v5.8.x for Amiberry-Lite), the `--autoload` parameter can be skipped as well, providing just the `<file>` will automatically detect the type based on the filename extension.
 
-Note: Although Amiberry permits the parsing of .ZIP files into the command line, **RetroPie does not currently handle WHDLoad files in this format**, and we advise the use of .LHA format files only. Currently available resources for WHDLoad games are provided as LHA, and .ZIP is included for legacy compatibility only. That being said, Amiberry will happily load WHDLoad packed games using the `.zip` file type, if you use `--autoload <file>`.
+Note: Although Amiberry permits the parsing of ZIP files into the command line, **RetroPie does not currently handle WHDLoad files in this format**, and we advise the use of LHA format files only. Currently available resources for WHDLoad games are provided as LHA, and ZIP is included for legacy compatibility only. That being said, Amiberry will happily load WHDLoad packed games using the `.zip` file type, if you use `--autoload <file>`.
 
 <br>
 
 ### Emulator Requirements
 
-The following archive should exist adjacent to the Amiberry binary file: 
+The following archive should exist in the configured `whdboot` directory: 
 (These folders/files are provided with Amiberry) 
 
 - `whdboot/boot-data.zip` must contain the [Amiga WHDLoad Booter](https://en.wikipedia.org/wiki/WHDLoad) program.
-
-However, an unpacked `whdboot/boot-data` folder may also be used.
  
 The following directories must exist:
-- `whdboot/game-data`  must contain game specific data which can improve the compatibility of an individual game.
-- `whdboot/save-data`  will contain game specific written information. this should contain the following sub-folders, which can be empty by default;
+- `whdboot/game-data` must contain game specific data which can improve the compatibility of an individual game.
+- `whdboot/save-data` will contain game specific written information. this should contain the following sub-folders, which can be empty by default;
 
   * Autoboots   (Will be written to by the Booter)
   * Debugs      (Will be written to by the Booter)
@@ -58,7 +56,7 @@ The preferences from an individual game can be loaded in one of two ways;
 
 ### Host Specific Settings (The User's Specific Requirements)
 
-In the file `conf/amiberry.conf` you can specify input options to be used as the defaults for all games using WHDLoad. This file interacts with the whdload_db.xml file - For example, if the PRIMARY CONTROL tag in the `whdload_db.xml` file for a specific game lists "JOYSTICK" then, the settings `default_controller1` through 4 from the `amiberry.conf` file are utilized as the standard configuration.
+In the file `amiberry.conf` you can specify input options to be used as the defaults for all games using WHDLoad. This file interacts with the whdload_db.xml file - For example, if the PRIMARY CONTROL tag in the `whdload_db.xml` file for a specific game lists "JOYSTICK" then, the settings `default_controller1` through 4 from the `amiberry.conf` file are utilized as the standard configuration.
 
 If the PRIMARY CONTROL tag for the game in `whdload_db.xml` lists "MOUSE" as the primary controller, then the controllers mapped to `default_mouse1` & `default_mouse2` in `amiberry.conf` will override the settings for CONTROLLER_1 & CONTROLLER_2 in the emulator. This can be used to the user's advantage to allow different settings to be used for mouse/keyboard & joystick based games, whilst keeping all of the controllers connected.
 
