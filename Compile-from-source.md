@@ -1,5 +1,14 @@
 ## Compiling Amiberry from source
 
+Some of the dependencies are optional. They are enabled/required by default, but can be switched off, if you require a more minimalistic build. These are the following:
+
+- libserialport (used for serial port emulation)
+- libenet (used for serial TCP emulation)
+- libportmidi (used for MIDI emulation)
+- libmpeg2 (used for CD32 FMV video playback)
+
+These options are available in the main `CMakeLists.txt` file. They are set to `ON` by default, but can be overridden as needed.
+
 ### Linux
 
 You'll need the development version of the required packages. For example, on Debian-based distros:
