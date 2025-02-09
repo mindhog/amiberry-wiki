@@ -4,22 +4,18 @@
 
 **A:** A lot has changed! Please check the dedicated wiki page [here](https://github.com/BlitterStudio/amiberry/wiki/Amiberry-directories)
 
-## **Q: On Raspberry Pi OS Bookworm, the performance when running in Full-Window is terrible. But it's much faster in Windowed mode. What is going on?**
+## **Q: Performance when running in Full-Window is terrible. But it's much faster in Windowed mode. What is going on?**
 
-**A:** This is due to SDL2's choice of back-ends. SDL 2 prefer X11, even when Wayland is used (Starting from Raspberry PI OS Bookworm it is using Wayland by default). You can override this manually, by telling SDL2 to use a specific back-end, or change the order of priority it should use. Alternatively, you can switch to X11 instead of Wayland using `rpi-config`).
+**A:** This is due to SDL2's choice of back-ends. SDL2 prefer X11, even when Wayland is used (Raspberry PI OS Bookworm it is using Wayland by default). You can override this manually, by telling SDL2 to use a specific back-end, or change the order of priority it should use. Alternatively, you can switch to X11 instead of Wayland. 
 
-First, test running Amiberry like this (from the terminal): `SDL_VIDEODRIVER=wayland ./amiberry`
-Does this fix the performance issue while in Full-Window modes? If so, you can make this change apply whenever you login, by doing the following:
-- Open a console, and type `sudo nano /etc/profile.d/sdl2_fix.sh` - provide the root password if requested.
-- In the text editor that opens, type the following:
+To change on the fly start Amiberry like this: `SDL_VIDEODRIVER=wayland ./amiberry`
+You can make this change permanently by creating `/etc/profile.d/sdl2_fix.sh` with the following content:
 ```
-#!/bin/bash
 export SDL_VIDEODRIVER=kmsdrm,wayland,x11
 ```
-- Press Ctrl-X and then Enter (or Y), to save the changes to the file.
-- Log out and log back in, for the changes to take effect.
+Log out and log back in, for the changes to take effect.
 
-This will make SDL first try the kmsdrm backend, then wayland before falling back on x11.
+This will make SDL first try the kmsdrm backend, then wayland before falling back on x11. 
 
 ## **Q: I have a Competition Pro joystick, but the mapping doesn't seem to be correct. What can I do?**
 
@@ -113,26 +109,13 @@ Note: Scanlines requires that Line Doubling is also enabled, which will cause a 
 
 **A:** The binary is not broken, but Apple OS does not allow apps that don't come from a "recognized developer" to be run if you download it with a browser. You can whitelist the app manually, however. Open a console and run `xattr -rd com.apple.quarantine Amiberry.app`.
 
-## **Q: What is KMSDRM and should I use it?**
+## **Q: What is KMSDRM?**
 
-**A:** KMSDRM makes it possible to run Amiberry in console, without running X11 or Wayland. It might squeeze a little bit of extra performance. That said, the performance gain from running in KMSDRM is neglect-able for most use cases. You'll probably wont see the difference unless you're running a benchmark or do rendering on the emulated Amiga. 
+**A:** KMSDRM makes it possible to run Amiberry in console, without running X11 or Wayland. Keep in mind that this requires at least SDL2 2.0.18, which rules out anything older than Debian Bookworm (Raspberry PI OS Bookworm included). 
 
-## **Q: When I use Amiberry in KMS the mouse doesn't work. Why? (Raspberry PI OS)**
+## **Q: When I use Amiberry in KMS the mouse doesn't work. Why?**
 
-**A:** There are several issues with the version of SDL2 shipped with Debian Bullseye / Raspberry Pi OS. You have install your own, or upgrade to the latest Raspberry Pi OS (Bookworm) which doesn't have this issue.
-
-## **Q: How do I use Amiberry in KMSDRM (console) or Why is KMSDRM so slow?**
-
-**A:** The SDL that is distributed in Debian Buster (2.0.9) doesn't support KMSDRM, and the one in Bullseye (2.0.14) has some bugs that have been fixed in the latest upstream version of SDL (2.0.18 and later), so in order to fix that you have to install that manually. How to do that is out of scope for this FAQ. If you run Manjaro or Arch Linux, KMSDRM is supported out of the box, no need for additional hacks. The latest Raspberry Pi OS (Bookworm) also works, since it includes a newer version of SDL2. 
-
-## **Q: Which KMS driver should I use?**
-
-**A:** Amiberry works with all versions, but keep in mind the following when making your decision:
-- KMS is the new default in newer distros, including the offical RPI-OS one (starting with `Bullseye`)
-
-## **Q: Sound doesn't work with KMS (Raspberry Pi OS)**
-
-**A:** But it works when using the fkms driver, right? Install `pulseaudio` and reboot.
+**A:** In some cases you need to be a member of the `input` group.
 
 ## Q: I'm using a tiling window manager, and amiberry doesn't behave as it should
 
