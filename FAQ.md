@@ -6,7 +6,7 @@
 
 ## **Q: Performance when running in Full-Window is terrible. But it's much faster in Windowed mode. What is going on?**
 
-**A:** This is due to SDL2's choice of back-ends. SDL2 prefer X11, even when Wayland is used (Raspberry PI OS Bookworm it is using Wayland by default). You can override this manually, by telling SDL2 to use a specific back-end, or change the order of priority it should use. Alternatively, you can switch to X11 instead of Wayland. 
+**A:** This is due to SDL2's choice of back-ends. SDL2 prefers X11, even when Wayland is used (Raspberry PI OS Bookworm it is using Wayland by default). You can override this manually, by telling SDL2 to use a specific back-end, or change the order of priority it should use. Alternatively, you can switch to X11 instead of Wayland. 
 
 To change on the fly start Amiberry like this: `SDL_VIDEODRIVER=wayland ./amiberry`
 You can make this change permanently by creating `/etc/profile.d/sdl2_fix.sh` with the following content:
