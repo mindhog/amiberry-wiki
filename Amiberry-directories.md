@@ -9,6 +9,12 @@ If you prefer to keep the old behavior mentioned above, create an empty/dummy fi
 ## Changes in newer versions
 
 Newer Amiberry versions are installed system-wide, using standard DEB/RPM packages on Linux, or a DMG image on macOS. With this change, the directory handling has been updated to be more standardized, depending on the operating system. Instead of bundling empty directories for the user to place ROMs and other Amiga files into, these are now created automatically on startup. The exact location for each directory differs, depending on a few factors, as shown below. 
+
+### Amiberry.conf
+
+The Application-generated `amiberry.conf` file, where global Amiberry settings and paths are saved, is no longer placed inside the `conf` directory.
+Instead, this will now be placed under `$XDG_CONFIG_HOME/amiberry/amiberry.conf` which by default, would translate to `~/.config/amiberry/amiberry.conf`, or in the case of a Flatpak installation: ~/.var/app/com.blitterstudio.amiberry/config/`
+
 ## Directory mapping
 
 This is the logic that Amiberry follows on startup, to initialize the paths:
@@ -41,11 +47,6 @@ The PLUGINS directory (where any extra plugin libraries are placed, like capsima
 - Otherwise, it will use the LIB prefix used during installation. By default, that would be something like `/usr/lib/amiberry/` if you used the DEB/RPM package to install Amiberry.
 - If for some reason the LIB prefix wasn't found, it will create `$HOME/Amiberry/plugins` and use that.
 - In the unlikely scenario that all the above checks failed, it will use the fallback of expecting it under the current directory + `/plugins`.
-
-### Amiberry.conf
-
-The Application-generated `amiberry.conf` file, where global Amiberry settings are saved, is no longer placed inside the `conf` directory.
-Instead, this will now be placed under `$XDG_CONFIG_HOME/amiberry/amiberry.conf` which by default, would translate to `~/.config/amiberry/amiberry.conf`, or in the case of a Flatpak installation: ~/.var/app/com.blitterstudio.amiberry/config/`
 
 ### Directories in XDG_DATA_HOME
 
