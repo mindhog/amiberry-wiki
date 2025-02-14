@@ -40,3 +40,21 @@ Amiberry nowadays has two versions available:
 * Recommended for all platforms faster than the RPI4, including all macOS and x86_64 platforms
 
 * This version can be found on the main repository: https://github.com/BlitterStudio/amiberry
+
+## **Installation**
+
+For most cases, the easiest/recommended way of installing Amiberry/Amiberry-Lite, is to use the provided installer package:
+
+* For Debian-based and Ubuntu systems, there is a DEB package available.
+
+* For Fedora and similar systems, there is an RPM package.
+
+* For macOS, there are DMG images, which when mounted, allow you to drag and drop the application in your `Applications` folder.
+
+The installer packages will take care of any requirements for you, place things in their default locations for your system, and (for Linux cases) add Amiberry in the path automatically. You can then run it from the console (e.g. `amiberry` or `amiberry-lite`) or from your desktop menu.
+
+## **First run and default paths**
+
+When Amiberry first starts up, it will automatically look for, and generate if necessary, some default files and directories it requires. These are documented in a dedicated page of the wiki: https://github.com/BlitterStudio/amiberry/wiki/Amiberry-directories
+
+In case you have special needs, and require control over where Amiberry will look for and create those directories, there are a few ways to customize things using a few special ENV variables. Check the wiki article above for more details on how to do that.
