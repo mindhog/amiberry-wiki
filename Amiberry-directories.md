@@ -4,6 +4,8 @@ Amiberry has traditionally behaved as a "Portable" app, meaning that it was desi
 
 ## If you want to keep the Portable mode behavior
 
+**Note:** This is only really applicable if you compile Amiberry yourself, as if you used an installer, it would have already placed the files in the default locations for your system. 
+
 If you prefer to keep the old behavior mentioned above, create an empty/dummy file named `amiberry.portable` in the same directory you run Amiberry from. If that file is detected on startup, Amiberry will automatically switch to Portable mode, and use the current directory as the HOME directory, expecting every other folder under that one.
 
 ## Changes in newer versions
@@ -13,7 +15,7 @@ Newer Amiberry versions are installed system-wide, using standard DEB/RPM packag
 ### Amiberry.conf
 
 The Application-generated `amiberry.conf` file, where global Amiberry settings and paths are saved, is no longer placed inside the `conf` directory.
-Instead, this will now be placed under `$XDG_CONFIG_HOME/amiberry/amiberry.conf` which by default, would translate to `~/.config/amiberry/amiberry.conf`, or in the case of a Flatpak installation: ~/.var/app/com.blitterstudio.amiberry/config/`
+Instead, this will now be placed under `$XDG_CONFIG_HOME/amiberry/amiberry.conf` which by default, would translate to `~/.config/amiberry/amiberry.conf`, or in the case of a Flatpak installation: ~/.var/app/com.blitterstudio.amiberry/config/`. If this file is not found on startup, it will be generated with the default paths, as documented below. If it _is_ found however, it will be read and the existing paths found there, will be used _instead_ of the defaults.
 
 ## Directory mapping
 
