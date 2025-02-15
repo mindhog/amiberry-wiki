@@ -1,6 +1,6 @@
 ## What is WHDLoad anyway?
 
-WHDLoad is a software package for the Amiga platform to make installation of software such as games to a hard disk easier, where the original software relied on customised loading routines, specifically for Floppy drives.
+WHDLoad is a software package for the Amiga platform to make installation of software such as games to a hard disk easier, where the original software relied on customized loading routines, specifically for Floppy drives.
 
 This gives much higher compatibility for Amiga software, which can sometimes have hardware incompatibilities making them hard to use in emulated environments due to the widely varying hardware specifications of the Amiga product line across its history. WHDLoad circumvents the operating system in the Amiga for greater compatibility and preserves the original program environment.
 
@@ -36,7 +36,7 @@ Each archive must contain a single top-level folder, in which one or more .slave
 
 ## My WHDLoad package doesnt seem to be supported? I experience an error on load such as 'no slave file found' or 'archive contains multiple folders'
 
-The booter has been designed for compatibility with the 'RetroPlay' pre-installed packages. Although other installed packages are available, this distribution contains every official WHDLoad slave to-date in a universal format. Unofficially produced packages may not follow the standardised format and therefore cannot be loaded by the booter. It may be advisable to request an official installer be created for the game if required. 
+The booter has been designed for compatibility with the 'RetroPlay' pre-installed packages. Although other installed packages are available, this distribution contains every official WHDLoad slave to-date in a universal format. Unofficially produced packages may not follow the standardized format and therefore cannot be loaded by the booter. It may be advisable to request an official installer be created for the game if required. 
 
 ## I want to get the latest updates for game settings. How can i update the XML data?
 
@@ -57,16 +57,16 @@ Thanks come from all of the developers for anyone who submits information in thi
 
 ## I get an error on loading certain games about 'kick' files not being available. What does this mean?
 
-Certain games required specific Kickstart ROM(s) to be available from within the Amiga environment in order to aid compatibiltiy. Amiberry will create links to these files for the booter, by scanning the available files specified in your 'kickstarts' path (see the 'Paths' panel)
+Certain games required specific Kickstart ROM(s) to be available from within the Amiga environment in order to aid compatibility. Amiberry will create links to these files for the booter, by scanning the available files specified in your 'kickstarts' path (see the 'Paths' panel)
 
-You can read more information on which files are required / compatibile here:
+You can read more information on which files are required / compatible here:
 
 * https://github.com/midwan/amiberry/wiki/Kickstart-ROMs-(BIOS)
 * https://github.com/midwan/amiberry/wiki/WHDLoad-Auto-booting
 
 ## I have issues with my controller not being correctly selected by-default on loading each game, and/or I would like to use a real mouse/specific controller for mouse games. How do I do this?
 
-To specifiy which controller is used you will need to edit the `hostprefs.conf` file as detailed here: https://github.com/midwan/amiberry/wiki/WHDLoad-Auto-booting
+To specify which controller is used you will need to edit the `amiberry.conf` file as detailed here: https://github.com/midwan/amiberry/wiki/WHDLoad-Auto-booting
 
 `joy1` should be selected to use the first available joystick on the system. Note however that selecting a controller that is not available to the syste (e.g. `joy3`) will cause Amiberry to revert to default settings. Either `mouse` or `joy1` can be selected on the `CONTROLLER_MOUSE_1` option depending on whether you prefer to use a real mouse or a controller for mouse-based games. 
 
@@ -81,9 +81,9 @@ Please refer to the specific guidance on this Wiki for controller setups:
 
 ## Can I set the game screen to retain a 4:3 aspect ratio?
 
-Yes - see hostprefs.
+Yes - see amiberry.conf.
 
-## My favourite game EJ's Irish Adventure (or similar) requires the use of the keyboard for one or two buttons only, such as 'space' to open a door. Is there any way of mapping these to the other joypad buttons?
+## My favorite game EJ's Irish Adventure (or similar) requires the use of the keyboard for one or two buttons only, such as 'space' to open a door. Is there any way of mapping these to the other joypad buttons?
 
 One way would be to request the WHDLoad slave author removes 'keyboard dependency' from the game, with either 2 button or CD32 Pad control support. Request this via the Mantis Bugtracker (mantis.whdload.de) , and/or the WHDLoad.de info page for the individual game. (www.whdload.de).
 
