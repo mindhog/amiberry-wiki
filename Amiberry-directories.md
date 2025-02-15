@@ -15,7 +15,7 @@ Newer Amiberry versions are installed system-wide, using standard DEB/RPM packag
 ### Amiberry.conf
 
 The Application-generated `amiberry.conf` file, where global Amiberry settings and paths are saved, is no longer placed inside the `conf` directory.
-Instead, this will now be placed under `$XDG_CONFIG_HOME/amiberry/amiberry.conf` which by default, would translate to `~/.config/amiberry/amiberry.conf`, or in the case of a Flatpak installation: ~/.var/app/com.blitterstudio.amiberry/config/`. If this file is not found on startup, it will be generated with the default paths, as documented below. If it _is_ found however, it will be read and the existing paths found there, will be used _instead_ of the defaults.
+Instead, this will now be placed under `$XDG_CONFIG_HOME/amiberry/amiberry.conf` which by default, would translate to `~/.config/amiberry/amiberry.conf`, or in the case of a Flatpak installation: ~/.var/app/com.blitterstudio.amiberry/config/`. If this file is not found on startup, it will be generated with the default paths, as documented below. If it _is_ found however, it will be read and the existing paths it contains will be used _instead_ of the defaults.
 
 ## Directory mapping
 
