@@ -1,19 +1,23 @@
 ## Compiling Amiberry from source
+### Build Amiberry
 
-Amiberry has a few different options that can be configured in the main `CMakeLists.txt` file. Some are disabled by default, as they are optional, others are enabled by default but can be turned off, to build a more minimal version with fewer external dependencies, if needed.
+Amiberry uses CMake to build. The following commands will create a `build` directory, configure the build, and then compile the source code:
 
-The following CMake options are disabled by default. You can choose to enable them, if you want to use them (note that some require extra libraries):
-- USE_GPIOD - use `libgpiod` to control GPIO LEDs (Power, HDD, Floppy). Only makes sense on boards that have GPIO pins (e.g. Raspberry Pi). You will obviously need the library installed as well, to make use of this.
-- USE_DBUS - use DBUS to control the emulator from another application. Useful if you have another front-end that you want to use, instead of Amiberry's GUI.
-- USE_OPENGL - use the OpenGL back-end with shader support. Currently not fully implemented!
+      cmake -B build && cmake --build build
 
-The following options are enabled/required by default, but can be switched off, if you require a more minimalist build:
+You can also use Ninja, if you prefer:
 
-- USE_LIBSERIALPORT - Use LibSerialPort" for serial port emulation
-- USE_LIBENET - Use LibENET for network emulation
-- USE_PORTMIDI Use PortMidi for MIDI emulation
-- USE_LIBMPEG2 - Use LibMPEG2 for MPEG2 decoding (CD32 FMV)
+      cmake -B build -G Ninja && cmake --build build
 
+Note: The default install PREFIX that CMake uses, is `/usr/local/`. Amiberry will use that internally, so if you want to change it, you should specify one during the configure stage. 
+
+E.g. for installing things under `/opt`, you should use:
+
+```
+cmake -B build -G Ninja -DCMAKE_INSTALL_PREFIX=/opt && cmake --build build
+```
+
+### Dependencies
 ### Linux
 
 You'll need the development version of the required packages. For example, on Debian-based distros:
@@ -34,28 +38,20 @@ Under macOS, you will need to install the required libraries using [Homebrew](ht
 
         brew install cmake sdl2 mpg123 sdl2_ttf sdl2_image flac libmpeg2 libserialport portmidi enet dylibbundler wget
 
-### Clone this repository locally
+### Build time options
+Amiberry has a few different options that can be found in the main `CMakeLists.txt` file. Some are disabled by default, as they are optional, others are enabled by default but can be turned off in order to build a minimal version with fewer external dependencies if the user wants.
 
-      git clone https://github.com/BlitterStudio/amiberry
-      cd amiberry
+The following options are enabled by default:
 
-### Build Amiberry
+- USE_LIBSERIALPORT - Uses the [libserialport](http://sigrok.org/wiki/Libserialport)for serial port emulation
+- USE_LIBENET - Use library [enet](http://enet.bespin.org/) for network emulation
+- USE_PORTMIDI Use [PortMidi](https://portmedia.sourceforge.net/portmidi/) for MIDI emulation
+- USE_LIBMPEG2 - Use [libmpeg2](https://libmpeg2.sourceforge.io/) for MPEG2 decoding (CD32 FMV)
 
-Amiberry requires CMake to build. The following commands will create a `build` directory, configure the build, and then compile the source code:
-
-      cmake -B build && cmake --build build
-
-You can also use Ninja, if you prefer:
-
-      cmake -B build -G Ninja && cmake --build build
-
-Note: The default install PREFIX that CMake uses, is `/usr/local/`. Amiberry will use that internally, so if you want to change it, you should specify one during the configure stage. 
-
-E.g. for installing things under `/opt`, you should use:
-
-```
-cmake -B build -G Ninja -DCMAKE_INSTALL_PREFIX=/opt && cmake --build build
-```
+The following CMake options are disabled by default. You can choose to enable them, if you want to use them (note that some require extra libraries):
+- USE_GPIOD - Use [libgpiod](https://libgpiod.readthedocs.io/en/latest/) to control GPIO LEDs (Power, HDD, Floppy). Only makes sense on boards that have GPIO pins (e.g. Raspberry Pi). You will obviously need the library installed as well, to make use of this.
+- USE_DBUS - Enable [D-BUS](https://www.freedesktop.org/wiki/Software/dbus/) to control the emulator from another application. Useful if you have another front-end that you want to use, instead of Amiberry's GUI.
+- USE_OPENGL - Use the OpenGL back-end with shader support. Currently not fully implemented!
 
 #### Debug build
 By default, the build type is `Release`. If you want to change that to debug, add this to CMake:
