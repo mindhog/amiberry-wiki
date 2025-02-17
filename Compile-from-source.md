@@ -1,18 +1,18 @@
 ## Compiling Amiberry from source
 
-Some of the dependencies are optional. They are enabled/required by default, but can be switched off, if you require a more minimalist build. These are the following:
+Amiberry has a few different options that can be configured in the main `CMakeLists.txt` file. Some are disabled by default, as they are optional, others are enabled by default but can be turned off, to build a more minimal version with fewer external dependencies, if needed.
 
-- libserialport (used for serial port emulation)
-- libenet (used for serial TCP emulation)
-- libportmidi (used for MIDI emulation)
-- libmpeg2 (used for CD32 FMV video playback)
-
-Besides the above, there are also a few more optional dependencies that are disabled by default. You can choose to enable them, if you want to use them:
+The following CMake options are disabled by default. You can choose to enable them, if you want to use them (note that some require extra libraries):
 - USE_GPIOD - use `libgpiod` to control GPIO LEDs (Power, HDD, Floppy). Only makes sense on boards that have GPIO pins (e.g. Raspberry Pi). You will obviously need the library installed as well, to make use of this.
 - USE_DBUS - use DBUS to control the emulator from another application. Useful if you have another front-end that you want to use, instead of Amiberry's GUI.
 - USE_OPENGL - use the OpenGL back-end with shader support. Currently not fully implemented!
 
-These options are available in the main `CMakeLists.txt` file. They are set to `ON` by default, but can be overridden as needed.
+The following options are enabled/required by default, but can be switched off, if you require a more minimalist build:
+
+- USE_LIBSERIALPORT - Use LibSerialPort" for serial port emulation
+- USE_LIBENET - Use LibENET for network emulation
+- USE_PORTMIDI Use PortMidi for MIDI emulation
+- USE_LIBMPEG2 - Use LibMPEG2 for MPEG2 decoding (CD32 FMV)
 
 ### Linux
 
