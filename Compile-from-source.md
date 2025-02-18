@@ -54,7 +54,7 @@ The following CMake options are disabled by default. You can choose to enable th
 - USE_OPENGL - Use the OpenGL back-end with shader support. Currently not fully implemented!
 
 #### Debug build
-By default, the build type is `Release`. If you want to change that to debug, add this to CMake:
+By default, the build type is `Release`. If you want to change that to debug, add this to the first CMake command:
 
 `-DCMAKE_BUILD_TYPE=Debug`
 
