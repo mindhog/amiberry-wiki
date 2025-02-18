@@ -55,6 +55,7 @@ The following CMake options are disabled by default. You can choose to enable th
 
 #### Debug build
 By default, the build type is `Release`. If you want to change that to debug, add this to CMake:
+
 `-DCMAKE_BUILD_TYPE=Debug`
 
 ### Local installation
