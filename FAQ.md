@@ -4,7 +4,7 @@
 
 **A:** A lot has changed! Please check the dedicated wiki page [here](https://github.com/BlitterStudio/amiberry/wiki/Amiberry-directories)
 
-## **Q: Performance when running in Full-Window is terrible. But it's much faster in Windowed mode. What is going on?**
+## **Q: Why am I having performance issues when using Wayland?**
 
 **A:** This is due to SDL2's choice of back-ends. SDL2 prefers X11, even when Wayland is used (Raspberry PI OS Bookworm is using Wayland by default). You can override this manually, by telling SDL2 to use a specific back-end, or change the order of priority it should use. Alternatively, you can switch to X11 instead of Wayland. 
 
