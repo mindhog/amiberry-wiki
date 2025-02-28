@@ -9,10 +9,12 @@
 **A:** This is due to SDL2's choice of back-ends. SDL2 prefers X11, even when Wayland is used (Raspberry PI OS Bookworm is using Wayland by default). You can override this manually, by telling SDL2 to use a specific back-end, or change the order of priority it should use. Alternatively, you can switch to X11 instead of Wayland. 
 
 To change on the fly start Amiberry like this: `SDL_VIDEODRIVER=wayland ./amiberry`
-You can make this change permanently by creating `/etc/profile.d/sdl2_fix.sh` with the following content:
+You can make this change for all users by creating `/etc/profile.d/sdl2_fix.sh `or add it into your `~/.bash_profile` or `~/.bashrc` if you want it to only apply for your user with the following content:
 ```
 export SDL_VIDEODRIVER=kmsdrm,wayland,x11
 ```
+
+
 Log out and log back in, for the changes to take effect.
 
 This will make SDL first try the kmsdrm backend, then wayland before falling back on x11. 
