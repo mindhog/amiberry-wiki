@@ -327,6 +327,20 @@ The GUI uses an index (from 1-10) which corresponds to one of the valid values b
 **Example:** `default_sound_buffer=4096`
 
 ***
+
+### **`default_sound_frequency`** - (Since v7.0.6)
+
+You can use this option to configure the default sound frequency, in case the value of 44100 is not the best for your system.
+This can be useful when using some sound cards that prefer 48000 instead, and might have a performance impact when having to remix.
+
+**Possible values:** `11025`, `22050`, `32000`, `44100` or `48000`
+
+**Default value:** `44100`
+
+**Example:** `default_sound_frequency=48000`
+
+***
+
 ### **`default_sound_pull`** - (Since v4.x)
 
 There are 2 modes for producing the sound output: Pull and Push.
