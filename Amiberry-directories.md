@@ -15,7 +15,7 @@ Newer Amiberry versions are installed system-wide, using standard DEB/RPM packag
 ### Amiberry.conf
 
 The Application-generated `amiberry.conf` file, where global Amiberry settings and paths are saved, is no longer placed inside the `conf` directory.
-Instead, this will now be placed under `$XDG_CONFIG_HOME/amiberry/amiberry.conf` which by default, would translate to `~/.config/amiberry/amiberry.conf`, or in the case of a Flatpak installation: ~/.var/app/com.blitterstudio.amiberry/config/`. If this file is not found on startup, it will be generated with the default paths, as documented below. If it _is_ found however, it will be read and the existing paths it contains will be used _instead_ of the defaults.
+Instead, this will now be placed under `$XDG_CONFIG_HOME/amiberry/amiberry.conf` which by default, would translate to `~/.config/amiberry/amiberry.conf`, or in the case of a Flatpak installation: `~/.var/app/com.blitterstudio.amiberry/config/`. If this file is not found on startup, it will be generated with the default paths, as documented below. If it _is_ found however, it will be read and the existing paths it contains will be used _instead_ of the defaults.
 
 ## Directory mapping
 
@@ -23,7 +23,7 @@ This is the logic that Amiberry follows on startup, to initialize the paths:
 
 ### DATA
 
-The DATA directory (where the `data` folder and sub-dirs reside). On macOS, this is inside the Application bundle itself. The following checks only apply for Linux.
+The DATA directory (where the `data` folder and sub-dirs reside). On macOS, this is inside the Application bundle itself. The following checks only apply for Linux:
 - If an ENV variable named `AMIBERRY_DATA_DIR` is set, and the directory it points to actually exists, this will be used. This allows custom installations to modify the default expected path. The variable should point to the full path including the `data` folder at the end.
 - If there is no such ENV variable set, it will look at the `/usr/share/amiberry` directory (or any other PREFIX used, if you installed it manually) for a `data` folder and if found, that will be used. This is where the DEB/RPM package will install things.
 - If all the above checks failed, it will use the fallback method of expecting everything under the current directory + `/data`.
@@ -32,7 +32,7 @@ The DATA directory (where the `data` folder and sub-dirs reside). On macOS, this
 
 The HOME directory (where user-configurable files and folders reside, like `floppies`, `harddrives`, `roms`, etc.)
 - If an ENV variable named `AMIBERRY_HOME_DIR` is set, and it points to an existing directory, that will be used as the home directory.
-- If the above doesn't exist, it will look for `$HOME/Amiberry` instead. If that directory does not yet exist, it will be created. This is the most common scenario.
+- If the above doesn't exist, it will look for `$HOME/Amiberry` instead. If that directory does not yet exist, it will be created. This is the most common scenario. If you don't want the directory created under `$HOME`, create an ENV variable named `AMIBERRY_HOME_DIR` and point it to another (existing) directory, instead.
 - Finally, in the unlikely case that all the above checks failed, it will use the fallback method of expecting it under the current directory (Portable mode).
 
 ### CONFIG
