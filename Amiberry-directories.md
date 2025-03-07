@@ -10,7 +10,7 @@ If you prefer to keep the old behavior mentioned above, create an empty/dummy fi
 
 ## Changes in newer versions
 
-Newer Amiberry versions are installed system-wide, using standard DEB/RPM packages on Linux, or a DMG image on macOS. With this change, the directory handling has been updated to be more standardized, depending on the operating system. Instead of bundling empty directories for the user to place ROMs and other Amiga files into, these are now created automatically on startup. The exact location for each directory differs, depending on a few factors, as shown below. 
+Newer Amiberry versions are installed system-wide, using standard DEB/RPM packages on Linux, or a DMG image on macOS. With this change, the directory handling has been updated to be more standardized, depending on the operating system. Instead of bundling empty directories for the user to place ROMs and other Amiga files into, these are now created automatically on startup. The exact location for each directory differs, depending on a few factors, as shown below.
 
 ### Amiberry.conf
 
