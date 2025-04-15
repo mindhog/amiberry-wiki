@@ -13,13 +13,12 @@ To force SDL2 to use a specific back-end temporarily, you can start Amiberry lik
 You can make this change apply all the time (and for all SDL2 applications) for all users by creating a script file like `/etc/profile.d/sdl2_fix.sh` (or add it into your `~/.bash_profile` or `~/.bashrc` if you want it to only apply for your user) with the following content:
 
 ```
-export SDL_VIDEODRIVER=kmsdrm,wayland,x11
+export SDL_VIDEODRIVER=opengl,kmsdrm,wayland,x11
 ```
-
 
 Log out and log back in, for the changes to take effect.
 
-This will make SDL first try the kmsdrm backend, then wayland before falling back on x11. 
+This will make SDL first try the OpenGL, then kmsdrm, then wayland, before falling back on the x11 back-end.
 
 ## **Q: I have a Competition Pro joystick, but the mapping doesn't seem to be correct. What can I do?**
 
