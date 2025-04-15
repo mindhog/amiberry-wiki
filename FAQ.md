@@ -59,20 +59,20 @@ hdmi_ignore_edid=0xa5000080
 
 **A:** Launching CD32 games does not require any default config, and you shouldn't use the A1200 config with it either (it won't enable the CD32 specific bits). If you have .cue/bin files, then the best way to launch them would be:
 
-1) From the command line: use the -autoload <path-to-cue-file> parameter. E.g. ./amiberry -autoload /home/pi/RetroPie/roms/amiga/Alien Breed - Tower Assault_CD32.cue (use escape characters where necessary, to handle spaces)
+1) From the command line: use the `--autoload <path-to-cue-file>` parameter. E.g. `amiberry --autoload /home/pi/RetroPie/roms/amiga/Alien Breed - Tower Assault_CD32.cue` (use escape characters where necessary, to handle spaces)
 2) From the GUI: Select CD32 from Quickstart, select the .CUE file in the CD slot, click on Start.
-CD32 images don't need or use WHDLoad. If you have WHDLoad installed CD32 games however, you can also launch them using the -autoload option, in the same way as shown above. Only the file passed would probably be an .lha one, not a CD image. Keep in mind that WHDLoad games usually don't contain CD audio tracks, so you'll be missing those...
+CD32 images don't need or use WHDLoad. If you have WHDLoad installed CD32 games however, you can also launch them using the `--autoload` option, in the same way as shown above. Only the file passed would probably be an `.lha` one, not a CD image. Keep in mind that WHDLoad games usually don't contain CD audio tracks, so you'll be missing those...
 
 ## **Q: I have thousands of Config files in my installation, and Amiberry takes a long time to display the GUI.**
 
-**A:** The default behavior is to scan the list of config files, open each one and get the Description in order to populate the list in the GUI. If you have many such files, the process can take a longer time than desired. To bypass this behavior, you can make a change in the `conf/amiberry.conf` file:
+**A:** The default behavior is to scan the list of config files, open each one and get the Description in order to populate the list in the GUI. If you have many such files, the process can take a longer time than desired. To bypass this behavior, you can make a change in the `amiberry.conf` file:
 - Open the file, and look for the line `read_config_descriptions`.
 - Change the value of that line to `no` and save the file again.
 - Restart the emulator for the changes to take effect.
 
 ## **Q: My game runs too fast, what can I do?**
 
-**A:** Run the Whdload versions and Switch on “wait for blitter” and this should fix the speed issue on many games.
+**A:** Run the Whdload versions and switch on “Wait for Blitter” and this should fix the speed issue on many games.
 
 ## **Q: I've got a question about the WHDLoad booter...**
 
@@ -84,17 +84,17 @@ CD32 images don't need or use WHDLoad. If you have WHDLoad installed CD32 games 
 
 ## **Q: I want to troubleshoot something. Can I enable logging in Amiberry?**
 
-**A:** Logging can be enabled from the GUI (Paths panel) or by changing a value in the `conf/amiberry.conf` file:
+**A:** Logging can be enabled from the GUI (Paths panel) or by changing a value in the `amiberry.conf` file:
 - Open the file, and look for the line `write_logfile`.
 - Change the value of that line to `yes` and save the file again.
 - Restart the emulator for the changes to take effect.
-A new file named `amiberry_log.txt` will be created in the same location the emulator was started from.
+A new file named `amiberry.log` will be created in the configured logfile directory.
 Additionally, the WHDLoad booter will also save log information in the `whdboot/save-data/Debugs` path.
 Note: Make sure that the user running the emulator has permissions to create the file!
 
 ## **Q: Can I enable Scanlines by default for all games?**
 
-**A:** Yes, with v2.24 onwards a new feature was added, you can make a change in the `conf/amiberry.conf` file:
+**A:** Yes, with v2.24 onward a new feature was added, you can make a change in the `amiberry.conf` file:
 - Open the file, and look for the line `scanlines_by_default`.
 - Change the value of that line to `yes` and save the file again.
 - Restart the emulator for the changes to take effect.
@@ -107,10 +107,6 @@ Note: Scanlines requires that Line Doubling is also enabled, which will cause a 
 ## **Q: When the emulator starts up, I get a few warning messages (MESA-LOADER: failed to retrieve device information) on the console. Is this a problem?**
 
 **A:** This is due to a known bug in libdrm (https://bugs.launchpad.net/raspbian/+bug/1656930). It's harmless and you can ignore it.
-
-## **Q: Mac OS App is "damaged" or it says it is not compatible. Why?**
-
-**A:** The binary is not broken, but Apple OS does not allow apps that don't come from a "recognized developer" to be run if you download it with a browser. You can whitelist the app manually, however. Open a console and run `xattr -rd com.apple.quarantine Amiberry.app`.
 
 ## **Q: What is KMSDRM?**
 
