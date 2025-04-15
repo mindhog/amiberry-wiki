@@ -8,7 +8,7 @@
 
 **A:** This is due to SDL2's choice of back-ends. SDL2 prefers X11, even when Wayland is used (Raspberry PI OS Bookworm is using Wayland by default). You can override this manually, by telling SDL2 to use a specific back-end, or change the order of priority it should use. Alternatively, you can switch your system to X11 instead of Wayland, though that's not recommended.
 
-To force SDL2 to use a specific back-end temporarily, you can start Amiberry like this: `SDL_VIDEODRIVER=wayland ./amiberry` (or `amiberry-lite` accordingly).
+To force SDL2 to use a specific back-end temporarily, you can start Amiberry like this: `SDL_VIDEODRIVER=wayland amiberry` (or `amiberry-lite` accordingly).
 
 You can make this change apply all the time (and for all SDL2 applications) for all users by creating a script file like `/etc/profile.d/sdl2_fix.sh` (or add it into your `~/.bash_profile` or `~/.bashrc` if you want it to only apply for your user) with the following content:
 
@@ -18,7 +18,7 @@ export SDL_VIDEODRIVER=opengl,kmsdrm,wayland,x11
 
 Log out and log back in, for the changes to take effect.
 
-This will make SDL first try the OpenGL, then kmsdrm, then wayland, before falling back on the x11 back-end.
+This will make SDL2 first try the OpenGL, then kmsdrm, then wayland, before falling back on the x11 back-end.
 
 ## **Q: I have a Competition Pro joystick, but the mapping doesn't seem to be correct. What can I do?**
 
