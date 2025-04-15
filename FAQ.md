@@ -6,10 +6,12 @@
 
 ## **Q: Why am I having performance issues when using Wayland?**
 
-**A:** This is due to SDL2's choice of back-ends. SDL2 prefers X11, even when Wayland is used (Raspberry PI OS Bookworm is using Wayland by default). You can override this manually, by telling SDL2 to use a specific back-end, or change the order of priority it should use. Alternatively, you can switch to X11 instead of Wayland. 
+**A:** This is due to SDL2's choice of back-ends. SDL2 prefers X11, even when Wayland is used (Raspberry PI OS Bookworm is using Wayland by default). You can override this manually, by telling SDL2 to use a specific back-end, or change the order of priority it should use. Alternatively, you can switch your system to X11 instead of Wayland, though that's not recommended.
 
-To change on the fly start Amiberry like this: `SDL_VIDEODRIVER=wayland ./amiberry`
-You can make this change for all users by creating `/etc/profile.d/sdl2_fix.sh `or add it into your `~/.bash_profile` or `~/.bashrc` if you want it to only apply for your user with the following content:
+To force SDL2 to use a specific back-end temporarily, you can start Amiberry like this: `SDL_VIDEODRIVER=wayland ./amiberry` (or `amiberry-lite` accordingly).
+
+You can make this change apply all the time (and for all SDL2 applications) for all users by creating a script file like `/etc/profile.d/sdl2_fix.sh` (or add it into your `~/.bash_profile` or `~/.bashrc` if you want it to only apply for your user) with the following content:
+
 ```
 export SDL_VIDEODRIVER=kmsdrm,wayland,x11
 ```
