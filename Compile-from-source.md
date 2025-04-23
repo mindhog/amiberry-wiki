@@ -11,7 +11,7 @@ On Distros that use RPM instead (e.g. Fedora):
 
       sudo dnf install gcc gcc-c++ git cmake SDL2-devel SDL2_ttf-devel SDL2_image-devel flac-devel libmpg123-devel libpng-devel libmpeg2-devel libserialport-devel portmidi-devel enet-devel
 
-Or if you're using an Arch-based distro (e.g. Manjaro), the relevant packages are:
+Or if you're using an Arch-based distro (e.g. Manjaro):
 
       sudo pacman -S base-devel cmake sdl2 sdl2_ttf sdl2_image flac mpg123 libmpeg2 libserialport portmidi enet
 
@@ -51,17 +51,17 @@ The following options are enabled by default:
 
 The following CMake options are disabled by default. You can choose to enable them, if you want to use them (note that some require extra libraries):
 - USE_GPIOD - Use [libgpiod](https://libgpiod.readthedocs.io/en/latest/) to control GPIO LEDs (Power, HDD, Floppy). Only makes sense on boards that have GPIO pins (e.g. Raspberry Pi). You will obviously need the library installed as well, to make use of this.
-- USE_DBUS - Enable [D-BUS](https://www.freedesktop.org/wiki/Software/dbus/) to control the emulator from another application. Useful if you have another front-end that you want to use, instead of Amiberry's GUI.
-- USE_OPENGL - Use the OpenGL back-end with shader support. Currently not fully implemented!
+- USE_DBUS - Enable [D-BUS](https://www.freedesktop.org/wiki/Software/dbus/) to control the emulator from another application. Useful if you have another front-end that you want to use, instead of Amiberry's own GUI.
+- USE_OPENGL - Use the OpenGL back-end with shader support. Currently not fully implemented! Do not enable!
 
 #### Debug build
-By default, the build type is `Release`. If you want to change that to debug, add this to the first CMake command:
+By default, the build type is `Release`, which creates optimized binaries without debug symbols. If you want to change that to Debug (useful if you want to use a debugger and troubleshoot something), add this to the first CMake command:
 
 `-DCMAKE_BUILD_TYPE=Debug`
 
 ### Local installation
 
-You can use the following command to install Amiberry locally:
+After the build is finished, you can use the following command to install Amiberry locally in the default PREFIX directory (`/usr/local/`):
 
       sudo cmake --install build
 
