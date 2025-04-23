@@ -1,21 +1,4 @@
 ## Compiling Amiberry from source
-### Build Amiberry
-
-Amiberry uses CMake to build. The following commands will create a `build` directory, configure the build, and then compile the source code:
-
-      cmake -B build && cmake --build build
-
-You can also use Ninja, if you prefer:
-
-      cmake -B build -G Ninja && cmake --build build
-
-Note: The default install PREFIX that CMake uses, is `/usr/local/`. Amiberry will use that internally, so if you want to change it, you should specify one during the configure stage. 
-
-E.g. for installing things under `/opt`, you should use:
-
-```
-cmake -B build -G Ninja -DCMAKE_INSTALL_PREFIX=/opt && cmake --build build
-```
 
 ### Dependencies
 ### Linux
@@ -37,6 +20,24 @@ Or if you're using an Arch-based distro (e.g. Manjaro), the relevant packages ar
 Under macOS, you will need to install the required libraries using [Homebrew](https://docs.brew.sh/Installation):
 
         brew install cmake sdl2 mpg123 sdl2_ttf sdl2_image flac libmpeg2 libserialport portmidi enet dylibbundler wget
+
+### Build Amiberry
+
+Amiberry uses CMake to build. The following commands will create a `build` directory, configure the build, and then compile the source code:
+
+      cmake -B build && cmake --build build
+
+You can also use Ninja, if you prefer:
+
+      cmake -B build -G Ninja && cmake --build build
+
+Note: The default install PREFIX that CMake uses, is `/usr/local/`. Amiberry will use that internally, so if you want to change it, you should specify one during the configure stage. 
+
+E.g. for installing things under `/opt`, you should use:
+
+```
+cmake -B build -G Ninja -DCMAKE_INSTALL_PREFIX=/opt && cmake --build build
+```
 
 ### Build time options
 Amiberry has a few different options that can be found in the main `CMakeLists.txt` file. Some are disabled by default, as they are optional, others are enabled by default but can be turned off in order to build a minimal version with fewer external dependencies if the user wants.
