@@ -57,4 +57,6 @@ The installer packages will take care of any requirements for you, place things 
 
 When Amiberry first starts up, it will automatically look for, and generate if necessary, some default files and directories it requires. These are documented in a dedicated page of the wiki: https://github.com/BlitterStudio/amiberry/wiki/Amiberry-directories
 
+You will need to copy your Kickstart ROM files in the `roms` directory, so that Amiberry can detect them and use them, to emulate the various Amiga models. If no ROMs are detected, Amiberry will fall back to the included AROS ROM, instead.
+
 In case you have special needs, and require control over where Amiberry will look for and create those directories, there are a few ways to customize things using a few special ENV variables. Check the wiki article above for more details on how to do that.
