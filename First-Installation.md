@@ -57,6 +57,10 @@ The installer packages will take care of any requirements for you, place things 
 
 When Amiberry first starts up, it will automatically look for, and generate if necessary, some default files and directories it requires. These are documented in a dedicated page of the wiki: https://github.com/BlitterStudio/amiberry/wiki/Amiberry-directories
 
-You will need to copy your Kickstart ROM files in the `roms` directory, so that Amiberry can detect them and use them, to emulate the various Amiga models. If no ROMs are detected, Amiberry will fall back to the included AROS ROM, instead.
-
 In case you have special needs, and require control over where Amiberry will look for and create those directories, there are a few ways to customize things using a few special ENV variables. Check the wiki article above for more details on how to do that.
+
+You will need to copy your Kickstart ROM files in the `roms` directory, so that Amiberry can detect them and use them, to emulate the various Amiga models. If no ROMs are detected, Amiberry will fall back to the included AROS ROM, instead. Make sure you perform a Rescan for ROMs after adding them, by launching Amiberry's GUI, going to the Paths panel, then clicking the Rescan button there. If all went well, the ROMs panel should then contain all detected roms in the dropdown controls.
+
+Next, you'll need to select which Amiga model you want to emulate. The Quickstart panel contains several preset configurations you can use as a starting point, and the rest of the GUI panels contain everything else you can tweak according to what you want. For the most common scenario (running a game or demo), an A500 or A1200 config is what you want, depending on what you want to run (AGA titles require the A1200 config).
+
+After adding some Kickstart ROMs and selecting the Amiga model, you will also need some disk images to boot from. Either floppy disk images (e.g. ADF, DMS, etc), HDD (hardfile, directories or real HDD devices) or CD images (e.g. if you're emulating a CD32) will work. Use the relevant GUI panels to configure what you want to use, before starting the emulation.
