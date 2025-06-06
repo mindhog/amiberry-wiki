@@ -1,5 +1,5 @@
 ### Getting Started
-- [First Installation](https://github.com/midwan/amiberry/wiki/First-Installation)
+- [Quick Start](https://github.com/BlitterStudio/amiberry/wiki/Quick-start-guide)
 - [RetroPie Installation](https://github.com/midwan/amiberry/wiki/Using-Amiberry-with-RetroPie---Installation-and-Setup)
 - [Kickstart ROMs (BIOS)](https://github.com/midwan/amiberry/wiki/Kickstart-ROMs-(BIOS))
 - [Compiling from source](https://github.com/BlitterStudio/amiberry/wiki/Compile-from-source)
