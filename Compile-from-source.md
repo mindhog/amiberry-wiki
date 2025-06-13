@@ -48,6 +48,7 @@ The following options are enabled by default:
 - USE_LIBENET - Use library [enet](http://enet.bespin.org/) for network emulation
 - USE_PORTMIDI Use [PortMidi](https://portmedia.sourceforge.net/portmidi/) for MIDI emulation
 - USE_LIBMPEG2 - Use [libmpeg2](https://libmpeg2.sourceforge.io/) for MPEG2 decoding (CD32 FMV)
+- USE_UAENET_PCAP - Use [libpcap](https://www.tcpdump.org/) for uaenet.device emulation
 
 The following CMake options are disabled by default. You can choose to enable them, if you want to use them (note that some require extra libraries):
 - USE_GPIOD - Use [libgpiod](https://libgpiod.readthedocs.io/en/latest/) to control GPIO LEDs (Power, HDD, Floppy). Only makes sense on boards that have GPIO pins (e.g. Raspberry Pi). You will obviously need the library installed as well, to make use of this.
