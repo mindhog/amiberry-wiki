@@ -13,7 +13,7 @@ On Distros that use RPM instead (e.g. Fedora):
 
 Or if you're using an Arch-based distro (e.g. Manjaro):
 
-      sudo pacman -S base-devel cmake sdl2 sdl2_ttf sdl2_image flac mpg123 libmpeg2 libserialport portmidi enet libpcap libzstd libglew
+      sudo pacman -S base-devel cmake sdl2 sdl2_ttf sdl2_image flac mpg123 libmpeg2 libserialport portmidi enet libpcap zstd glew
 
 ### macOS
 
