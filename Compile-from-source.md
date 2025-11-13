@@ -25,7 +25,7 @@ Under macOS, you will need to install the required libraries. For example by usi
 
 Amiberry uses CMake to build. The following commands will create a `build` directory, configure the build, and then compile the source code:
 
-      cmake -B build && cmake --build build`
+      cmake -B build && cmake --build build
 
 You can also use Ninja, if you prefer:
 
@@ -59,19 +59,19 @@ The following CMake options are disabled by default. You can choose to enable th
 #### Debug build
 By default, the build type is `Release`, which creates optimized binaries without debug symbols. If you want to change that to Debug (useful if you want to use a debugger and troubleshoot something), add this when invoking the first CMake command:
 
-`-DCMAKE_BUILD_TYPE=Debug`
+    -DCMAKE_BUILD_TYPE=Debug
 
 ### Local installation
 
 After the build is finished, you can use the following command to install Amiberry locally in the default PREFIX directory (`/usr/local/`):
 
-    `sudo cmake --install build`
+    sudo cmake --install build
 
 After installation, you may want to update the relevant desktop, mime, and man databases accordingly. This is not handled by CMake so you must do that yourself. For example (replace `@CMAKE_INSTALL_PREFIX@` with what you gave CMAKE_INSTALL_PREFIX):
 
-    `update-desktop-database`
-    `update-mime-database "@CMAKE_INSTALL_PREFIX@/share/mime"`
-    `gtk-update-icon-cache -f -t "@CMAKE_INSTALL_PREFIX@/share/icons/hicolor"`
+    update-desktop-database
+    update-mime-database "@CMAKE_INSTALL_PREFIX@/share/mime"
+    gtk-update-icon-cache -f -t "@CMAKE_INSTALL_PREFIX@/share/icons/hicolor"
 
 ### Packaging
 
@@ -83,6 +83,6 @@ There are currently several packaging options configured with CPack:
 
 By default, all the available packaging options for the platform will be built, unless you request a specific one. If you only want a specific one, use the `-G <package>` parameter. For example, the following will only build the `DEB` package on Linux:
 
-    `cpack --config build/CPackConfig.cmake -G DEB`
+    cpack --config build/CPackConfig.cmake -G DEB
 
 More documentation regarding packaging with CPack can be found [here](https://cmake.org/cmake/help/book/mastering-cmake/chapter/Packaging%20With%20CPack.html).
