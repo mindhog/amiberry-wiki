@@ -72,5 +72,5 @@ brew install --cask amiberry
 
 Detailed guides and compatibility lists are available in the sidebar pages.
 
--   [[First Installation Guide|First-Installation]]
+-   [[Quick Start Guide|Quick-start-guide]]
 -   [[Compile from Source|Compile-from-source]]
