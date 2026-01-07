@@ -24,7 +24,7 @@ Or if you're using an Arch-based distro (e.g. Manjaro):
 
 Under macOS, you will need to install the required libraries. For example by using [Homebrew](https://docs.brew.sh/Installation):
 
-        brew install cmake sdl2 mpg123 sdl2_ttf sdl2_image flac libmpeg2 libserialport portmidi enet libpcap zstd glew dylibbundler wget
+        brew install cmake sdl2 mpg123 sdl2_ttf sdl2_image flac libmpeg2 libserialport portmidi enet libpcap zstd glew dylibbundler
 
 ### Build Amiberry
 
