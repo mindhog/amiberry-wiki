@@ -1,5 +1,10 @@
 ## Compiling Amiberry from source
 
+> [!TIP]
+> **Want to test the latest features without building?**
+> You can download the latest automated **[Development Builds](https://nightly.link/BlitterStudio/amiberry/workflows/c-cpp.yml/master)** (created from the `master` branch) which are built automatically for macOS and Linux.
+
+
 ### Dependencies
 ### Linux
 

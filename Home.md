@@ -1,21 +1,76 @@
 # Welcome to the Amiberry wiki!
 
-![](https://i2.wp.com/blitterstudio.com/wp-content/uploads/2020/01/Logo-v3-1.png?resize=768%2C543&ssl=1)
+<div align="center">
+  <img src="https://i2.wp.com/blitterstudio.com/wp-content/uploads/2020/01/Logo-v3-1.png?resize=768%2C543&ssl=1" alt="Amiberry Logo" width="400"/>
 
-**Amiberry** is an optimized Amiga emulator for Linux, designed originally for low-powered ARM-based SoC devices (like the Raspberry Pi). Nowadays, it has grown to be ported to a multitude of devices, including macOS (x86_64 and Apple Silicon).
+  # Amiberry
+  **Optimized Amiga Emulator for macOS and Linux**
 
-AmiKit uses Amiberry to offer you a modern retro experience:
+  [![Development Builds](https://img.shields.io/badge/Development%20Builds-nightly.link-orange)](https://nightly.link/BlitterStudio/amiberry/workflows/c-cpp.yml/master)
+  [![Discord](https://img.shields.io/badge/Discord-Join%20Chat-5865F2?logo=discord&logoColor=white)](https://discord.gg/wWndKTGpGV)
+  [![Mastodon](https://img.shields.io/badge/Mastodon-Follow-6364FF?logo=mastodon&logoColor=white)](https://mastodon.social/@midwan)
+  [![Ko-Fi](https://img.shields.io/badge/Ko--fi-Support-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/X8X4FHDY4)
+</div>
 
-![Screenshot_2021-01-13_09-20-55](https://github.com/user-attachments/assets/79586083-be34-4002-a19a-dbed7582d1d0)
+---
 
-Amiberry's GUI is designed to be similar to that of WinUAE, but with some differences where needed:
+**Amiberry** is an optimized Amiga emulator designed for ARM (32/64-bit), x86_64, and RISC-V platforms. It natively runs on **Linux** and **macOS**, providing a high-performance emulation experience suitable for everything from low-power SBCs (like Raspberry Pi) to powerful desktop workstations.
 
-![Amiberry-GUI-Quickstart](https://github.com/BlitterStudio/amiberry/assets/3877365/399ca178-18a1-4e1a-ab7b-9163d5835b51)
+## ✨ Features
 
-Amiberry booting a Kickstart 1.3 configuration (Amiga 500):
+-   **High Performance JIT**: Custom Just-In-Time compiler for extreme speed on supported devices.
+-   **WHDLoad BOOTER**: Native support for launching WHDLoad titles directly, handling all configuration automatically.
+-   **RetroArch Integration**: Seamless mapping for RetroArch controllers.
+-   **Host Tools Integration**: Launch host applications directly from the emulation.
+-   **Dynamic File Handling**: Drag-and-drop support for floppies, hardfiles, and config files.
+-   **Native GUI**: A responsive, feature-rich interface designed for both mouse and controller navigation.
 
-![Amiberry-Kick13](https://github.com/BlitterStudio/amiberry/assets/3877365/c2f1d912-8f64-4244-9fef-981beeb7d407)
+## 🚀 Getting Amiberry
 
-Amiberry booting a Kickstart 3.0 configuration (Amiga 1200):
+### Linux 🐧
 
-![Amiberry-Kick30](https://github.com/BlitterStudio/amiberry/assets/3877365/6e37cf55-68ff-4dcd-9092-bbee8a8a6af0)
+Amiberry is available as a `.deb` (Debian/Ubuntu/Raspberry Pi OS) and `.rpm` (Fedora/RHEL) package. You can download these from the **[Releases](https://github.com/BlitterStudio/amiberry/releases)** page or grab the latest **[Development Builds](https://nightly.link/BlitterStudio/amiberry/workflows/c-cpp.yml/master)**.
+
+**Debian / Ubuntu / Raspberry Pi OS:**
+```bash
+sudo apt update
+sudo apt install ./amiberry_*.deb
+```
+
+**Fedora:**
+```bash
+sudo dnf install ./amiberry-*.rpm
+```
+
+**Flatpak (Flathub):**
+```bash
+flatpak install flathub com.blitterstudio.amiberry
+```
+
+**Arch Linux (AUR):**
+```bash
+yay -S amiberry
+```
+
+### macOS 🍎
+
+Amiberry supports both Intel (x86_64) and Apple Silicon (M1/M2/M3).
+
+**Via Homebrew:**
+```bash
+brew install --cask amiberry
+```
+
+**Via DMG:**
+1.  Download the latest `.dmg` from [Releases](https://github.com/BlitterStudio/amiberry/releases) or [Development Builds](https://nightly.link/BlitterStudio/amiberry/workflows/c-cpp.yml/master).
+2.  Open the disk image.
+3.  Drag `Amiberry.app` to your `Applications` folder.
+
+> **Note**: For development builds, file associations for `.uae`, `.adf`, and `.lha` are set up automatically.
+
+## 📚 Documentation
+
+Detailed guides and compatibility lists are available in the sidebar pages.
+
+-   [[First Installation Guide|First-Installation]]
+-   [[Compile from Source|Compile-from-source]]
