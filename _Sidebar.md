@@ -9,7 +9,7 @@
 
 ### Loading Amiga Programs
 - [WHDLoad auto-booting](https://github.com/midwan/amiberry/wiki/WHDLoad-Auto-booting)
-- [WHDBooter F.A.Q.](https://github.com/midwan/amiberry/wiki/WHDLoad-Booter-(WHDBooter)-F.A.Q.)
+- [WHDBooter F.A.Q.](https://github.com/midwan/amiberry/wiki/WHDLoad-Booter-FAQ)
 
 ### Amiberry GUI
 - [About](https://github.com/BlitterStudio/amiberry/wiki/GUI:-About)
