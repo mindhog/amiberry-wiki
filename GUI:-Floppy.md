@@ -1,15 +1,19 @@
-![PanelFloppy](https://github.com/user-attachments/assets/53022a70-0343-4946-b98e-0706307fcd3c)
+# Floppy Panel
 
-Amiberry supports up to 4 emulated floppy drives. There is also support for physical floppy drives connected over USB, with a few different drivers (currently: Drawbridge aka Arduino Reader/Writer, GreaseWeazle and SuperCard Pro).
+![PanelFloppy](https://github.com/BlitterStudio/amiberry/assets/3877365/29671d47-640a-4da2-a42e-151046460980)
 
-For each drive, you can select if it will be enabled, the type of the drive (e.g. 3.5" DD) and if it's going to be Write-Protected.
-You can Insert or Eject a floppy image file into each drive separately, and the dropdown will show you a list of your recently used files.
+This panel manages the emulation of the Amiga's floppy disk drives (DF0 to DF3).
 
-The floppy drive emulation speed allows you to change the default speed of the drive. You can set it to faster speeds to reduce the time you wait, but keep in mind that this may not be compatible will all scenarios.
+## Drive Controls
+For each drive (DF0, DF1, DF2, DF3):
+*   **... (Browse)**: Click to select a floppy image (`.adf`, `.ipf`, `.dms`, `.zip`) to insert.
+*   **Eject**: Ejects the current disk.
+*   **Read-Only**: Toggles the write-protection tab on the emulated disk.
+*   **Type**: Selects the drive mechanism (3.5" DD is standard).
 
-To activate the support for physical drives (e.g. Drawbridge or GreaseWeazle), you will need to select a few options:
-- Change the type of a drive (e.g. `DF0:`) from `3.5'' DD` to one of the `FB:` options. 
-There are multiple profiles to choose from: `Normal`, `Compatible`, `Turbo` and `Stalling`. Experiment with them to see which one works best for you.
-- Select the driver you want to use, depending on your physical hardware: For the Arduino controller select DrawBridge, for GreaseWeazle select the relevant option, etc.
-- Choose if you want the driver to auto-detect the serial port the device is connected to. This works well in some cases, but fails in others, especially if you don't have the required system permissions. In that case, you can manually select the serial device from the dropdown.
-- Optionally, you can also enable or not the DrawBridge-related options at the bottom.
+## Global Options
+*   **Drive Speed**: Controls how fast the drive operates.
+    *   *100%*: Accurate speed (compatible).
+    *   *Turbo*: Instant loading (breaks many games).
+*   **Floppy Drive Sound**: Enables the mechanical drive noise (configured in the **Sound** panel).
+*   **Save disk image**: If you modified a disk, this allows you to save the changes back to the image file (if it wasn't read-only).

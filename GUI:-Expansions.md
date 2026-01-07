@@ -1,15 +1,23 @@
-![PanelExpansions](https://github.com/user-attachments/assets/bab72122-b47b-4c89-8afc-817040b32df6)
+# Expansions Panel
 
-In this panel, you can configure various expansion boards that will be connected to the emulated Amiga.
+![PanelExpansions](https://github.com/BlitterStudio/amiberry/assets/3877365/92f9862c-8822-498c-8c1d-1367d3cc139a)
 
-Some of these expansions will be set automatically for you, depending on the model of Amiga you chose to emulate (for example, the internal IDE for A1200 models).
+This panel allows you to configure additional hardware expansions for the emulated Amiga.
 
-You can also enable a few expansion options that are commonly used:
+## Expansions
 
-- `bsdsocket.library`: This enables the `bsdsocket.library` in Amiberry, which is used from applications to detect if a TCP/IP stack is running. If you enable this, the Amiga applications you run will see your emulated Amiga as being connected to the network Amiberry is running on. In other words, enable this if you want your emulated Amiga to be connected to the Internet/LAN.
+### CPU Boards
+*   **Accelerator Board**: Emulate specific accelerator cards (e.g., Blizzard 1230 IV). This is useful if you want to emulate the specific speed/RAM behavior of those cards.
+*   **FPU**: Configure the Floating Point Unit (Math Co-Processor).
+    *   *Type*: 68881, 68882, internal 68040/060.
+    *   *More Compatible*: Enables more accurate FPU exception handling (slower).
 
-- `uaescsi.device`: This enables the `uaescsi.device`, which can be used to connect to hard drives inside the emulation.
+### Graphics Boards
+*   **Picasso IV Z3**: Enables a Zorro III RTG (Retargetable Graphics) card. Useful for running high-resolution Workbench screens.
 
-- `uaenet.device`: A built-in network device, that can be used from TCP/IP stacks. Currently not fully implemented.
+### Network
+*   **bsdsocket.library**: Enables the emulation of the Amiga's `bsdsocket.library`, allowing the emulator to share the host's internet connection seamlessly.
 
-- `CD32 Full Motion Video cartridge`: This enables the FMV module for the CD32, only useful if you're emulating a CD32 of course.
+### SCSI Controllers
+*   **A600/A1200/A4000 IDE**: Enable/Disable the internal IDE controller.
+*   **uaescsi.device**: Emulate a SCSI device wrapper.
