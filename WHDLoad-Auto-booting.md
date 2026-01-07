@@ -5,7 +5,7 @@ The **WHDLoad Booter** allows you to launch WHDLoad-installed games directly fro
 ## Requirements
 
 1.  **WHDLoad Booter Files**: Amiberry includes the necessary boot data in `whdboot/boot-data.zip`. Ensure the `whdboot` directory exists in your Amiberry installation (it is created automatically).
-2.  **Kickstart ROMs**: WHDLoad requires specific kickstart copies to be available. Amiberry relies on standard Kickstarts (1.3, 3.1) in your configured `kickstarts` path.
+2.  **Kickstart ROMs**: WHDLoad requires specific kickstart copies to be available. Amiberry relies on standard Kickstarts (1.3, 3.1) in your configured `roms` path.
 3.  **Game Archives**: Games should be in `.lha` format (RetroPlay LHA archives are the recommended standard).
 
 ## Usage
