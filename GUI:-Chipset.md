@@ -1,35 +1,51 @@
-The Chipset panel, as it appears in v5.x
+# Chipset Panel
 
-![PanelChipset_v5](https://github.com/BlitterStudio/amiberry/assets/3877365/6695452c-edce-4cac-939a-b994981fd807)
+This panel controls the emulation of the Amiga's custom chipset (OCS, ECS, AGA).
 
-The Chipset panel, as it appears in v7.x
+**Note**: The layout differs between Amiberry v5.x and newer versions (v6.x/v7.x).
 
+### v7.x / v6.x Layout
 ![PanelChipset_v7](https://github.com/user-attachments/assets/2022e019-f315-44d7-920d-375f55e53c88)
 
-The Chipset panel of Amiberry's GUI, allows you to control the various options of the emulated custom chipset. This panel is different between versions 5.x and 6.x of Amiberry, since the newer versions support more features.
+### v5.x Layout
+![PanelChipset_v5](https://github.com/BlitterStudio/amiberry/assets/3877365/6695452c-edce-4cac-939a-b994981fd807)
 
-- **OCS/ECS/AGA**: These options control which chipset is emulated. The A500 used the OCS chipset, while the A1200 used AGA, for example.
+## Common Options
 
-- **Cycle Exact**: These options allow you to enable Cycle Exact mode for the Chipset. This will increase compatibility, but also requires significantly more resources to emulate, so it's not enabled by default. For Amiberry version 5.x, it's only available for A500 emulation. This is different in the newer v6.x versions, where the option is enabled by default, when selecting a standard A500/A1200 configuration.
+### Chipset Type
+Selects the chipset generation to emulate:
+*   **OCS**: Original Chip Set (A500, A1000, A2000)
+*   **ECS**: Enhanced Chip Set (A500+, A600, A3000)
+*   **AGA**: Advanced Graphics Architecture (A1200, A4000, CD32)
 
-- **Chipset Extra**: Depending on the model emulated, this will automatically enable any additional settings of the relevant chipset.
+### Cycle Exact
+Enables cycle-accurate emulation of the custom chips.
+*   **Access**: Emulates chip access times accurately.
+*   **Full**: Emulates internal chip logic more precisely.
+*   *Impact*: Significantly increases CPU usage. Essential for some demos and copy-protected games, but often unnecessary for WHDLoad titles.
 
-- **Multithreaded Drawing**: This option is unique in Amiberry, and if enabled it will increase the performance of drawing on the screen significantly. There are some situations where it might cause some visible tearing (e.g. in some demos), so you can disable it for those cases if you wish. It's enabled by default, and cannot be changed on-the-fly (while the emulation is already running).
+### Multithreaded Drawing
+*   **Enabled (Default)**: Offloads drawing operations to a separate thread for a significant performance boost.
+*   **Disabled**: May fix tearing/glitches in specific demos or non-standard display modes.
 
-- **Collision Level** options: these allow you to select what kind of collision detection should be applied. Usually the default option of `Sprites and Sprites vs Playfield` is enough for most cases, but you can tweak it according to your needs if you want.
+### Collision Level
+Determines how sprite-to-sprite or sprite-to-playfield collisions are detected.
+*   **Sprites and Sprites vs Playfield**: The default and standard behavior.
+*   **None**: Disables collision detection (performance boost, but breaks games relying on collisions).
+*   **Full**: Pixel-perfect collision (very slow, rarely needed).
 
-### For v5.x only
+## Version-Specific Options
 
-- **Blitter** options: These control the blitter behavior. `Wait for blitter` is the default and most compatible option, `Immediate` will skip wait states and will perform faster writes, but is not compatible with every scenario.
+### v6.x / v7.x Only
 
-- **Fast copper**: This option allows you to enable a hack, to increase the performance of the Copper. Please note that this is not compatible with everything, it's useful especially for slower computers that struggle otherwise but can and will cause issues as well.
+*   **Keyboard connected**: Tells the emulated Amiga that a physical keyboard is attached (leave enabled).
+*   **Subpixel Display emulation**: Enhances scrolling smoothness in rare cases but is CPU intensive.
+*   **Immediate Blitter**: Faster blitter operations (skips wait states). Incompatible with "Wait for Blitter".
+*   **Wait for Blitter**: Fixes graphics corruption in software that doesn't properly wait for blitter operations (common on fast CPUs).
 
-### For v6.x only
+### v5.x Only
 
-- **Keyboard connected**: This option controls if a keyboard should be reported as connected, inside the emulated system. You would usually want this enabled, which is the default value.
-
-- **Subpixel Display emulation**: This will enable subpixel emulation for the display, which in some rare scenarios might give a better result during animation/scrolling. However, it will increase the resource usage, so don't enable it unless you really need it.
-
-- **Immediate Blitter**: Faster but less compatible Blitter emulation. Cannot be enabled if `Wait for Blitter` is selected.
-
-- **Wait for Blitter**: Compatibility hack for programs that don't wait for the Blitter correctly, causing graphics corruption if CPU is too fast.
+*   **Blitter Options**:
+    *   **Wait for blitter**: Most compatible.
+    *   **Immediate**: Faster but less accurate.
+*   **Fast Copper**: A hack to speed up Copper list processing. Improves performance on very slow devices (e.g., RPi 3) but causes glitches in many titles.

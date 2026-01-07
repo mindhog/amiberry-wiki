@@ -1,20 +1,33 @@
+# Quickstart Panel
+
 ![PanelQuickstart](https://github.com/BlitterStudio/amiberry/assets/3877365/217cafba-59a6-4a92-80a2-d8862b00023a)
 
-The Quickstart panel allows you to get started with a few basic options quickly, without having to go through every panel for basic settings.
-It will use some sensible defaults based on your options here, instead.
+The **Quickstart** panel is designed to get you up and running with minimal configuration. It provides sensible defaults based on the Amiga model you select.
 
-- The Amiga model dropdown, allows you to select the model you want to emulate. Typically, the A500 was the most common model for old games and demos, and the A1200 is needed to emulate newer, "AGA" ones. There are of course other models available for you to choose from. These options change the default settings for the hardware emulated, such as CPU, RAM, Chipset etc.
-- Config: for each model selected, there are a few preset configurations to help you get started quickly. The Amiga 500 for example, was most commonly used with a 512KB expansion RAM (which meant 512KB + 512KB), so there's an option that sets that up for you. Similarly with the other models, you will find different configurations depending on the model.
+## Main Options
 
-Below that, are the floppy drive options. The Amiga supported up to a total of 4 floppy drives, but the most common configuration was either 1 (the built-in one) or 2 (built-in plus an external one), so those are the options visible here. You can configure some basic options regarding the type of the floppy drive, with the defaults being the most common again, and also insert (or eject) a floppy image file in any of them as well.
+### Amiga Model
+Select the physical Amiga model you wish to emulate (e.g., A500, A1200, CD32).
+*   **A500**: Most common for older games and demos (OCS/ECS chipset).
+*   **A1200**: Required for newer "AGA" titles.
 
-Floppy images are files in any of the supported formats: `.adf`, `.adz`, `.fdi`, `.ipf`, `.zip`, `.dms`, `.gz`, `.xz`, `.scp`
+Changing this selection automatically updates chipset, CPU, and RAM settings to match the original hardware.
 
-- Start in Quickstart mode: If this checkbox is enabled, then Amiberry will show this page (Quickstart) by default, when the GUI opens up. If you disable it, the default panel will be Configurations, instead.
+### Configuration
+For each model, you can choose a specific preset configuration.
+*   *Example*: The **A500** defaults to a common expanded configuration (512KB Chip + 512KB Slow RAM).
+*   *Example*: The **A1200** defaults to a standard 2MB Chip RAM configuration.
 
-- Set Configuration: You can use this button to apply the settings you have selected above, immediately. Useful if you've been making changes and they haven't been applied yet.
+## Floppy Drives
+The Amiga supports up to 4 floppy drives (DF0 to DF3). The most common configurations are 1 or 2 drives.
+*   **Eject/Insert**: Click the button to load a floppy image (`.adf`, `.ipf`, `.zip`, etc.) or eject the current one.
+*   **Drive Type**: Basic configuration for the drive mechanism. Defaults are usually sufficient.
 
-Also in this panel, and unique to Amiberry, are a few options regarding loading pre-installed `.lha` packs that use the WHDLoad-booter:
-- Similar to the floppy drive, you can insert or eject an `.lha` file here.
+## WHDLoad Auto-boot
+Unique to Amiberry, this section allows you to launch WHDLoad-installed games directly from `.lha` packages.
+*   Insert an `.lha` file here to trigger the auto-detection mechanism.
+*   Amiberry will look up the game in its database (WHDLoad-XML) and automatically apply the best known emulator settings for that specific title.
 
-If you insert an `.lha` file, Amiberry will trigger the auto-detection mechanism to try and find a match for the game you added in the WHDLoad-XML. If a match is found, then it will consult the XML to adapt the emulator settings according to the "best-known" configuration included there. All you have to do afterwards, is Start the emulation and enjoy.
+## Other Settings
+*   **Start in Quickstart mode**: If enabled, Amiberry opens this panel by default on startup. If disabled, it defaults to the **Configurations** panel.
+*   **Set Configuration**: Immediately applies the settings selected in this panel (useful if you've made changes that haven't taken effect yet).
