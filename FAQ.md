@@ -40,3 +40,22 @@ Edit `amiberry.conf` and set: `read_config_descriptions=no`
 ### Q: Typing 'x' on the keyboard presses Enter?
 **A:** You likely have the "Keyboard as Joystick" option enabled (e.g., CD32 pad mapping).
 **Fix**: Go to **Input** panel and set Port 1 to `Mouse`, `Joystick`, or `None` instead of a Keyboard layout.
+
+## Q: I'm using a tiling window manager, and amiberry doesn't behave as it should
+
+**A:** On sway add this to your config file:
+```
+for_window [app_id="amiberry"] floating enable
+for_window [title="Amiberry GUI"] focus
+```
+
+For Hyprland
+```
+windowrule = float, ^(amiberry*|Amiberry*)$
+```
+
+For i3/i3wm
+```
+for_window [class="(?i)amiberry"] floating enable
+for_window [title="Amiberry GUI"] focus
+```
