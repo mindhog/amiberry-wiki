@@ -51,13 +51,29 @@ Commands and arguments are separated by tabs (`\t`), and each message ends with 
 
 ## Supported Commands
 
-### Basic Control
+### Emulation Control
 | Command | Arguments | Description |
 |---------|-----------|-------------|
 | `QUIT` | - | Exit Amiberry |
 | `PAUSE` | - | Pause emulation |
 | `RESUME` | - | Resume emulation |
 | `RESET` | `[HARD\|SOFT]` | Reset emulation (default: SOFT) |
+| `FRAME_ADVANCE` | `[count]` | Advance N frames when paused (default: 1) |
+
+### Floppy Disk
+| Command | Arguments | Description |
+|---------|-----------|-------------|
+| `INSERTFLOPPY` | `<path>` `<drive>` | Insert floppy (drive: 0-3) |
+| `EJECT_FLOPPY` | `<drive>` | Eject floppy from drive (0-3) |
+| `LIST_FLOPPIES` | - | List all floppy drives and contents |
+| `DISKSWAP` | `<disk_num>` `<drive_num>` | Swap disk from swapper list |
+| `QUERYDISKSWAP` | `<drive_num>` | Query disk in drive |
+
+### CD-ROM
+| Command | Arguments | Description |
+|---------|-----------|-------------|
+| `INSERTCD` | `<path>` | Insert CD image |
+| `EJECT_CD` | - | Eject CD |
 
 ### State Management
 | Command | Arguments | Description |
@@ -66,32 +82,49 @@ Commands and arguments are separated by tabs (`\t`), and each message ends with 
 | `LOADSTATE` | `<state_file>` | Load a savestate |
 | `SCREENSHOT` | `<filename>` | Take a screenshot |
 
+### Audio
+| Command | Arguments | Description |
+|---------|-----------|-------------|
+| `SET_VOLUME` | `<0-100>` | Set master volume |
+| `GET_VOLUME` | - | Get current volume |
+| `MUTE` | - | Mute audio |
+| `UNMUTE` | - | Unmute audio |
+
+### Display
+| Command | Arguments | Description |
+|---------|-----------|-------------|
+| `TOGGLE_FULLSCREEN` | - | Toggle fullscreen/windowed mode |
+| `SET_WARP` | `<0\|1>` | Enable/disable warp mode |
+| `GET_WARP` | - | Get warp mode status |
+
 ### Configuration
 | Command | Arguments | Description |
 |---------|-----------|-------------|
 | `LOAD_CONFIG` | `<config_path>` | Load a .uae config file |
+| `LIST_CONFIGS` | - | List available config files |
 | `GET_CONFIG` | `<option>` | Get a config value |
 | `SET_CONFIG` | `<option>` `<value>` | Set a config value |
-
-### Media Control
-| Command | Arguments | Description |
-|---------|-----------|-------------|
-| `INSERTFLOPPY` | `<path>` `<drive>` | Insert floppy (drive: 0-3) |
-| `INSERTCD` | `<path>` | Insert CD image |
-| `DISKSWAP` | `<disk_num>` `<drive_num>` | Swap disk from swapper list |
-| `QUERYDISKSWAP` | `<drive_num>` | Query disk in drive |
-
-### Status
-| Command | Arguments | Description |
-|---------|-----------|-------------|
 | `GET_STATUS` | - | Get emulation status |
 
-### Advanced
+### Input
 | Command | Arguments | Description |
 |---------|-----------|-------------|
-| `SEND_KEY` | `<keycode>` `<state>` | Send key (state: 0=up, 1=down) |
+| `SEND_KEY` | `<keycode>` `<state>` | Send key (state: 0=release, 1=press) |
+| `SEND_MOUSE` | `<dx>` `<dy>` `<buttons>` | Send mouse input (buttons: bit0=L, bit1=R, bit2=M) |
+| `SET_MOUSE_SPEED` | `<10-200>` | Set mouse sensitivity |
+
+### Memory Access
+| Command | Arguments | Description |
+|---------|-----------|-------------|
 | `READ_MEM` | `<address>` `<width>` | Read memory (width: 1, 2, or 4) |
 | `WRITE_MEM` | `<address>` `<width>` `<value>` | Write memory |
+
+### Utility
+| Command | Arguments | Description |
+|---------|-----------|-------------|
+| `GET_VERSION` | - | Get Amiberry and SDL version info |
+| `PING` | - | Test connection (returns PONG) |
+| `HELP` | - | List available commands |
 
 ## GET_CONFIG / SET_CONFIG Options
 
@@ -157,11 +190,32 @@ echo -e "SET_CONFIG\tfloppy_speed\t0" | nc -U /tmp/amiberry.sock
 # Insert floppy in DF0
 echo -e "INSERTFLOPPY\t/path/to/disk.adf\t0" | nc -U /tmp/amiberry.sock
 
+# Eject floppy from DF0
+echo -e "EJECT_FLOPPY\t0" | nc -U /tmp/amiberry.sock
+
+# List all floppy drives
+echo "LIST_FLOPPIES" | nc -U /tmp/amiberry.sock
+
 # Take screenshot
 echo -e "SCREENSHOT\t/tmp/screenshot.png" | nc -U /tmp/amiberry.sock
 
 # Load a savestate
 echo -e "LOADSTATE\t/path/to/save.uss" | nc -U /tmp/amiberry.sock
+
+# Set volume to 50%
+echo -e "SET_VOLUME\t50" | nc -U /tmp/amiberry.sock
+
+# Toggle fullscreen
+echo "TOGGLE_FULLSCREEN" | nc -U /tmp/amiberry.sock
+
+# Enable warp mode
+echo -e "SET_WARP\t1" | nc -U /tmp/amiberry.sock
+
+# Get version info
+echo "GET_VERSION" | nc -U /tmp/amiberry.sock
+
+# Test connection
+echo "PING" | nc -U /tmp/amiberry.sock
 ```
 
 ### Using the Test Client
@@ -177,6 +231,15 @@ python tools/ipc_client.py PAUSE
 python tools/ipc_client.py GET_STATUS
 python tools/ipc_client.py SET_CONFIG floppy_speed 0
 python tools/ipc_client.py INSERTFLOPPY /path/to/disk.adf 0
+python tools/ipc_client.py EJECT_FLOPPY 0
+python tools/ipc_client.py SET_VOLUME 75
+python tools/ipc_client.py TOGGLE_FULLSCREEN
+python tools/ipc_client.py GET_VERSION
+```
+
+The client supports tilde expansion (`~`) in file paths:
+```bash
+python tools/ipc_client.py SCREENSHOT ~/Downloads/screenshot.png
 ```
 
 ### Using Python
@@ -204,6 +267,11 @@ send_command("RESUME")
 send_command("GET_STATUS")
 send_command("SET_CONFIG", "floppy_speed", "0")
 send_command("INSERTFLOPPY", "/path/to/disk.adf", "0")
+send_command("EJECT_FLOPPY", "0")
+send_command("SET_VOLUME", "50")
+send_command("TOGGLE_FULLSCREEN")
+send_command("SET_WARP", "1")
+send_command("GET_VERSION")
 ```
 
 ## MCP Server Integration
@@ -211,11 +279,13 @@ send_command("INSERTFLOPPY", "/path/to/disk.adf", "0")
 The [Amiberry MCP Server](https://github.com/midwan/amiberry-mcp-server) provides runtime control tools that use this IPC interface. This enables Claude AI to control a running Amiberry instance.
 
 Available MCP tools:
-- `pause_emulation`, `resume_emulation`, `reset_emulation`
-- `runtime_screenshot`, `runtime_save_state`, `runtime_load_state`
-- `runtime_insert_floppy`, `runtime_insert_cd`
-- `get_runtime_status`, `runtime_get_config`, `runtime_set_config`
-- `check_ipc_connection`
+- **Emulation Control:** `pause_emulation`, `resume_emulation`, `reset_emulation`, `frame_advance`
+- **State Management:** `runtime_screenshot`, `runtime_save_state`, `runtime_load_state`
+- **Media Control:** `runtime_insert_floppy`, `runtime_eject_floppy`, `runtime_insert_cd`, `runtime_eject_cd`, `list_floppies`
+- **Audio/Display:** `set_volume`, `get_volume`, `mute`, `unmute`, `toggle_fullscreen`, `set_warp`, `get_warp`
+- **Configuration:** `get_runtime_status`, `runtime_get_config`, `runtime_set_config`, `list_configs`
+- **Input:** `send_key`, `send_mouse`, `set_mouse_speed`
+- **Utility:** `get_version`, `ping`, `check_ipc_connection`
 
 The MCP server also provides HTTP endpoints under `/runtime/` for integration with automation tools like Siri Shortcuts, Home Assistant, etc.
 
@@ -224,6 +294,16 @@ The MCP server also provides HTTP endpoints under `/runtime/` for integration wi
 ### GET_STATUS Response
 ```
 OK	Paused=false	Config=A500	Floppy0=/path/to/disk1.adf	Floppy1=/path/to/disk2.adf
+```
+
+### LIST_FLOPPIES Response
+```
+OK	DF0=/path/to/disk1.adf	DF1=<empty>	DF2=<empty>	DF3=<empty>
+```
+
+### GET_VERSION Response
+```
+OK	version=8.0.0-pre18	sdl=2.28.5
 ```
 
 ### GET_CONFIG Response
