@@ -74,3 +74,5 @@ Detailed guides and compatibility lists are available in the sidebar pages.
 
 -   [[Quick Start Guide|Quick-start-guide]]
 -   [[Compile from Source|Compile-from-source]]
+-   [[WHDLoad Workflow|WHDLoad-Workflow]]
+-   [[Input Mapping Guide|Input-Mapping-Guide]]

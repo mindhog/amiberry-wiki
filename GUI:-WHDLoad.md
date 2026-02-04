@@ -10,6 +10,7 @@ This panel contains the various options regarding Amiberry's support for WHDLoad
 - A populated WHDLoad database (`whdload_db.xml`), used for auto-detection
 
 See also: [WHDLoad Auto-booting](WHDLoad-Auto-booting) and [WHDLoad DB Structure](Structure-of-the-whdload_db.xml-file).
+See also: [WHDLoad Workflow](WHDLoad-Workflow).
 
 You can select to load an `.lha` archive here, and if recognized in the XML database, Amiberry will automatically populate the fields with the information detected. Additionally, Amiberry will automatically change emulation settings, according to those specified in the XML for this title, in order to maximize compatibility.
 

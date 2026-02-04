@@ -1,18 +1,20 @@
 ### Getting Started
-- [Home](Home)
-- [Quick Start](Quick-start-guide)
-- [Troubleshooting](Troubleshooting)
-- [Frequently Asked Questions](FAQ)
-- [Kickstart ROMs (BIOS)](Kickstart-ROMs-(BIOS))
-- [Amiberry Directories](Amiberry-directories)
-- [Compile from Source](Compile-from-source)
-- [Using Amiberry with RetroPie](Using-Amiberry-with-RetroPie)
+- [Home](https://github.com/BlitterStudio/amiberry/wiki/Home)
+- [Quick Start](https://github.com/BlitterStudio/amiberry/wiki/Quick-start-guide)
+- [Troubleshooting](https://github.com/BlitterStudio/amiberry/wiki/Troubleshooting)
+- [Frequently Asked Questions](https://github.com/BlitterStudio/amiberry/wiki/FAQ)
+- [Paths and Files](https://github.com/BlitterStudio/amiberry/wiki/Paths-and-Files)
+- [Kickstart ROMs (BIOS)](https://github.com/BlitterStudio/amiberry/wiki/Kickstart-ROMs-(BIOS))
+- [Amiberry Directories](https://github.com/BlitterStudio/amiberry/wiki/Amiberry-directories)
+- [Compile from Source](https://github.com/BlitterStudio/amiberry/wiki/Compile-from-source)
+- [Using Amiberry with RetroPie](https://github.com/BlitterStudio/amiberry/wiki/Using-Amiberry-with-RetroPie)
 - [How to Enable Integer Scaling](https://github.com/BlitterStudio/amiberry/wiki/Howto:-Enable-Integer-Scaling)
 
 ### Loading Amiga Programs
-- [WHDLoad Auto-booting](WHDLoad-Auto-booting)
-- [WHDLoad Booter FAQ](WHDLoad-Booter-FAQ)
-- [WHDLoad DB Structure](Structure-of-the-whdload_db.xml-file)
+- [WHDLoad Auto-booting](https://github.com/BlitterStudio/amiberry/wiki/WHDLoad-Auto-booting)
+- [WHDLoad Workflow](https://github.com/BlitterStudio/amiberry/wiki/WHDLoad-Workflow)
+- [WHDLoad Booter FAQ](https://github.com/BlitterStudio/amiberry/wiki/WHDLoad-Booter-FAQ)
+- [WHDLoad DB Structure](https://github.com/BlitterStudio/amiberry/wiki/Structure-of-the-whdload_db.xml-file)
 
 ### Amiberry GUI
 - [About](https://github.com/BlitterStudio/amiberry/wiki/GUI:-About)
@@ -42,18 +44,19 @@
 - [Hardware Info](https://github.com/BlitterStudio/amiberry/wiki/GUI:-HardwareInfo)
 
 ### Input & Controllers
-- [Setting up Input Controllers](Setting-up-Input-Controllers)
-- [Setting up Keyboard Controllers](Setting-up-Keyboard-Controllers)
-- [Custom Events](Custom-Events)
-- [RetroArch Commands](RetroArch-Commands)
-- [Mouse/Joystick Autoswitching](Mouse-Joystick-autoswitch-option)
+- [Input Mapping Guide](https://github.com/BlitterStudio/amiberry/wiki/Input-Mapping-Guide)
+- [Setting up Input Controllers](https://github.com/BlitterStudio/amiberry/wiki/Setting-up-Input-Controllers)
+- [Setting up Keyboard Controllers](https://github.com/BlitterStudio/amiberry/wiki/Setting-up-Keyboard-Controllers)
+- [Custom Events](https://github.com/BlitterStudio/amiberry/wiki/Custom-Events)
+- [RetroArch Commands](https://github.com/BlitterStudio/amiberry/wiki/RetroArch-Commands)
+- [Mouse/Joystick Autoswitching](https://github.com/BlitterStudio/amiberry/wiki/Mouse-Joystick-autoswitch-option)
 
 ### Advanced & Integration
-- [amiberry.conf options](Amiberry.conf-options)
-- [Command Line Reference](Command-line-reference)
-- [D-Bus Support](DBUS-support)
-- [Using GPIO pins for LEDs](Using-GPIO-pins-for-LEDs)
-- [Version History](Version-history)
+- [amiberry.conf options](https://github.com/BlitterStudio/amiberry/wiki/Amiberry.conf-options)
+- [Command Line Reference](https://github.com/BlitterStudio/amiberry/wiki/Command-line-reference)
+- [D-Bus Support](https://github.com/BlitterStudio/amiberry/wiki/DBUS-support)
+- [Using GPIO pins for LEDs](https://github.com/BlitterStudio/amiberry/wiki/Using-GPIO-pins-for-LEDs)
+- [Version History](https://github.com/BlitterStudio/amiberry/wiki/Version-history)
 
 ### Development
-- [Release Test Script](Test-script-for-testing-a-new-release-of-Amiberry)
+- [Release Test Script](https://github.com/BlitterStudio/amiberry/wiki/Test-script-for-testing-a-new-release-of-Amiberry)
