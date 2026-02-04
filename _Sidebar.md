@@ -7,7 +7,7 @@
 - [Amiberry Directories](Amiberry-directories)
 - [Compile from Source](Compile-from-source)
 - [Using Amiberry with RetroPie](Using-Amiberry-with-RetroPie)
-- [How to Enable Integer Scaling](Howto:-Enable-Integer-Scaling)
+- [How to Enable Integer Scaling](https://github.com/BlitterStudio/amiberry/wiki/Howto:-Enable-Integer-Scaling)
 
 ### Loading Amiga Programs
 - [WHDLoad Auto-booting](WHDLoad-Auto-booting)
