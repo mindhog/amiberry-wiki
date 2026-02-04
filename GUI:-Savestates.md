@@ -1,3 +1,5 @@
+# Savestates Panel
+
 ![PanelSavestates](https://github.com/user-attachments/assets/12bd8fef-fdd3-49a1-9fd0-eb7dd9e360a1)
 
 In this panel, you can create new Save States or load existing ones that you have previously saved, and you are able to delete an existing Save State (including its associated screenshot).
@@ -74,7 +76,7 @@ In newer Amiberry versions, the following command is equivalent (the Configurati
 
 - `amiberry --config some-name.uae --statefile some-name.uss -G`
 
-**Note:** The above examples are the only way to load/start a Save State file and have the emulation state honor the **Screen mode: ** setting contained in any associated `.uae` config file. (see below)
+**Note:** The above examples are the only way to load/start a Save State file and have the emulation state honor the **Screen mode:** setting contained in any associated `.uae` config file (see below).
 
 Direct loading and mime-type detection of save state `.uss` files, is provided by newer versions of Amiberry. This allows for desktop users, to create a Save State, and be able to double-click on the resultant `*.uss` file icon, to load and start any save state file. You can also use the commandline to direct load save state files, with the following commands;
 

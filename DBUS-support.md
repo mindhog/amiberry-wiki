@@ -1,7 +1,16 @@
-Since version 5.6.5, Amiberry has optional DBUS support, for triggering events from external applications.
-This is enabled only if `USE_DBUS` is defined in compilation (both the Makefile and CMakeLists.txt have support for it).
+# D-Bus Support
 
-The DBUS interface name is `com.blitterstudio.amiberry`.
+# D-Bus Support
+
+Since version 5.6.5, Amiberry has optional D-Bus support for triggering events from external applications.
+
+## Enabling support
+
+D-Bus support is only available if `USE_DBUS` is defined at build time (both the Makefile and CMakeLists.txt have support for it). See [Compile from Source](Compile-from-source) if you build Amiberry yourself.
+
+## Interface name
+
+The D-Bus interface name is `com.blitterstudio.amiberry`.
 
 ## Supported Commands
 

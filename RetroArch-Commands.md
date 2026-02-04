@@ -1,51 +1,50 @@
-If you have enabled RetroArch controller mapping, via the [Setting up Input Controllers](https://github.com/BlitterStudio/amiberry/wiki/Setting-up-Input-Controllers) then 
+# RetroArch Commands
 
+When RetroArch controller mapping is enabled, Amiberry can read HotKey bindings from a RetroArch controller `.cfg` and use them for common emulator actions.
+
+## Prerequisites
+
+- RetroArch controller mapping enabled (see [Setting up Input Controllers](Setting-up-Input-Controllers)).
+- A controller mapping `.cfg` file available to Amiberry (set the path in the [Paths panel](GUI:-Paths)).
 
 ## Setting a HotKey
 
-The HotKey button is used by Amiberry (and RetroArch) to allow additional buttons to be mapped through a combination of button presses. i.e. pressing the HotKey plus one other button will perform an additional function.
+The HotKey button is used by Amiberry (and RetroArch) to allow additional functions with a button chord (HotKey + another button).
 
-This is set in the Controller .cfg file with the following line: (example value shown)
+Set the HotKey in the controller `.cfg` file:
 ```
 input_enable_hotkey_btn = "0"
 ```
 
-The available functions to use in combination with the HotKey are set in the Controller .cfg file with the following lines: (example values shown)
-
+Then add functions that are triggered when held with the HotKey:
 ```
 input_menu_toggle_btn = "12"
 input_reset_btn = "14"
 input_exit_emulator_btn = "3"
 ```
 
-It is common-place, although not mandatory, that the HotKey button is in the 'Select' button position on common controller layouts (Playstation, Nintendo etc), and often combined with 'Start' button to quit the emulator. (Creating the common START+SELECT quit option)
-
-Additional functions can be mapped to unused or disables HotKey combinations, and can be set by the using the [Customised Controls](https://github.com/BlitterStudio/amiberry/wiki/GUI:-Custom) panel.
+It is common (but not required) to map HotKey to **Select** and combine it with **Start** to quit (START+SELECT).
 
 ## Available HotKey Functions
 
-### Quit Key - aka 'exit emulator'
-- This button, in combination with the HotKey, is used to quit the emulator whilst running.
-- This button used here can also be used to quit the emulator whilst under the GUI/Menu environment.
-- By default, this option is enabled.
+### Quit Key (exit emulator)
+- HotKey + button quits the emulator while running.
+- The same button can also be used to quit from the GUI.
+- Enabled by default.
 
-### Menu Key - aka 'menu toggle'
-- This button, in combination with the HotKey, is used to return to the Amiberry GUI/Menu the emulator whilst running.
-- This button used here can also be used to return to emulation whilst under the GUI/Menu environment.
-- By default, this option is enabled.
+### Menu Key (menu toggle)
+- HotKey + button returns to the Amiberry GUI while running.
+- The same button can also return to emulation from the GUI.
+- Enabled by default.
 
 ### Reset Key
-- This button, in combination with the HotKey, is used to reset the emulated Amiga whilst running.
-- By default, this option is not enabled.
+- HotKey + button resets the emulated Amiga.
+- Not enabled by default.
 
+## Not yet supported
 
-## HotKey Functions not yet supported
+RetroArch HotKey functions for SaveState loading/saving and changing the current SaveState slot are not currently supported by Amiberry.
 
-RetroArch HotKey functions for SaveState Loading and Saving, and changing of the current Save State Number are not presently supported by Amiberry.
+## Enabling or disabling RetroArch commands
 
-
-## Enabling / Disabling the RetroArch Commands
-
-It is possible to choose which of the available RetroArch commands are used, by changing the option for each command in the Misc. Panel.
-
-These selections will be stored within any saved .uae file 
+You can enable/disable specific RetroArch commands in the [Misc panel](GUI:-Misc). These settings are stored in the saved `.uae` file.

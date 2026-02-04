@@ -1,6 +1,10 @@
+# Virtual Keyboard Panel
+
 ![PanelVkbd](https://github.com/BlitterStudio/amiberry/assets/3877365/fc6ce93c-f2c0-437a-ad35-493e36ee1d99)
 
-In this panel, you can configure the various options for Amiberry's On-screen (virtual) keyboard.
+In this panel, you can configure the various options for Amiberry's on-screen (virtual) keyboard.
+
+## Options
 
 - **Virtual Keyboard enabled**: controls if the on-screen keyboard will be enabled or not. All the options below this depend on it, so they will be disabled if this option is disabled as well.
 - **High-Resolution**: If enabled, Amiberry will use a larger keyboard image when showing the on-screen keyboard, which can be useful for high resolution displays.

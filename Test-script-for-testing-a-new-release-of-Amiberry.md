@@ -1,3 +1,5 @@
+# Release Test Script
+
 Before start testing make sure that *all* automated builds are green. 
 Prerequisites: A machine to test on, kickstarts (1.2 until 3.2.2) for A500, A1200, A3000, A4000 and A4000T. Workbench 3.1,3.1.4 or 3.2. Some Amiga and amiberry knowledge.
 

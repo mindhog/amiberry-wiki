@@ -1,6 +1,16 @@
+# Amiberry Directories
+
 ## Overview
 
 Amiberry has traditionally behaved as a "Portable" app, meaning that it was designed to expect everything under the same directory it started from. The startup path would determine where it would look for all the required sub-dirs and files (e.g. `data`, `conf` etc.). This has changed after versions 5.7.4 and 6.3.4. Below, you'll find a detailed description of all the changes.
+
+## Quick reference
+
+If these environment variables are set and point to valid directories, they override the defaults:
+- `AMIBERRY_DATA_DIR` (data files)
+- `AMIBERRY_HOME_DIR` (user files: floppies, roms, etc.)
+- `AMIBERRY_CONFIG_DIR` (configuration files)
+- `AMIBERRY_PLUGINS_DIR` (plugin libraries)
 
 ## If you want to keep the Portable mode behavior
 
@@ -72,6 +82,6 @@ The following directories are now created in the configured `HOME` path:
 - savestates
 - screenshots
 
-As well as the logfile (amiberry.log)
+As well as the logfile (`amiberry.log`).
 
-This standardizes the behavior as a normal Linux application, still allows the possibility to manually override the default locations if necessary.
+This standardizes the behavior as a normal Linux application while still allowing manual overrides when needed.

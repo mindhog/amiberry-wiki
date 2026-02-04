@@ -1,3 +1,5 @@
+# I/O Ports Panel
+
 ![PanelIOPorts](https://github.com/user-attachments/assets/8392b190-1455-4d4e-8ec3-cb6da15888d5)
 
 In this panel, you can configure the various I/O Ports that Amiberry can emulate.

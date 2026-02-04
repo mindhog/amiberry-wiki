@@ -1,3 +1,5 @@
+# Compile from Source
+
 ## Compiling Amiberry from source
 
 > [!TIP]
