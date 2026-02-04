@@ -20,6 +20,18 @@ The socket is created at:
 - **Linux**: `$XDG_RUNTIME_DIR/amiberry.sock` (falls back to `/tmp/amiberry.sock`)
 - **macOS/FreeBSD**: `/tmp/amiberry.sock`
 
+### Multiple Instances
+
+If you run multiple Amiberry instances, each will use a different socket:
+- First instance: `amiberry.sock`
+- Second instance: `amiberry_1.sock`
+- Third instance: `amiberry_2.sock`
+- ...and so on (up to 10 instances)
+
+### Stale Socket Cleanup
+
+If Amiberry crashes or is killed without proper cleanup, a stale socket file may remain. On the next startup, Amiberry automatically detects and removes stale sockets by checking if any process is actually listening.
+
 ## Protocol
 
 The IPC protocol is text-based and simple:
