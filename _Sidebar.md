@@ -52,6 +52,7 @@
 - [Mouse/Joystick Autoswitching](https://github.com/BlitterStudio/amiberry/wiki/Mouse-Joystick-autoswitch-option)
 
 ### Advanced & Integration
+- [Shaders](https://github.com/BlitterStudio/amiberry/wiki/Shaders)
 - [amiberry.conf options](https://github.com/BlitterStudio/amiberry/wiki/Amiberry.conf-options)
 - [Command Line Reference](https://github.com/BlitterStudio/amiberry/wiki/Command-line-reference)
 - [D-Bus Support](https://github.com/BlitterStudio/amiberry/wiki/DBUS-support)

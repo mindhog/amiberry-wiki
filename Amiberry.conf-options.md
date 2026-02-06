@@ -200,11 +200,13 @@ Controller button used to toggle the virtual keyboard.
 
 ## Shaders
 
+See the [Shaders](https://github.com/BlitterStudio/amiberry/wiki/Shaders) wiki page for full documentation.
+
 ### `shader`
-Shader to use for native modes.
+Shader to use for native (Amiga chipset) modes. Can be a built-in name (`none`, `tv`, `pc`, `lite`, `1084`), a single-pass shader filename (`crt-pi.glsl`), or a multi-pass preset path (`crt/crt-aperture.glslp`).
 
 ### `shader_rtg`
-Shader to use for RTG modes.
+Shader to use for RTG (Picasso96) modes. Accepts the same values as `shader`.
 
 ### `force_mobile_shaders`
 Force mobile-optimized shaders.
