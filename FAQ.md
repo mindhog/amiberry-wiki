@@ -45,8 +45,9 @@ Edit `amiberry.conf` and set: `read_config_descriptions=no`
 
 **A:** On sway add this to your config file:
 ```
-for_window [app_id="amiberry"] floating enable
-for_window [title="Amiberry GUI"] focus
+for_window [app_id="(?i)amiberry"] floating enable, border pixel 0
+for_window [title="Amiberry GUI"] focus, border none
+
 ```
 
 For Hyprland
