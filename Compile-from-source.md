@@ -28,6 +28,17 @@ Under macOS, you will need to install the required libraries. For example by usi
 
         brew install cmake sdl2 mpg123 sdl2_image flac libmpeg2 libserialport portmidi enet libpcap zstd dylibbundler
 
+### Windows
+
+Amiberry supports Windows x86_64 using MinGW-w64 (GCC).
+
+```powershell
+# Prerequisites: MinGW-w64 (GCC), CMake, Ninja, vcpkg
+$env:VCPKG_ROOT = "path\to\vcpkg"
+cmake --preset windows-release
+cmake --build out/build/windows-release -j12
+```
+
 ### Build Amiberry
 
 Amiberry uses CMake to build. The following commands will create a `build` directory, configure the build, and then compile the source code:
