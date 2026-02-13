@@ -59,8 +59,8 @@ The following options are enabled by default:
 The following CMake options are disabled by default. You can choose to enable them, if you want to use them (note that some require extra libraries):
 - `USE_GPIOD `- Use [libgpiod](https://libgpiod.readthedocs.io/en/latest/) to control GPIO LEDs (Power, HDD, Floppy). Only makes sense on boards that have GPIO pins (e.g. Raspberry Pi). You will obviously need the library installed as well, to make use of this.
 - `USE_DBUS `- Enable [D-BUS](https://www.freedesktop.org/wiki/Software/dbus/) to control the emulator from another application. Useful if you have another front-end that you want to use, instead of Amiberry's own GUI.
-- `USE_OPENGL `- Use the OpenGL back-end with shader support. Currently not fully implemented! Do not enable!
-- `WITH_OPTIMIZE `- Generates the most optimal march and/or mcpu flags for your cpu. EXPERIMENTAL!
+- `USE_OPENGL `- Use the OpenGL back-end with shader support.
+- `WITH_OPTIMIZE `- Generates the most optimal march and/or mcpu flags for your cpu.
 - `WITH_LTO `- Uses Link Time Optimizations. Will take a lot of time. EXPERIMENTAL!
 
 #### Debug build
