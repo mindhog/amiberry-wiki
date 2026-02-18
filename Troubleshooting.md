@@ -10,6 +10,14 @@ This page collects common checks and links for diagnosing issues. If you do not 
 - Try disabling JIT for compatibility testing or enabling it for speed, depending on the title.
 - On low-power devices, reduce display features (scanlines, high resolutions) in [Display](GUI:-Display).
 
+### ARM64 JIT (Apple Silicon / AArch64 Linux)
+
+- Current ARM64 JIT builds include safety guards for known unstable startup blocks.
+- If a Workbench app/game hangs only with JIT enabled, test with JIT off first to confirm scope.
+- Use these environment variables only for diagnostics:
+  - `AMIBERRY_ARM64_GUARD_VERBOSE=1` enables detailed guard-learning logs.
+  - `AMIBERRY_ARM64_DISABLE_HOTSPOT_GUARD=1` disables optional hotspot logic, but does **not** bypass the fixed safety guard for known-bad startup range.
+
 ### Wayland (Linux) stutter
 
 - Wayland can introduce additional latency on some setups. If possible, compare behavior on Xorg.
