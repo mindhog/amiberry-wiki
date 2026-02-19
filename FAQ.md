@@ -30,6 +30,9 @@ Edit `amiberry.conf` and set: `read_config_descriptions=no`
 *   **Command Line**: `amiberry --autoload game.cue`
 *   *Note*: Do not use an A1200 config; use the CD32 Quickstart mode.
 
+### Q: Why is my physical Audio CD not detected on macOS?
+**A:** macOS natively mounts Audio CDs, which locks the drive. Amiberry has a fallback to read the raw character device instead, but the CD *must* be inserted and recognized by macOS before starting Amiberry for it to be assigned.
+
 ## WHDLoad
 
 ### Q: Questions about the WHDLoad Booter?

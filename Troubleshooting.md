@@ -112,6 +112,12 @@ This page collects common checks and links for diagnosing issues. If you do not 
 - Ensure a valid Kickstart ROM is selected in [ROM](GUI:-ROM).
 - Disable RTG temporarily and test with native display modes.
 
+## CD / DVD Drives
+
+### Physical Audio CD not detected (macOS)
+- macOS mounts Audio CDs via `cddafs` which locks the drive. Amiberry uses a fallback to read the raw character filesystem.
+- Make sure the CD is inserted and spun up in macOS *before* you launch the emulator so DiskArbitration can map it.
+
 ## Paths and logs
 
 - Confirm directory locations in [Amiberry Directories](Amiberry-directories).
