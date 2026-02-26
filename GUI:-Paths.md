@@ -35,5 +35,9 @@ These set the default starting directories for file dialogs:
 ## Actions
 
 *   **Rescan Paths**: Forces a rescan of the System ROMs folder and specific resource paths. Use this after adding new Kickstart files.
-*   **Update WHDLoad XML**: Downloads the latest `whdload_db.xml` (requires internet). This database is used for the WHDLoad Auto-booter.
+*   **Update WHDBooter files**: Downloads the latest WHDLoad executables, boot data, kickstart RTB files, and `whdload_db.xml` (requires internet). The XML database is used for the WHDLoad Auto-booter.
 *   **Update Controllers DB**: Downloads the latest Community `gamecontrollerdb.txt` for improved controller compatibility.
+
+## Notes
+
+*   On macOS, the default paths are under `~/Library/Application Support/Amiberry/`, which contains a space in the path. This is handled correctly by Amiberry for all operations including file downloads.

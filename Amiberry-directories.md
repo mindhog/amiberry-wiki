@@ -41,6 +41,12 @@ The DATA directory (where the `data` folder and sub-dirs reside). On macOS, this
 ### HOME
 
 The HOME directory (where user-configurable files and folders reside, like `floppies`, `harddrives`, `roms`, etc.)
+
+**macOS:**
+- The HOME directory is `~/Library/Application Support/Amiberry` (standard macOS convention). This is created automatically on first run.
+- Note: this path contains a space. All internal operations handle this correctly.
+
+**Linux:**
 - If an ENV variable named `AMIBERRY_HOME_DIR` is set, and it points to an existing directory, that will be used as the home directory.
 - If the above doesn't exist, it will look for `$HOME/Amiberry` instead. If that directory does not yet exist, it will be created. This is the most common scenario. If you don't want the directory created under `$HOME`, create an ENV variable named `AMIBERRY_HOME_DIR` and point it to another (existing) directory, instead.
 - Finally, in the unlikely case that all the above checks failed, it will use the fallback method of expecting it under the current directory (Portable mode).
@@ -48,8 +54,13 @@ The HOME directory (where user-configurable files and folders reside, like `flop
 ### CONFIG
 
 The CONFIG directory (where the application configs are saved, what used to be the `conf` directory)
+
+**macOS:**
+- The CONFIG directory is `~/Library/Application Support/Amiberry/Configurations`. This is created automatically.
+
+**Linux:**
 - If an ENV variable named `AMIBERRY_CONFIG_DIR` is found, and it points to an existing directory, it will be used.
-- Otherwise, `$HOME/Amiberry/conf` (or `$HOME/Amiberry/Configurations` on macOS) will be created and used.
+- Otherwise, `$HOME/Amiberry/conf` will be created and used.
 - In the unlikely scenario that all the above checks failed, it will use the fallback of expecting it under the current directory + `/conf`.
 
 ### PLUGINS
@@ -84,4 +95,6 @@ The following directories are now created in the configured `HOME` path:
 
 As well as the logfile (`amiberry.log`).
 
-This standardizes the behavior as a normal Linux application while still allowing manual overrides when needed.
+On macOS, all of the above HOME subdirectories are created under `~/Library/Application Support/Amiberry/` instead.
+
+This standardizes the behavior as a normal application on each platform while still allowing manual overrides when needed.
