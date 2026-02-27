@@ -4,7 +4,7 @@
   <img src="https://i2.wp.com/blitterstudio.com/wp-content/uploads/2020/01/Logo-v3-1.png?resize=768%2C543&ssl=1" alt="Amiberry Logo" width="400"/>
 
   # Amiberry
-  **Optimized Amiga Emulator for macOS and Linux**
+  **Optimized Amiga Emulator for macOS, Linux, Windows and Android**
 
   [![Development Builds](https://img.shields.io/badge/Development%20Builds-nightly.link-orange)](https://nightly.link/BlitterStudio/amiberry/workflows/c-cpp.yml/master)
   [![Discord](https://img.shields.io/badge/Discord-Join%20Chat-5865F2?logo=discord&logoColor=white)](https://discord.gg/wWndKTGpGV)
@@ -14,11 +14,11 @@
 
 ---
 
-**Amiberry** is an optimized Amiga emulator designed for ARM (32/64-bit), x86_64, and RISC-V platforms. It natively runs on **Linux** and **macOS**, providing a high-performance emulation experience suitable for everything from low-power SBCs (like Raspberry Pi) to powerful desktop workstations.
+**Amiberry** is an optimized Amiga emulator designed for ARM (32/64-bit), x86_64, and RISC-V platforms. It natively runs on **Linux**, **macOS**, **Windows** and **Android**, providing a high-performance emulation experience suitable for everything from low-power SBCs (like Raspberry Pi) to powerful desktop workstations and mobile devices.
 
 ## ✨ Features
 
--   **High Performance JIT**: Custom Just-In-Time compiler for extreme speed on supported devices.
+-   **High Performance JIT**: Custom Just-In-Time compiler for extreme speed on ARM64 (macOS, Linux, Android) and x86.
 -   **WHDLoad BOOTER**: Native support for launching WHDLoad titles directly, handling all configuration automatically.
 -   **RetroArch Integration**: Seamless mapping for RetroArch controllers.
 -   **Host Tools Integration**: Launch host applications directly from the emulation.
@@ -67,6 +67,12 @@ brew install --cask amiberry
 3.  Drag `Amiberry.app` to your `Applications` folder.
 
 > **Note**: For development builds, file associations for `.uae`, `.adf`, and `.lha` are set up automatically.
+
+### Android 🤖
+
+Amiberry supports Android on AArch64 and x86_64, with full ARM64 JIT support.
+
+See [[Compile from Source|Compile-from-source]] for build instructions.
 
 ## 📚 Documentation
 

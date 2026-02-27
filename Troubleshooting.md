@@ -10,13 +10,19 @@ This page collects common checks and links for diagnosing issues. If you do not 
 - Try disabling JIT for compatibility testing or enabling it for speed, depending on the title.
 - On low-power devices, reduce display features (scanlines, high resolutions) in [Display](GUI:-Display).
 
-### ARM64 JIT (Apple Silicon / AArch64 Linux)
+### ARM64 JIT (Apple Silicon / AArch64 Linux / Android)
 
+- ARM64 JIT is supported on macOS (Apple Silicon), Linux (AArch64), and Android (AArch64).
 - Current ARM64 JIT builds include safety guards for known unstable startup blocks.
 - If a Workbench app/game hangs only with JIT enabled, test with JIT off first to confirm scope.
 - Use these environment variables only for diagnostics:
   - `AMIBERRY_ARM64_GUARD_VERBOSE=1` enables detailed guard-learning logs.
   - `AMIBERRY_ARM64_DISABLE_HOTSPOT_GUARD=1` disables optional hotspot logic, but does **not** bypass the fixed safety guard for known-bad startup range.
+
+#### Android-specific JIT notes
+
+- JIT code memory uses RWX (read-write-execute) anonymous mappings. If SELinux denies `PROT_EXEC`, a diagnostic hint is logged.
+- On Android, run `adb logcat | grep -E 'amiberry|JIT|SELinux|avc'` to check for JIT-related issues.
 
 ### Wayland (Linux) stutter
 
