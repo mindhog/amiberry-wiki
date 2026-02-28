@@ -30,14 +30,55 @@ Under macOS, you will need to install the required libraries. For example by usi
 
 ### Windows
 
-Amiberry supports Windows x86_64 using MinGW-w64 (GCC).
+Amiberry supports Windows x86_64 using MinGW-w64 (GCC). Dependencies are managed through [vcpkg](https://github.com/microsoft/vcpkg).
+
+#### Prerequisites
+
+- MinGW-w64 (GCC)
+- CMake
+- Ninja
+- vcpkg
+
+#### Setting up vcpkg
+
+**1. Clone and bootstrap vcpkg:**
 
 ```powershell
-# Prerequisites: MinGW-w64 (GCC), CMake, Ninja, vcpkg
-$env:VCPKG_ROOT = "path\to\vcpkg"
+git clone https://github.com/microsoft/vcpkg.git C:\vcpkg
+cd C:\vcpkg
+.\bootstrap-vcpkg.bat
+```
+
+**2. Set the `VCPKG_ROOT` environment variable** to `C:\vcpkg` (or wherever you cloned it). You can set this as a system or user environment variable.
+
+#### Building from the command line
+
+```powershell
+$env:VCPKG_ROOT = "C:\vcpkg"
 cmake --preset windows-release
 cmake --build out/build/windows-release -j12
 ```
+
+#### Building with CLion
+
+CLion's bundled MinGW toolchain works well with Amiberry. After setting up vcpkg (see above):
+
+**1.** Open the Amiberry project in CLion.
+
+**2.** Go to **Settings → Build, Execution, Deployment → CMake**.
+
+**3.** In the **CMake options** field, add:
+
+```
+-DCMAKE_TOOLCHAIN_FILE=C:/vcpkg/scripts/buildsystems/vcpkg.cmake -DVCPKG_TARGET_TRIPLET=x64-mingw-dynamic
+```
+
+> [!NOTE]
+> Use `x64-mingw-dynamic` for dynamic linking or `x64-mingw-static` for static linking, depending on your preference.
+
+**4.** Make sure `VCPKG_ROOT` is set — either as a system environment variable, or added in CLion's run/debug configuration environment variables.
+
+**5.** CLion should now be able to configure and build the project using its built-in CMake integration.
 
 ### Build Amiberry
 
@@ -50,7 +91,7 @@ You can also use Ninja, if you prefer:
       cmake -B build -G Ninja && cmake --build build
 
 
-CMake’s default installation prefix is /usr/local/. To change this, specify a different prefix when invoking CMake.
+CMake's default installation prefix is /usr/local/. To change this, specify a different prefix when invoking CMake.
 For example, to install under /opt, use:
 
       cmake -B build -G Ninja -DCMAKE_INSTALL_PREFIX=/opt && cmake --build build
