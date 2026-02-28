@@ -212,6 +212,16 @@ Shader to use for RTG (Picasso96) modes. Accepts the same values as `shader`.
 Force mobile-optimized shaders.
 * **Values**: `yes`, `no`
 
+## Bezels
+
+### `use_custom_bezel`
+Enable a custom bezel overlay image.
+* **Values**: `yes`, `no`
+
+### `custom_bezel`
+Filename of the bezel image (relative to the bezels directory). Set to `none` to disable.
+* **Example**: `custom_bezel=commodore_1084.png`
+
 ## Paths
 
 These paths are auto-managed and set by the **Paths** panel and **Rescan Paths**:
@@ -238,6 +248,7 @@ These paths are auto-managed and set by the **Paths** panel and **Rescan Paths**
 - `video_dir`
 - `themes_path`
 - `shaders_path`
+- `bezels_path`
 
 ## Auto-managed lists
 

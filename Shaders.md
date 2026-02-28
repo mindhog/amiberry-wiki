@@ -55,7 +55,7 @@ These are the original crtemu shaders, specified by name:
 - `1084` - Commodore 1084 monitor emulation
 - `none` - No shader (fastest)
 
-Built-in shaders support an optional CRT bezel frame overlay.
+Built-in shaders support an optional CRT bezel frame overlay. For custom bezels that work with **all** shader types, see [Custom Bezel Overlays](#custom-bezel-overlays) below.
 
 ### External Single-Pass Shaders (.glsl)
 Any `.glsl` file placed at the top level of the `shaders/` directory can be used. Simply specify the filename:
@@ -258,6 +258,55 @@ void main() {
 - `OriginalHistory.texture` / `OriginalHistory.video_size` - Original unprocessed input
 - Aliased pass references (e.g., `BloomPass.texture` if a pass has `alias = BloomPass`)
 - LUT sampler uniforms by name (e.g., `SamplerLUT1`)
+
+## Custom Bezel Overlays
+
+In addition to shaders, Amiberry supports custom bezel overlays -- PNG images of CRT monitor frames (or any decorative border) that are drawn over the emulator output. Unlike the built-in CRT bezel (which only works with built-in shaders), custom bezels work with **all** shader types: built-in, external GLSL, and multi-pass presets.
+
+### Setup
+
+1. **Place bezel images** in the `Bezels/` directory (created automatically):
+   - macOS: `~/Library/Application Support/Amiberry/Bezels/`
+   - Linux: `~/.config/amiberry/bezels/`
+   - Windows: `<amiberry_dir>\Bezels\`
+
+2. **Image requirements**:
+   - Format: PNG or JPEG (PNG recommended for transparency)
+   - The image should have a **transparent area** where the emulator screen shows through (the "screen hole")
+   - Common resolutions: 1920x1080, 2560x1440, or higher
+   - The bezel is stretched to fill the entire window; the emulator output is automatically fitted within the transparent region
+
+3. **Enable in the GUI**:
+   - Go to **Filter** panel
+   - In the **Bezel Overlay** section, select a bezel from the **Custom bezel** dropdown
+   - The bezel is applied immediately
+
+### How It Works
+
+Amiberry scans the bezel image's alpha channel to detect the transparent "screen hole" bounding box. The emulator output is then rendered to fill that region exactly, and the bezel is drawn on top as a full-window overlay with alpha blending. This means:
+
+- The screen hole shape is determined by the bezel image itself
+- No manual configuration of screen coordinates is needed
+- Window resizing automatically scales both the bezel and the screen area
+
+### Built-in vs Custom Bezels
+
+The built-in CRT bezel and custom bezels are **mutually exclusive**. Selecting a custom bezel disables the built-in one, and vice versa.
+
+### Configuration
+
+Custom bezel settings are saved in `amiberry.conf`:
+```
+use_custom_bezel=yes
+custom_bezel=my_monitor.png
+bezels_path=/path/to/bezels/
+```
+
+### Tips
+
+- For best results, use bezel images at your display's native resolution
+- Bezels with anti-aliased edges around the screen hole work well -- the alpha detection uses a threshold of 50% opacity
+- Subdirectories inside the `Bezels/` folder are scanned recursively, so you can organize bezels by category
 
 ## Performance Tips
 
