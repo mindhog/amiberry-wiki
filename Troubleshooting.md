@@ -5,10 +5,10 @@ This page collects common checks and links for diagnosing issues. If you do not 
 ## Performance or stutter
 
 - Review the [FAQ](FAQ) performance entries first.
-- Check CPU and chipset settings in [CPU](GUI:-CPU) and [Chipset](GUI:-Chipset).
-- If you use RTG, confirm the configuration in [RTG](GUI:-RTG).
+- Check CPU and chipset settings in [CPU](GUI-CPU) and [Chipset](GUI-Chipset).
+- If you use RTG, confirm the configuration in [RTG](GUI-RTG).
 - Try disabling JIT for compatibility testing or enabling it for speed, depending on the title.
-- On low-power devices, reduce display features (scanlines, high resolutions) in [Display](GUI:-Display).
+- On low-power devices, reduce display features (scanlines, high resolutions) in [Display](GUI-Display).
 
 ### ARM64 JIT (Apple Silicon / AArch64 Linux / Android)
 
@@ -32,25 +32,25 @@ This page collects common checks and links for diagnosing issues. If you do not 
 
 ## Audio issues
 
-- Verify output device and buffer settings in [Sound](GUI:-Sound).
+- Verify output device and buffer settings in [Sound](GUI-Sound).
 - Try increasing `default_sound_buffer` if you hear crackling.
 - If using Bluetooth audio, try a wired output device for testing.
 - Disable audio enhancements in the OS audio control panel if present.
 
 ### Audio crackle under load
 
-- Increase audio buffer size in [Sound](GUI:-Sound).
+- Increase audio buffer size in [Sound](GUI-Sound).
 - Reduce CPU‑heavy options (e.g., high resolutions or scanlines).
 
 ### No audio output
 
-- Confirm the selected output device in [Sound](GUI:-Sound).
+- Confirm the selected output device in [Sound](GUI-Sound).
 - Check that the system mixer is not muted and the device is the active default.
-- Try switching between pull/push audio modes in [Sound](GUI:-Sound).
+- Try switching between pull/push audio modes in [Sound](GUI-Sound).
 
 ## Input problems
 
-- Confirm device selection and mappings in [Input](GUI:-Input).
+- Confirm device selection and mappings in [Input](GUI-Input).
 - For controller mappings, review [Setting up Input Controllers](Setting-up-Input-Controllers) and [Custom Events](Custom-Events).
 - For keyboard-as-joystick, see [Setting up Keyboard Controllers](Setting-up-Keyboard-Controllers).
 
@@ -63,29 +63,29 @@ This page collects common checks and links for diagnosing issues. If you do not 
 ### Controller not detected
 
 - Verify the controller is visible to the OS.
-- On Linux, check `gamecontrollerdb.txt` is present under `controllers` and **Rescan Paths** in [Paths](GUI:-Paths).
+- On Linux, check `gamecontrollerdb.txt` is present under `controllers` and **Rescan Paths** in [Paths](GUI-Paths).
 - Try unplugging/replugging the controller and restarting Amiberry.
 
 ### RetroArch mappings not applied
 
-- Ensure the correct RetroArch `.cfg` file is selected in [Paths](GUI:-Paths).
+- Ensure the correct RetroArch `.cfg` file is selected in [Paths](GUI-Paths).
 - Re-run **Rescan Paths** after updating controller configs.
 
 ## ROM and Kickstart errors
 
 - Ensure ROMs are in the configured Kickstarts directory and detected by checksum.
-- See [Kickstart ROMs (BIOS)](Kickstart-ROMs-(BIOS)) and [ROM Panel](GUI:-ROM).
+- See [Kickstart ROMs (BIOS)](Kickstart-ROMs-(BIOS)) and [ROM Panel](GUI-ROM).
 
 ### ROM not detected
 
 - Verify the ROM file is not zipped and has a correct checksum.
-- Re-run **Rescan Paths** in the [Paths panel](GUI:-Paths).
+- Re-run **Rescan Paths** in the [Paths panel](GUI-Paths).
  - Make sure the ROM directory casing matches your OS (see [Paths and Files](Paths-and-Files)).
 
 ## WHDLoad issues
 
 - Verify your WHDLoad archive is recognized and mapped.
-- See [WHDLoad Auto-booting](WHDLoad-Auto-booting), [WHDLoad Booter FAQ](WHDLoad-Booter-FAQ), and [WHDLoad Panel](GUI:-WHDLoad).
+- See [WHDLoad Auto-booting](WHDLoad-Auto-booting), [WHDLoad Booter FAQ](WHDLoad-Booter-FAQ), and [WHDLoad Panel](GUI-WHDLoad).
 
 ### WHDLoad title boots to Workbench
 
@@ -96,7 +96,7 @@ This page collects common checks and links for diagnosing issues. If you do not 
 ## Save state problems
 
 - Save states have known limitations with some devices and settings.
-- See [Savestates](GUI:-Savestates) for compatibility notes.
+- See [Savestates](GUI-Savestates) for compatibility notes.
 
 ### Save state fails to load
 
@@ -114,8 +114,8 @@ This page collects common checks and links for diagnosing issues. If you do not 
 
 ### Black screen on start
 
-- Try a different default model in [Quickstart](GUI:-Quickstart).
-- Ensure a valid Kickstart ROM is selected in [ROM](GUI:-ROM).
+- Try a different default model in [Quickstart](GUI-Quickstart).
+- Ensure a valid Kickstart ROM is selected in [ROM](GUI-ROM).
 - Disable RTG temporarily and test with native display modes.
 
 ## CD / DVD Drives

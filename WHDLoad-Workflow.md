@@ -1,6 +1,6 @@
 # WHDLoad Workflow
 
-This page provides a quick, reliable setup flow for WHDLoad titles in Amiberry. For deeper details, see [WHDLoad Auto-booting](WHDLoad-Auto-booting), [WHDLoad Booter FAQ](WHDLoad-Booter-FAQ), and [WHDLoad Panel](GUI:-WHDLoad).
+This page provides a quick, reliable setup flow for WHDLoad titles in Amiberry. For deeper details, see [WHDLoad Auto-booting](WHDLoad-Auto-booting), [WHDLoad Booter FAQ](WHDLoad-Booter-FAQ), and [WHDLoad Panel](GUI-WHDLoad).
 
 ## 1) Prepare prerequisites
 
@@ -10,7 +10,7 @@ This page provides a quick, reliable setup flow for WHDLoad titles in Amiberry. 
 
 ## 2) Set your paths
 
-Go to the [Paths panel](GUI:-Paths) and set:
+Go to the [Paths panel](GUI-Paths) and set:
 - WHDLoad Archives path
 - Kickstarts path
 - Configurations path (if you want per-title configs)
@@ -20,7 +20,7 @@ Click **Rescan Paths** after changes.
 ## 3) Load a WHDLoad title
 
 Use any of the following:
-- [WHDLoad Panel](GUI:-WHDLoad)
+- [WHDLoad Panel](GUI-WHDLoad)
 - Quickstart (WHDLoad Auto-boot section)
 - Command line (`amiberry MyGame.lha`)
 
@@ -45,10 +45,10 @@ If you want per‑title overrides:
 - You saved a `.uae` config without loading the `.lha` first.
 
 ### No input / wrong input
-- Check default controller/mouse in [Input](GUI:-Input) and [Custom Controls](GUI:-Custom).
-- Ensure RetroArch mappings (if used) are configured in [Paths](GUI:-Paths).
+- Check default controller/mouse in [Input](GUI-Input) and [Custom Controls](GUI-Custom).
+- Ensure RetroArch mappings (if used) are configured in [Paths](GUI-Paths).
 
 ## 6) Advanced options
 
-- Use **Custom Fields** in the [WHDLoad Panel](GUI:-WHDLoad) to tweak per‑title options.
+- Use **Custom Fields** in the [WHDLoad Panel](GUI-WHDLoad) to tweak per‑title options.
 - Edit the WHDLoad database if needed (see [WHDLoad DB Structure](Structure-of-the-whdload_db.xml-file)).

@@ -51,7 +51,7 @@ These are created under `XDG_DATA_HOME` (or `~/.local/share/amiberry`):
 
 ## Additional paths managed by the GUI
 
-Paths below are stored in `amiberry.conf` and managed via the [Paths panel](GUI:-Paths):
+Paths below are stored in `amiberry.conf` and managed via the [Paths panel](GUI-Paths):
 
 - `controllers_path`
 - `retroarch_config`

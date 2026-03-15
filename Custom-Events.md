@@ -4,7 +4,7 @@ Custom events let you map specific Amiga inputs (joysticks, mice, or keys) to co
 
 ## Where to configure
 
-Use the [Custom Controls](GUI:-Custom) panel to bind a controller button to one of the events below.
+Use the [Custom Controls](GUI-Custom) panel to bind a controller button to one of the events below.
 
 ## Common uses
 

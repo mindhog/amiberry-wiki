@@ -89,4 +89,4 @@ You can also load a save state and keep the GUI open:
 amiberry --statefile some-name.uss
 ```
 
-See [Savestates](GUI:-Savestates) for more details about save state usage and limitations.
+See [Savestates](GUI-Savestates) for more details about save state usage and limitations.

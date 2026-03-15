@@ -9,4 +9,4 @@ The option "Mouse/Joystick autoswitching" (found in the Input Panel) works as fo
 ## Notes
 
 - If you are using a mouse and joystick at the same time, this can reduce manual port swapping.
-- If the behavior is not desired for a specific game, disable the option in the [Input panel](GUI:-Input).
+- If the behavior is not desired for a specific game, disable the option in the [Input panel](GUI-Input).

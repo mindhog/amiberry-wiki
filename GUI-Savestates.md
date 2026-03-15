@@ -45,7 +45,7 @@ To manage and use Save State files, the following methods are available in the S
 
 ### Using a Game Controller:
 
-If you have spare buttons on your game controller, you can assign [Custom Control](https://github.com/BlitterStudio/amiberry/wiki/GUI:-Custom) mappings to interact with Save States.
+If you have spare buttons on your game controller, you can assign [Custom Control](https://github.com/BlitterStudio/amiberry/wiki/GUI-Custom) mappings to interact with Save States.
 
 - `EnterGUI` ~ will bring up the Amiberry GUI at any time during emulation, and you can select the Savestates panel (as above) to manage Save State files.
 - `Quick save state` ~ will Save the current emulation state to **Slot 0** -- the slot number cannot be changed
@@ -87,10 +87,10 @@ Direct loading and mime-type detection of save state `.uss` files, is provided b
 
 ### Screen mode.
 
-A save state retains the current emulator machine state, however it does _not_ preserve/restore the host Display mode...ie; the Windowed, Full-window and Fullscreen settings in the [Display panel](https://github.com/BlitterStudio/amiberry/wiki/GUI:-Display) do not apply ~ the Save State will always start in Windowed mode. To work around this when direct loading save state files, you can:
+A save state retains the current emulator machine state, however it does _not_ preserve/restore the host Display mode...ie; the Windowed, Full-window and Fullscreen settings in the [Display panel](https://github.com/BlitterStudio/amiberry/wiki/GUI-Display) do not apply ~ the Save State will always start in Windowed mode. To work around this when direct loading save state files, you can:
 
 - manually edit the amiberry.conf file and set the [default Fullscreen toggle key](https://github.com/BlitterStudio/amiberry/wiki/Amiberry.conf-options#default_fullscreen_toggle_key) to a value of your choice. After loading/starting a save state file, you can use this key to easily switch between Windowed & Full-window mode.
-- assign the [Custom Control](https://github.com/BlitterStudio/amiberry/wiki/GUI:-Custom) mapping `Toggle window/full-window` to a spare button on your game controller to switch between these modes.
+- assign the [Custom Control](https://github.com/BlitterStudio/amiberry/wiki/GUI-Custom) mapping `Toggle window/full-window` to a spare button on your game controller to switch between these modes.
 
 ### Using .uae config files.
 
@@ -98,6 +98,6 @@ You may also (optionally) have/use a config.uae file associated with a floppy di
 
 - In older versions of Amiberry, you can [manually edit](https://github.com/BlitterStudio/amiberry/wiki/WHDLoad-Auto-booting#setting-additional-whdload-optionscustom-settings) the associated config.uae file, to change any Custom/Global options available
 
-- In newer versions of Amiberry that include the [WHDLoad panel](https://github.com/BlitterStudio/amiberry/wiki/GUI:-WHDLoad), these changes can be made in the GUI, and saved to the associated config.uae file accordingly. 
+- In newer versions of Amiberry that include the [WHDLoad panel](https://github.com/BlitterStudio/amiberry/wiki/GUI-WHDLoad), these changes can be made in the GUI, and saved to the associated config.uae file accordingly. 
 
 If you subsequently _change_ any emulation settings in the config.uae, after a save state file has been created, those changes will _not_ apply to the 'old' Save State(s) -- you must save any changes made to the config.uae file first, and re-run the emulation to create a 'new' Save State(s), for these changes to saved to the associated `.uss` file. 

@@ -5,7 +5,7 @@ When RetroArch controller mapping is enabled, Amiberry can read HotKey bindings 
 ## Prerequisites
 
 - RetroArch controller mapping enabled (see [Setting up Input Controllers](Setting-up-Input-Controllers)).
-- A controller mapping `.cfg` file available to Amiberry (set the path in the [Paths panel](GUI:-Paths)).
+- A controller mapping `.cfg` file available to Amiberry (set the path in the [Paths panel](GUI-Paths)).
 
 ## Setting a HotKey
 
@@ -47,4 +47,4 @@ RetroArch HotKey functions for SaveState loading/saving and changing the current
 
 ## Enabling or disabling RetroArch commands
 
-You can enable/disable specific RetroArch commands in the [Misc panel](GUI:-Misc). These settings are stored in the saved `.uae` file.
+You can enable/disable specific RetroArch commands in the [Misc panel](GUI-Misc). These settings are stored in the saved `.uae` file.
