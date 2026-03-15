@@ -12,21 +12,21 @@
 
 You'll need the development version of the required packages. For example, on Debian-based distros:
 
-      sudo apt install build-essential git cmake libsdl2-dev libsdl2-image-dev libflac-dev libmpg123-dev libpng-dev libmpeg2-4-dev libserialport-dev libportmidi-dev libenet-dev libpcap-dev libzstd-dev libcurl4-openssl-dev nlohmann-json3-dev
+      sudo apt install build-essential git cmake libsdl3-dev libsdl3-image-dev libflac-dev libmpg123-dev libpng-dev libmpeg2-4-dev libserialport-dev libportmidi-dev libenet-dev libpcap-dev libzstd-dev libcurl4-openssl-dev nlohmann-json3-dev
 
 On Distros that use RPM instead (e.g. Fedora):
 
-      sudo dnf install gcc gcc-c++ git cmake SDL2-devel SDL2_image-devel flac-devel libmpg123-devel libpng-devel libmpeg2-devel libserialport-devel portmidi-devel enet-devel libpcap-devel libzstd-devel libcurl-devel json-devel
+      sudo dnf install gcc gcc-c++ git cmake SDL3-devel SDL3_image-devel flac-devel libmpg123-devel libpng-devel libmpeg2-devel libserialport-devel portmidi-devel enet-devel libpcap-devel libzstd-devel libcurl-devel json-devel
 
 Or if you're using an Arch-based distro (e.g. Manjaro):
 
-      sudo pacman -S base-devel cmake sdl2 sdl2_image flac mpg123 libmpeg2 libserialport portmidi enet libpcap zstd curl nlohmann-json
+      sudo pacman -S base-devel cmake sdl3 sdl3_image flac mpg123 libmpeg2 libserialport portmidi enet libpcap zstd curl nlohmann-json
 
 ### macOS
 
 Under macOS, you will need to install the required libraries. For example by using [Homebrew](https://docs.brew.sh/Installation):
 
-        brew install cmake sdl2 mpg123 sdl2_image flac libmpeg2 libserialport portmidi enet libpcap zstd dylibbundler nlohmann-json
+        brew install cmake sdl3 mpg123 sdl3_image flac libmpeg2 libserialport portmidi enet libpcap zstd dylibbundler nlohmann-json
 
 ### Windows
 
