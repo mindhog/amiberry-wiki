@@ -1,19 +1,41 @@
 # Configurations Panel
 
-![PanelConfigurations](https://github.com/BlitterStudio/amiberry/assets/3877365/49b9185a-0720-410a-81a6-5799a74421d0)
+![PanelConfigurations](images/panel_configurations.png)
 
-This panel manages your Amiberry configuration files (`.uae`). A configuration stores all your settings (CPU, Chipset, RAM, Drives, Controls).
+Manages Amiberry configuration files (`.uae`). A configuration stores all emulation settings — CPU, chipset, memory, drives, and controls — in a single file.
 
-## Config List
-*   **Name**: Displays the list of saved configurations found in the `conf/` directory.
-*   **Description**: A short description of the selected configuration (if available).
+## Configuration List
+
+A scrollable list of all `.uae` files found in the configured configurations directory. Each entry shows the filename and, if present, its description in parentheses. Click an entry to select it; double-click to load it immediately and close the GUI.
+
+## Search
+
+### Search
+* Filters the configuration list in real time as you type
+* The search is case-insensitive and matches any part of the filename
+* The **X** button clears the search field and restores the full list
+
+## Fields
+
+### Name
+* Shows the filename (without extension) of the selected configuration
+* You can type a new name here before saving to create a new configuration file
+
+### Description
+* Shows the description stored inside the selected configuration file
+* You can edit this field before saving; the description is written into the `.uae` file
 
 ## Actions
-*   **Load**: Loads the selected configuration.
-*   **Save**: Saves the current settings to the selected filename.
-    *   *Note*: If you type a new name, it will create a new file.
-*   **Delete**: Deletes the selected configuration file.
 
-## Special Configs
-*   `default.uae`: If present, this config is automatically loaded when Amiberry starts (if no other arguments are provided).
-*   `amiberry.conf`: Global default settings (see [[Amiberry.conf options]]).
+### Load
+* Loads the selected configuration into the emulator
+* All current settings are replaced by the values in the file
+
+### Save
+* Saves the current emulation settings to a `.uae` file using the name in the Name field
+* If the name matches an existing file it is overwritten; if it is a new name a new file is created
+* The description in the Description field is written into the saved file
+
+### Delete
+* Deletes the selected configuration file from disk
+* A confirmation dialog asks "Do you want to delete '...'?" before the file is removed

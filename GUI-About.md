@@ -1,14 +1,49 @@
 # About Panel
 
-![PanelAbout](https://github.com/BlitterStudio/amiberry/assets/3877365/d9760775-8027-463d-82c0-a92c48873fcc)
+![PanelAbout](images/panel_about.png)
 
-Displays version and credit information.
+Displays version information, credits, and provides access to the built-in update checker.
 
-## Information
-*   **Amiberry Version**: The exact version number (e.g., `v5.6.5`). Useful for bug reports.
-*   **Credits**: List of authors and contributors who helped build Amiberry.
-*   **License**: Amiberry is released under the **GPL v3**.
+## Version Information
 
-## Links
-*   **Website**: [blitterstudio.com/amiberry](https://blitterstudio.com/amiberry)
-*   **GitHub**: [github.com/BlitterStudio/amiberry](https://github.com/BlitterStudio/amiberry)
+### Amiberry Version
+* Shows the current Amiberry version string
+* Displays the copyright notice
+* Shows the SDL version in use and the active SDL video driver
+
+## Updates
+
+### Update Channel
+* **Stable** — Receive only official stable releases
+* **Preview** — Receive preview/beta builds ahead of stable releases
+
+### Check for Updates
+* Queries GitHub for the latest release on the selected channel
+* Displays the available version number if an update is found
+* Shows "You are running the latest version." if no update is available
+
+### View Release Notes
+* Opens the GitHub release page for the available update in the system browser
+* Only shown when an update is available
+
+### Download & Update
+* Downloads the update package in the background and applies it automatically (self-update capable platforms only)
+* A progress bar shows download progress with byte counts
+* A **Cancel** button stops an in-progress download
+* On completion, a **Restart Now** button relaunches Amiberry with the new version
+
+### Open Download Page
+* Opens the download page in the system browser (on platforms that support notify-only updates)
+
+## License and Credits
+
+### License Text
+* Amiberry is released under the GNU General Public License v3 or later
+* Full license text and a link to https://www.gnu.org/licenses are shown in a scrollable area
+
+### Credits
+* Lists the authors and contributors who built Amiberry, including:
+  * Dimitris Panokostas (MiDWaN) — Amiberry author
+  * Toni Wilen — WinUAE author
+  * Romain Tisserand — Libretro implementation
+  * And additional contributors for ports, controller support, and other features

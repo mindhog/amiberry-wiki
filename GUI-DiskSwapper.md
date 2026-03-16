@@ -1,17 +1,24 @@
 # Disk Swapper Panel
 
-![PanelDiskSwapper](https://github.com/BlitterStudio/amiberry/assets/3877365/29671d47-640a-4da2-a42e-151046460980)
+![DiskSwapper](images/panel_diskswapper.png)
 
-This panel allows you to preload a list of floppy images (`.adf`, `.ipf`) into slots. You can then quickly swap these disks into the drives (DF0-DF3) during gameplay using hotkeys, without opening the GUI.
+The Disk Swapper panel lets you preload up to 20 floppy disk images into numbered slots. During emulation you can swap any of these images into a floppy drive without opening the GUI.
 
-## Usage
+## Disk Swapper List
 
-1.  **Add Images**: Click on a slot (e.g., Slot 1) and select a disk image.
-2.  **Assign Slots**: Repeat for as many disks as you need (e.g., Slot 1 = Disk 1, Slot 2 = Disk 2).
-3.  **Swap in Game**:
-    *   Use the defined **Disk Swapper Hotkeys** (Input Panel / Custom Controls) to insert the image from a slot into DF0.
-    *   *Example*: `F1` + `1` -> Insert Slot 1 into DF0.
+The panel shows a table with three columns: slot number, disk image filename, and the drive the image is currently mounted in.
 
-## Options
-*   **Remove**: Clears the selected slot.
-*   **Clear All**: Clears all slots.
+### Slot controls (... button)
+* Opens a file browser to select a disk image for that slot
+* Supported formats: `.adf`, `.adz`, `.dms`, `.ipf`, `.zip`, `.7z`
+
+### Clear slot (X button)
+* Removes the disk image assigned to that slot
+
+### Drive button
+* Shows which drive the image is currently inserted in (e.g. `DF0:`, `DF1:`)
+* When no image is mounted the button is blank
+* Clicking the button swaps that disk image into the corresponding drive and adds it to the recently used list
+
+### Remove All
+* Clears all 20 slots and ejects any images that were mounted in drives
