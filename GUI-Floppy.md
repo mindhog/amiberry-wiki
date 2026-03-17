@@ -33,7 +33,7 @@ Four drive slots are shown (DF0 through DF3). Each slot has the following contro
 * Ejects the currently inserted disk image from the drive.
 
 ### ... (Browse button)
-* Opens a file browser to select a disk image to insert.
+* Opens a file dialog to select a disk image to insert. On macOS, Windows, and Linux desktops this uses the native OS file picker; on systems without a desktop environment (e.g. Raspberry Pi console) it uses the built-in file browser.
 * Supported formats: `.adf`, `.adz`, `.dms`, `.ipf`, `.zip`, `.7z`, `.lha`, `.lzh`, `.lzx`, `.fdi`, `.scp`, `.gz`, `.xz`, `.hdf`, `.img`
 
 ### File path dropdown
@@ -53,10 +53,10 @@ Four drive slots are shown (DF0 through DF3). Each slot has the following contro
 ## New Floppy Disk Image
 
 ### Create 3.5'' DD disk
-* Creates a new blank 880KB double-density ADF disk image file.
+* Opens a save dialog to create a new blank 880KB double-density ADF disk image file.
 
 ### Create 3.5'' HD disk
-* Creates a new blank 1.76MB high-density ADF disk image file.
+* Opens a save dialog to create a new blank 1.76MB high-density ADF disk image file.
 
 ### Save config for disk
 * Saves the current configuration to a `.uae` file named after the disk image currently in DF0:.

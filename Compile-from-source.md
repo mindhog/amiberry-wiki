@@ -12,11 +12,11 @@
 
 You'll need the development version of the required packages. For example, on Debian-based distros:
 
-      sudo apt install build-essential git cmake libsdl3-dev libsdl3-image-dev libflac-dev libmpg123-dev libpng-dev libmpeg2-4-dev libserialport-dev libportmidi-dev libenet-dev libpcap-dev libzstd-dev libcurl4-openssl-dev nlohmann-json3-dev
+      sudo apt install build-essential git cmake libsdl3-dev libsdl3-image-dev libflac-dev libmpg123-dev libpng-dev libmpeg2-4-dev libserialport-dev libportmidi-dev libenet-dev libpcap-dev libzstd-dev libcurl4-openssl-dev nlohmann-json3-dev libdbus-1-dev
 
 On Distros that use RPM instead (e.g. Fedora):
 
-      sudo dnf install gcc gcc-c++ git cmake SDL3-devel SDL3_image-devel flac-devel libmpg123-devel libpng-devel libmpeg2-devel libserialport-devel portmidi-devel enet-devel libpcap-devel libzstd-devel libcurl-devel json-devel
+      sudo dnf install gcc gcc-c++ git cmake SDL3-devel SDL3_image-devel flac-devel libmpg123-devel libpng-devel libmpeg2-devel libserialport-devel portmidi-devel enet-devel libpcap-devel libzstd-devel libcurl-devel json-devel dbus-devel
 
 Or if you're using an Arch-based distro (e.g. Manjaro):
 
@@ -79,6 +79,19 @@ CLion's bundled MinGW toolchain works well with Amiberry. After setting up vcpkg
 **4.** Make sure `VCPKG_ROOT` is set — either as a system environment variable, or added in CLion's run/debug configuration environment variables.
 
 **5.** CLion should now be able to configure and build the project using its built-in CMake integration.
+
+### Clone with submodules
+
+Amiberry uses git submodules for some dependencies (e.g. native file dialogs). Clone with `--recursive` to get everything:
+
+      git clone --recursive https://github.com/BlitterStudio/amiberry.git
+
+If you already cloned without `--recursive`, initialize the submodules separately:
+
+      git submodule update --init --recursive
+
+> [!NOTE]
+> Building without submodules still works — optional features like native OS file dialogs will be disabled and the built-in file browser is used instead.
 
 ### Build Amiberry
 

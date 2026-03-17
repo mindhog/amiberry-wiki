@@ -33,8 +33,14 @@ A scrollable list of all `.uae` files found in the configured configurations dir
 
 ### Save
 * Saves the current emulation settings to a `.uae` file using the name in the Name field
+* The file is saved in the configured configurations directory
 * If the name matches an existing file it is overwritten; if it is a new name a new file is created
 * The description in the Description field is written into the saved file
+
+### Save As...
+* Opens a native file dialog (or built-in file browser on systems without a desktop environment) to save the configuration to any location with any filename
+* Useful for saving configurations outside the default configurations directory, or for exporting a configuration to share with others
+* After saving, the configuration list is refreshed and the newly saved file is selected
 
 ### Delete
 * Deletes the selected configuration file from disk
