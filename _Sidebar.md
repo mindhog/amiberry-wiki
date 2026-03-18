@@ -53,6 +53,7 @@
 - [Mouse/Joystick Autoswitching](https://github.com/BlitterStudio/amiberry/wiki/Mouse-Joystick-autoswitch-option)
 
 ### Advanced & Integration
+- [Host Directory Filesystem Metadata](https://github.com/BlitterStudio/amiberry/wiki/Host-Directory-Filesystem-Metadata)
 - [Shaders](https://github.com/BlitterStudio/amiberry/wiki/Shaders)
 - [amiberry.conf options](https://github.com/BlitterStudio/amiberry/wiki/Amiberry.conf-options)
 - [Command Line Reference](https://github.com/BlitterStudio/amiberry/wiki/Command-line-reference)
