@@ -11,6 +11,12 @@ This panel configures the RTG (Retargetable Graphics) card emulation, which prov
 * Select `-` to disable RTG.
 * Available boards include UAE software RTG (Zorro II and Zorro III) and emulated hardware cards.
 
+### Monitor
+* Assigns this RTG board to a logical Amiga monitor (Monitor 1 through Monitor 4).
+* This is preparation for future multi-window support where each monitor would be a separate emulator window.
+* Currently all monitors share the same window; this setting is saved for forward compatibility.
+* Saved as `gfxboard[N].monitor` in the configuration file.
+
 ### Override initial native chipset display
 * When enabled, the RTG display is active at startup instead of the native Amiga chipset display.
 * Only available when a board with memory is configured.
@@ -78,6 +84,12 @@ These options are only available for UAE software RTG boards (not hardware board
 * Only available for UAE software RTG boards.
 
 ## Screen Mode settings
+
+### Display
+* Selects which physical host display the RTG output appears on. Only shown when two or more displays are connected.
+* This is independent of the native display selector in the [Display](GUI-Display) panel.
+* When set to a different display than the native output, the emulator window moves between displays as Native/RTG autoswitch toggles between modes.
+* Saved as `gfx_display_rtg` in the configuration file.
 
 ### Refresh rate
 * Sets the RTG display refresh rate.

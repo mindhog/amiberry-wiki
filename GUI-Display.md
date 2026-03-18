@@ -4,6 +4,15 @@
 
 This panel configures how the emulated Amiga screen is rendered on your host display, including window mode, resolution, refresh rate, and color adjustments.
 
+## Display Selection
+
+### Display
+* Selects which physical host display the native chipset output appears on. Only shown when two or more displays are connected.
+* The emulator window will be centered on the selected display when starting or switching modes.
+* This setting is independent of the RTG display selector in the [RTG Board](GUI-RTG) panel — you can assign native and RTG output to different physical displays.
+* When Native/RTG autoswitch is enabled, the window automatically moves between the native and RTG displays as modes change.
+* Saved as `gfx_display` in the configuration file.
+
 ## Screen Settings
 
 ### Windowed Size
