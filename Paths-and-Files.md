@@ -15,28 +15,24 @@ If set and valid, these environment variables override defaults:
 
 | Purpose | Default (Linux) | Default (macOS) |
 |---|---|---|
-| HOME dir (user data) | `~/Amiberry` | `~/Library/Application Support/Amiberry` |
-| Config file (`amiberry.conf`) | `~/.config/amiberry/amiberry.conf` | `~/Library/Application Support/Amiberry/Configurations/amiberry.conf` |
-| Configurations | `~/Amiberry/conf` | `~/Library/Application Support/Amiberry/Configurations` |
-| Kickstarts / ROMs | `~/Amiberry/roms` | `~/Library/Application Support/Amiberry/roms` |
-| Floppies | `~/Amiberry/floppies` | `~/Library/Application Support/Amiberry/floppies` |
-| Hard drives | `~/Amiberry/harddrives` | `~/Library/Application Support/Amiberry/harddrives` |
-| CD-ROMs | `~/Amiberry/cdroms` | `~/Library/Application Support/Amiberry/cdroms` |
-| Save states | `~/Amiberry/savestates` | `~/Library/Application Support/Amiberry/savestates` |
-| Screenshots | `~/Amiberry/screenshots` | `~/Library/Application Support/Amiberry/screenshots` |
-| Logs | `~/Amiberry/amiberry.log` | `~/Library/Application Support/Amiberry/amiberry.log` |
+| HOME dir (user data) | `~/Amiberry` | `~/Documents/Amiberry` |
+| Config file (`amiberry.conf`) | `~/.config/amiberry/amiberry.conf` | `~/Documents/Amiberry/Configurations/amiberry.conf` |
+| Configurations | `~/Amiberry/conf` | `~/Documents/Amiberry/Configurations` |
+| Kickstarts / ROMs | `~/Amiberry/roms` | `~/Documents/Amiberry/roms` |
+| Floppies | `~/Amiberry/floppies` | `~/Documents/Amiberry/floppies` |
+| Hard drives | `~/Amiberry/harddrives` | `~/Documents/Amiberry/harddrives` |
+| CD-ROMs | `~/Amiberry/cdroms` | `~/Documents/Amiberry/cdroms` |
+| Save states | `~/Amiberry/savestates` | `~/Documents/Amiberry/savestates` |
+| Screenshots | `~/Amiberry/screenshots` | `~/Documents/Amiberry/screenshots` |
+| Logs | `~/Amiberry/amiberry.log` | `~/Documents/Amiberry/amiberry.log` |
 | XDG data dir | `~/.local/share/amiberry` | n/a |
 
-> Note: The macOS path `~/Library/Application Support/Amiberry` contains a space. All internal operations (file copying, downloads, etc.) handle this correctly.
+> Note: On first run, if `~/Documents/Amiberry` does not exist, Amiberry will create it and automatically migrate any data from the previous location (`~/Library/Application Support/Amiberry`).
 
 ## Case-sensitivity notes
 
 - Linux filesystems are typically case-sensitive, so `roms` and `Roms` are different folders.
 - macOS is often case-insensitive by default, but can be configured as case-sensitive. If you use a case-sensitive volume, match the exact folder names shown above.
-
-## Spaces in paths
-
-The macOS HOME directory (`~/Library/Application Support/Amiberry`) contains a space in "Application Support". Amiberry handles this internally — file operations use `std::filesystem` APIs, and shell commands (for downloads) properly quote path arguments.
 
 ## XDG data subdirectories
 

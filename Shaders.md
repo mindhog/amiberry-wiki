@@ -266,7 +266,7 @@ In addition to shaders, Amiberry supports custom bezel overlays -- PNG images of
 ### Setup
 
 1. **Place bezel images** in the `Bezels/` directory (created automatically):
-   - macOS: `~/Library/Application Support/Amiberry/Bezels/`
+   - macOS: `~/Documents/Amiberry/Bezels/`
    - Linux: `~/.config/amiberry/bezels/`
    - Windows: `<amiberry_dir>\Bezels\`
 

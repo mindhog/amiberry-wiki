@@ -43,8 +43,8 @@ The DATA directory (where the `data` folder and sub-dirs reside). On macOS, this
 The HOME directory (where user-configurable files and folders reside, like `floppies`, `harddrives`, `roms`, etc.)
 
 **macOS:**
-- The HOME directory is `~/Library/Application Support/Amiberry` (standard macOS convention). This is created automatically on first run.
-- Note: this path contains a space. All internal operations handle this correctly.
+- The HOME directory is `~/Documents/Amiberry`. This is created automatically on first run.
+- If migrating from a previous version, any existing data in `~/Library/Application Support/Amiberry` is automatically copied to the new location.
 
 **Linux:**
 - If an ENV variable named `AMIBERRY_HOME_DIR` is set, and it points to an existing directory, that will be used as the home directory.
@@ -56,7 +56,7 @@ The HOME directory (where user-configurable files and folders reside, like `flop
 The CONFIG directory (where the application configs are saved, what used to be the `conf` directory)
 
 **macOS:**
-- The CONFIG directory is `~/Library/Application Support/Amiberry/Configurations`. This is created automatically.
+- The CONFIG directory is `~/Documents/Amiberry/Configurations`. This is created automatically.
 
 **Linux:**
 - If an ENV variable named `AMIBERRY_CONFIG_DIR` is found, and it points to an existing directory, it will be used.
@@ -95,6 +95,6 @@ The following directories are now created in the configured `HOME` path:
 
 As well as the logfile (`amiberry.log`).
 
-On macOS, all of the above HOME subdirectories are created under `~/Library/Application Support/Amiberry/` instead.
+On macOS, all of the above HOME subdirectories are created under `~/Documents/Amiberry/` instead.
 
 This standardizes the behavior as a normal application on each platform while still allowing manual overrides when needed.
