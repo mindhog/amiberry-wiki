@@ -4,7 +4,7 @@ This page summarizes where Amiberry stores data and how to override defaults. Fo
 
 ## Environment overrides
 
-If set and valid, these environment variables override defaults:
+If set and valid, these environment variables override defaults on all platforms (Linux, macOS, Windows):
 
 - `AMIBERRY_DATA_DIR` (data files)
 - `AMIBERRY_HOME_DIR` (user files: floppies, roms, etc.)
@@ -27,7 +27,7 @@ If set and valid, these environment variables override defaults:
 | Logs | `~/Amiberry/amiberry.log` | `~/Documents/Amiberry/amiberry.log` |
 | XDG data dir | `~/.local/share/amiberry` | n/a |
 
-> Note: On first run, if `~/Documents/Amiberry` does not exist, Amiberry will create it and automatically migrate any data from the previous location (`~/Library/Application Support/Amiberry`).
+> Note: On first run, if `~/Documents/Amiberry` does not exist, Amiberry will create it and automatically migrate any data from the previous location (`~/Library/Application Support/Amiberry`). If `AMIBERRY_HOME_DIR` is set, the migration is skipped and all paths use that directory instead.
 
 ## Case-sensitivity notes
 
