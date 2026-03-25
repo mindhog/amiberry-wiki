@@ -46,7 +46,6 @@ This page collects common checks and links for diagnosing issues. If you do not 
 
 - Confirm the selected output device in [Sound](GUI-Sound).
 - Check that the system mixer is not muted and the device is the active default.
-- Try switching between pull/push audio modes in [Sound](GUI-Sound).
 
 ## Input problems
 

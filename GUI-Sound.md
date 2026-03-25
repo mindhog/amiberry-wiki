@@ -104,4 +104,9 @@ This panel configures audio output, volume levels, channel mode, interpolation, 
 ## Sound Buffer Size
 
 ### Buffer size slider
-* Sets the audio buffer size in bytes. Smaller values reduce audio latency but may cause glitches on slower systems. The current size is shown next to the slider; the minimum position shows "Min"
+* Controls the emulator-side audio buffer used for sound output
+* Smaller values usually reduce latency, but they also reduce headroom and may cause glitches or dropouts on slower or heavily loaded systems
+* Larger values usually increase robustness, but also increase latency
+* The panel shows an approximate milliseconds-per-buffer value next to the current setting to make comparisons easier while testing
+* The value shown here is not the full end-to-end output latency by itself, because total latency also depends on host audio queueing and the selected audio device
+* The minimum position shows "Min"

@@ -86,11 +86,7 @@ Allow display settings from WHDLoad XML to override these defaults.
 Sample rate in Hz.
 
 ### `default_sound_buffer`
-Audio buffer size in bytes.
-
-### `default_sound_pull`
-Use the pull audio model.
-* **Values**: `yes`, `no`
+Audio buffer size setting for the emulator-side sound buffer. Smaller values usually reduce latency but may be less robust on slower systems.
 
 ### `default_stereo_separation`
 Stereo separation level.
