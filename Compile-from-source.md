@@ -93,6 +93,18 @@ If you already cloned without `--recursive`, initialize the submodules separatel
 > [!NOTE]
 > Building without submodules still works — optional features like native OS file dialogs will be disabled and the built-in file browser is used instead.
 
+### Supported architectures
+
+Amiberry builds on the following architectures:
+
+- **ARM64 (AArch64)** — Full JIT support for maximum performance
+- **x86-64 (AMD64)** — Full JIT support
+- **ARM 32-bit** — JIT support
+- **RISC-V 64-bit** — Interpreter only (no JIT)
+- **LoongArch64** — Interpreter only (no JIT)
+
+The architecture is auto-detected by CMake. No special flags are needed.
+
 ### Build Amiberry
 
 Amiberry uses CMake to build. The following commands will create a `build` directory, configure the build, and then compile the source code:
@@ -125,6 +137,7 @@ The following CMake options are disabled by default. You can choose to enable th
 - `USE_GPIOD `- Use [libgpiod](https://libgpiod.readthedocs.io/en/latest/) to control GPIO LEDs (Power, HDD, Floppy). Only makes sense on boards that have GPIO pins (e.g. Raspberry Pi). You will obviously need the library installed as well, to make use of this.
 - `USE_DBUS `- Enable [D-BUS](https://www.freedesktop.org/wiki/Software/dbus/) to control the emulator from another application. Useful if you have another front-end that you want to use, instead of Amiberry's own GUI.
 - `USE_OPENGL `- Use the OpenGL back-end with shader support.
+- `USE_VULKAN `- Use the Vulkan back-end for rendering (experimental). Mutually exclusive with `USE_OPENGL` — only one can be enabled at a time.
 - `WITH_OPTIMIZE `- Generates the most optimal march and/or mcpu flags for your cpu.
 - `WITH_LTO `- Uses Link Time Optimizations. Will take a lot of time. EXPERIMENTAL!
 
