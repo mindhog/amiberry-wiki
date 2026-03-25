@@ -3,7 +3,7 @@
 ## Troubleshooting
 
 ### Q: the mouse cursor when I run amiberry in KMSDRM is small. Why?
-**A:** A a [bug](https://github.com/libsdl-org/SDL/issues/15242) in SDL. Set `SDL_KMSDRM_ATOMIC=0` in your environment variable to workaround this.
+**A:** Because of a [bug](https://github.com/libsdl-org/SDL/issues/15242) in SDL3. Set `SDL_KMSDRM_ATOMIC=0` in your environment variable to workaround this.
  
 ## Performance & Graphics
 
