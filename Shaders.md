@@ -198,6 +198,17 @@ ERROR: 0:42: 'unknown_uniform' : undeclared identifier
 - Try a different shader from the recommended list
 - Check the shader's requirements (some need specific uniforms)
 
+### macOS: `#version required and missing`
+
+macOS uses an OpenGL 3.3 Core Profile with the forward-compatible flag, which strictly requires a `#version` directive in all GLSL shaders. Many libretro shaders omit `#version`, relying on the compatibility profile default of GLSL 1.10 (which works on Linux and Windows).
+
+Amiberry automatically detects shaders without a `#version` directive and injects the appropriate preamble:
+- **macOS (Core 3.3+)**: `#version 330 core` with `#define` macros mapping legacy syntax (`attribute`, `varying`, `texture2D`, `gl_FragColor`) to modern equivalents
+- **GLES 3.0+ (Android/KMSDRM)**: `#version 300 es` with precision qualifiers and the same legacy-to-modern mappings
+- **GL 2.x (compatibility)**: `#version 120`
+
+If you see this error in older versions, update Amiberry. If you're writing custom shaders, include an explicit `#version` directive to bypass automatic detection.
+
 ### Black Screen
 
 If you see a black screen after loading a shader:
@@ -207,6 +218,10 @@ If you see a black screen after loading a shader:
 3. Verify the shader works with other emulators first
 
 ## Shader Development
+
+### Cross-Platform Compatibility
+
+Shaders that omit a `#version` directive will have one injected automatically based on the current GL context. However, for maximum portability, include an explicit `#version` line and use the appropriate GLSL syntax for your target version. Shaders using legacy syntax (`attribute`, `varying`, `texture2D`, `gl_FragColor`) without a `#version` line are automatically adapted for Core Profile and GLES 3.0 contexts via `#define` macros.
 
 ### Creating Custom Single-Pass Shaders
 
