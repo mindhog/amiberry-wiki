@@ -129,9 +129,8 @@ This page collects common checks and links for diagnosing issues. If you do not 
 
 - If the log shows `HDF '/dev/rdiskN' failed to open. error = 13`, macOS denied raw device access.
 - First unmount the whole disk: `diskutil unmountDisk /dev/diskN`
-- Then launch the Amiberry executable from Terminal instead of Finder:
-  `/Applications/Amiberry.app/Contents/MacOS/Amiberry`
-- If access is still denied, run that executable with `sudo`.
+- After the disk is unmounted, Amiberry will use `authopen` to automatically display a macOS authorization dialog requesting read/write access to the raw disk device.
+- If you cancel the authorization dialog, the disk will not be attached. Simply try again from the GUI by selecting the physical disk again — the authorization prompt will reappear.
 - Prefer mounting a disk image (`.hdf`, `.img`) over a live physical device when possible.
 - See also [HDD Panel](GUI-HDD).
 

@@ -30,7 +30,7 @@ Click a row to select it. The selected entry can then be edited or removed using
 ### Add Hard Drive...
 * Mounts a physical hard drive from the host system.
 * Opens the Add Hard Drive dialog showing detected physical drives.
-* On macOS, physical disks must usually be unmounted first, and raw `/dev/rdisk*` access may require launching Amiberry from Terminal with elevated privileges.
+* On macOS, unmount the disk first using `diskutil unmountDisk /dev/diskN`, then Amiberry will use `authopen` to automatically prompt for authorization to access eligible unmounted raw disks.
 
 ### Add CD Drive...
 * Adds a CD-ROM drive entry (physical device or image file).
@@ -178,13 +178,11 @@ Recommended workflow:
 
 1. Find the disk number with `diskutil list`
 2. Unmount the whole disk with `diskutil unmountDisk /dev/diskN`
-3. Launch the Amiberry executable from Terminal if elevated access is needed:
-   `/Applications/Amiberry.app/Contents/MacOS/Amiberry`
-4. If macOS still denies raw access, run the executable with `sudo`:
-   `sudo /Applications/Amiberry.app/Contents/MacOS/Amiberry`
+3. Open the Add Hard Drive dialog in Amiberry and select the unmounted disk
+4. If macOS denies raw access, Amiberry will use `authopen` to automatically prompt for authorization for eligible unmounted raw disks
 
 Notes:
 
-* Launching the app bundle from Finder does not elevate raw disk access.
-* Running the whole emulator as `root` is a workaround, not the ideal long-term solution.
+* Finder-launched Amiberry can prompt for authorization automatically when the disk is properly unmounted first.
+* Mounted disks are blocked from raw access and must be unmounted before selection.
 * The safest option is still to image the disk to an HDF/IMG file and mount that image instead of a live physical device.
