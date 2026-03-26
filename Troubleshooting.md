@@ -123,6 +123,18 @@ This page collects common checks and links for diagnosing issues. If you do not 
 - macOS mounts Audio CDs via `cddafs` which locks the drive. Amiberry uses a fallback to read the raw character filesystem.
 - Make sure the CD is inserted and spun up in macOS *before* you launch the emulator so DiskArbitration can map it.
 
+## Physical hard drives
+
+### Physical Amiga-formatted disk fails to attach on macOS
+
+- If the log shows `HDF '/dev/rdiskN' failed to open. error = 13`, macOS denied raw device access.
+- First unmount the whole disk: `diskutil unmountDisk /dev/diskN`
+- Then launch the Amiberry executable from Terminal instead of Finder:
+  `/Applications/Amiberry.app/Contents/MacOS/Amiberry`
+- If access is still denied, run that executable with `sudo`.
+- Prefer mounting a disk image (`.hdf`, `.img`) over a live physical device when possible.
+- See also [HDD Panel](GUI-HDD).
+
 ## Paths and logs
 
 - Confirm directory locations in [Amiberry Directories](Amiberry-directories).

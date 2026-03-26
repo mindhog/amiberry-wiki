@@ -38,6 +38,9 @@ Edit `amiberry.conf` and set: `read_config_descriptions=no`
 ### Q: Why is my physical Audio CD not detected on macOS?
 **A:** macOS natively mounts Audio CDs, which locks the drive. Amiberry has a fallback to read the raw character device instead, but the CD *must* be inserted and recognized by macOS before starting Amiberry for it to be assigned.
 
+### Q: Why does attaching a physical hard drive fail on macOS with `error = 13`?
+**A:** That means macOS denied access to the raw disk device (usually `/dev/rdiskN`). Unmount the disk first with `diskutil unmountDisk /dev/diskN`, then launch the Amiberry executable from Terminal. If the raw device is still denied, run the executable with `sudo`. Finder-launched apps do not automatically get raw disk access.
+
 ## WHDLoad
 
 ### Q: Questions about the WHDLoad Booter?
