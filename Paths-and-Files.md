@@ -1,60 +1,75 @@
 # Paths and Files Reference
 
-This page summarizes where Amiberry stores data and how to override defaults. For background on directory logic, see [Amiberry Directories](Amiberry-directories).
+This page summarizes where Amiberry stores data and how to override defaults. For the full startup rules, see [Amiberry Directories](Amiberry-directories).
 
 ## Environment overrides
 
-If set and valid, these environment variables override defaults on all platforms (Linux, macOS, Windows):
+Environment-variable support is platform-specific:
 
-- `AMIBERRY_DATA_DIR` (data files)
-- `AMIBERRY_HOME_DIR` (user files: floppies, roms, etc.)
-- `AMIBERRY_CONFIG_DIR` (configuration files)
-- `AMIBERRY_PLUGINS_DIR` (plugin libraries)
+| Platform | Supported overrides |
+|---|---|
+| Linux | `AMIBERRY_DATA_DIR`, `AMIBERRY_HOME_DIR`, `AMIBERRY_CONFIG_DIR`, `AMIBERRY_PLUGINS_DIR` |
+| macOS | `AMIBERRY_HOME_DIR` |
+| Windows | `AMIBERRY_HOME_DIR` |
 
-## Common paths (default locations)
+## Common paths
 
 | Purpose | Default (Linux) | Default (macOS) |
 |---|---|---|
-| HOME dir (user data) | `~/Amiberry` | `~/Documents/Amiberry` |
-| Config file (`amiberry.conf`) | `~/.config/amiberry/amiberry.conf` | `~/Documents/Amiberry/Configurations/amiberry.conf` |
+| HOME dir | `~/Amiberry` | `~/Documents/Amiberry` |
+| Config file (`amiberry.conf`) | `~/.config/amiberry/amiberry.conf` | `~/Library/Application Support/Amiberry/amiberry.conf` |
 | Configurations | `~/Amiberry/conf` | `~/Documents/Amiberry/Configurations` |
-| Kickstarts / ROMs | `~/Amiberry/roms` | `~/Documents/Amiberry/roms` |
-| Floppies | `~/Amiberry/floppies` | `~/Documents/Amiberry/floppies` |
-| Hard drives | `~/Amiberry/harddrives` | `~/Documents/Amiberry/harddrives` |
-| CD-ROMs | `~/Amiberry/cdroms` | `~/Documents/Amiberry/cdroms` |
-| Save states | `~/Amiberry/savestates` | `~/Documents/Amiberry/savestates` |
-| Screenshots | `~/Amiberry/screenshots` | `~/Documents/Amiberry/screenshots` |
-| Logs | `~/Amiberry/amiberry.log` | `~/Documents/Amiberry/amiberry.log` |
+| Visual assets | `~/Amiberry/visuals` | `~/Documents/Amiberry/Visuals` |
+| Kickstarts / ROMs | `~/Amiberry/roms` | `~/Documents/Amiberry/Roms` |
+| Floppies | `~/Amiberry/floppies` | `~/Documents/Amiberry/Floppies` |
+| Hard drives | `~/Amiberry/harddrives` | `~/Documents/Amiberry/Harddrives` |
+| CD-ROMs | `~/Amiberry/cdroms` | `~/Documents/Amiberry/CDROMs` |
+| Save states | `~/Amiberry/savestates` | `~/Documents/Amiberry/Savestates` |
+| Screenshots | `~/Amiberry/screenshots` | `~/Documents/Amiberry/Screenshots` |
+| Logfile | `~/Amiberry/amiberry.log` | `~/Documents/Amiberry/Amiberry.log` |
 | XDG data dir | `~/.local/share/amiberry` | n/a |
 
-> Note: On first run, if `~/Documents/Amiberry` does not exist, Amiberry will create it and automatically migrate any data from the previous location (`~/Library/Application Support/Amiberry`). If `AMIBERRY_HOME_DIR` is set, the migration is skipped and all paths use that directory instead.
+> Note: On macOS, first launch imports legacy `amiberry.conf` / `amiberry.ini` files from older locations into `~/Library/Application Support/Amiberry`, and also merges compatible legacy `Themes` / `Shaders` / `Bezels` folders into the new `~/Documents/Amiberry/Visuals` layout without deleting the old copies. A later launch can then offer to move the leftover legacy files and folders to Trash once the new layout is already in use.
+
+## Base content folder
+
+The [Paths panel](GUI-Paths) includes an optional `Base content folder` setting.
+
+- Amiberry stores this as `base_content_path` in `amiberry.conf`.
+- When set, Amiberry derives the standard managed content/config directories from that root.
+- Derived paths place visual assets in a separate `Visuals` / `visuals` subtree instead of under the machine-configuration directory.
+- This is the easiest way to relocate the Amiberry content tree on macOS without launcher scripts or shell environment variables.
+- Changes in the GUI are staged until you click `Apply`.
+- If the selected root is missing managed folders, Amiberry shows a confirmation dialog listing them and lets you either create them or use the path as-is.
+- Editing an individual path afterwards makes that entry an explicit override.
+- Clearing `Base content folder` removes the bulk root and reverts only the still-derived entries to their normal defaults, while keeping any individual path overrides you already made.
+- `base_content_path` does **not** move the bootstrap location of `amiberry.conf` or `amiberry.ini`.
 
 ## Case-sensitivity notes
 
 - Linux filesystems are typically case-sensitive, so `roms` and `Roms` are different folders.
 - macOS is often case-insensitive by default, but can be configured as case-sensitive. If you use a case-sensitive volume, match the exact folder names shown above.
 
-## XDG data subdirectories
-
-These are created under `XDG_DATA_HOME` (or `~/.local/share/amiberry`):
-
-- `controllers` (gamecontrollerdb.txt)
-- `whdboot`
-- `ripper`
-- `inputrecordings`
-- `nvram`
-- `videos`
-
 ## Additional paths managed by the GUI
 
-Paths below are stored in `amiberry.conf` and managed via the [Paths panel](GUI-Paths):
+These paths are stored in `amiberry.conf` and managed through the [Paths panel](GUI-Paths):
 
+- `base_content_path`
+- `config_path`
 - `controllers_path`
 - `retroarch_config`
 - `whdboot_path`
 - `whdload_arch_path`
+- `floppy_path`
+- `harddrive_path`
+- `cdrom_path`
+- `logfile_path`
+- `rom_path`
+- `rp9_path`
 - `floppy_sounds_dir`
 - `saveimage_dir`
+- `savestate_dir`
+- `screenshot_dir`
 - `ripper_path`
 - `inputrecordings_dir`
 - `nvram_dir`
@@ -62,5 +77,6 @@ Paths below are stored in `amiberry.conf` and managed via the [Paths panel](GUI-
 - `video_dir`
 - `themes_path`
 - `shaders_path`
+- `bezels_path`
 
-If you need to move or customize these, update them in the Paths panel and click **Rescan Paths**.
+If you need to move or customize these, update them in the Paths panel and click **Rescan Paths** to create any missing folders and refresh the related resources.

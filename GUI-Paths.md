@@ -4,23 +4,36 @@
 
 Configures the directories and files Amiberry uses to locate ROMs, configurations, disk images, and other resources.
 
+`amiberry.conf` and `amiberry.ini` are bootstrap settings files and are stored in Amiberry's platform settings location, not in the `Configuration files` path shown in this panel.
+
 ## Path Settings
 
 Each path entry shows a label, an editable text field, and a `...` browse button that opens a directory or file picker. Paths shown in red indicate the directory or file does not exist.
+
+### Base content folder
+* Optional bulk root for Amiberry's standard content directories
+* When set, Amiberry derives the standard folders below from this root using the platform's normal naming convention
+* Visual assets are stored in a separate `Visuals` / `visuals` subtree, not inside `Configuration files`
+* Edits are staged in the field until you click `Apply`
+* If the selected root is missing managed folders, Amiberry lists them and lets you choose whether to create them before applying the change
+* Editing an individual path below makes that entry an explicit override
+* Clearing the field removes the bulk root and returns only the still-derived entries to their default locations, preserving any individual overrides
+* This does **not** move the bootstrap location of `amiberry.conf` or `amiberry.ini`; it changes the managed content/config directories stored inside `amiberry.conf`
 
 ### System ROMs
 * Directory where Kickstart ROM files are stored
 * Amiberry scans this directory to populate the ROM list in the ROM panel
 
 ### Configuration files
-* Directory where `.uae` configuration files are saved and loaded
+* Directory where `.uae` machine configuration files are saved and loaded
 * Corresponds to the list shown in the Configurations panel
+* Visual assets such as Themes, Shaders, and Bezels live in the separate `Visuals` / `visuals` subtree instead
 
 ### NVRAM files
 * Directory for non-volatile RAM files used by CD32 and CDTV emulation
 
 ### Plugin files
-* Directory for plugin files (e.g., FloppyBridge drivers)
+* Directory for plugin files (for example FloppyBridge drivers)
 
 ### Screenshots
 * Directory where screenshots are saved when using the screenshot function
@@ -65,13 +78,18 @@ Each path entry shows a label, an editable text field, and a `...` browse button
 
 ## Actions
 
+### Reset to Defaults
+* Clears the optional Base content folder override
+* Restores the platform-default directory layout
+
 ### Rescan Paths
+* Creates any missing managed folders for the currently configured paths
 * Rescans the ROM directory and updates the ROM list
 * Reinitializes joystick/gamepad devices
 * Recreates ROM symlinks
 
 ### Update WHDBooter files
-* Downloads the latest WHDLoad executable, JST, AmiQuit, boot-data.zip, Kickstart RTB files, and the WHDLoad game database XML from the Amiberry GitHub repository
+* Downloads the latest WHDLoad executable, JST, AmiQuit, boot-data.zip, Kickstart RTB files, and the WHDLoad game database from the Amiberry GitHub repositories
 
 ### Update Controllers DB
 * Downloads the latest `gamecontrollerdb.txt` from the SDL_GameControllerDB repository and reinitializes joystick devices
