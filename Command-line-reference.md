@@ -5,7 +5,7 @@ This page lists common command-line patterns and the most used options. For the 
 ## Help, logging, and diagnostics
 
 - `-h`, `--help`: Show help and exit.
-- `-v`, `--version`: Print version information and exit.
+- `--version`: Print version information and exit.
 - `--log`: Show log output in the console.
 - `--rescan-roms`: Force a ROM rescan on startup.
 - `--jit-selftest`: Run the JIT compiler self-test and exit.
