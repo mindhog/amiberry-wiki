@@ -9,6 +9,8 @@ This page lists common command-line patterns and the most used options. For the 
 - `--log`: Show log output in the console.
 - `--rescan-roms`: Force a ROM rescan on startup.
 - `--jit-selftest`: Run the JIT compiler self-test and exit.
+- `--dump-paths`: Print the resolved startup paths and exit. This is a dry-run diagnostic mode and does not migrate files, create directories, or rewrite settings.
+- `--download-whdboot`: Explicitly download or refresh the WHDBooter runtime assets and exit.
 
 ## Launching and configuration
 

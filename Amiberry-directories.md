@@ -16,11 +16,16 @@ Environment-variable support is platform-specific:
 | macOS | `AMIBERRY_HOME_DIR` |
 | Windows | `AMIBERRY_HOME_DIR` |
 
+With the exception of Linux `AMIBERRY_DATA_DIR`, these non-empty overrides are treated as explicit targets and created later if needed. `AMIBERRY_DATA_DIR` still needs to point to an existing bundled `data` directory.
+
 Amiberry also supports an optional `base_content_path` entry inside `amiberry.conf`. That setting is loaded after `amiberry.conf` is found and lets the Paths panel derive the managed content/config directories from a single root without relying on environment variables.
 
 ## If you want to keep the portable mode behavior
 
-If you prefer the older portable behavior, create an empty file named `amiberry.portable` next to the executable or in the startup directory. When Amiberry sees that marker on startup, it switches to portable mode and resolves the managed paths relative to the current executable/startup location.
+If you prefer the older portable behavior, create an empty file named `amiberry.portable` next to the executable. When Amiberry sees that marker on startup, it switches to portable mode and resolves the bootstrap settings directory plus all managed writable paths relative to the executable directory, not the current working directory.
+
+Official Windows portable ZIP releases already include this marker, so no manual setup is required after extracting them.
+The executable directory must also be writable if you want to toggle portable mode from the GUI or keep portable settings and content there.
 
 Portable mode is currently supported on Windows and Linux-style desktop builds. macOS and Android ignore the marker and continue using their normal per-user locations.
 
@@ -46,7 +51,7 @@ This is the startup logic Amiberry uses for its directory roots.
 
 The DATA directory is where the bundled `data` tree lives.
 
-- **Linux:** `AMIBERRY_DATA_DIR` is honored if it points to an existing directory. Otherwise Amiberry checks the install prefix (for example `/usr/share/amiberry/data`) and finally falls back to the current directory + `/data`.
+- **Linux:** `AMIBERRY_DATA_DIR` is honored if it points to an existing directory. Otherwise Amiberry checks the install prefix (for example `/usr/share/amiberry/data`) and then an executable-relative `data` directory for local builds or unpacked trees.
 - **macOS:** the DATA directory is inside the application bundle.
 - **Windows:** the DATA directory is expected relative to the executable.
 
@@ -55,16 +60,16 @@ The DATA directory is where the bundled `data` tree lives.
 The HOME directory is the root used for user content such as floppies, hard drives, ROMs, savestates, screenshots, and the logfile.
 
 **macOS**
-- If `AMIBERRY_HOME_DIR` is set and points to an existing directory, that becomes HOME.
+- If `AMIBERRY_HOME_DIR` is set and non-empty, that becomes HOME.
 - Otherwise HOME defaults to `~/Documents/Amiberry`.
 
 **Linux**
-- If `AMIBERRY_HOME_DIR` is set and points to an existing directory, that becomes HOME.
+- If `AMIBERRY_HOME_DIR` is set and non-empty, that becomes HOME.
 - Otherwise HOME defaults to `$HOME/Amiberry`.
-- If that still cannot be resolved, Amiberry falls back to portable-mode style startup-directory behavior.
+- If that still cannot be resolved, Amiberry falls back to executable-directory behavior.
 
 **Windows**
-- If `AMIBERRY_HOME_DIR` is set and points to an existing directory, that becomes HOME.
+- If `AMIBERRY_HOME_DIR` is set and non-empty, that becomes HOME.
 - Otherwise HOME defaults to `%USERPROFILE%\\Amiberry`.
 
 ### CONFIG
@@ -78,16 +83,18 @@ The CONFIG directory is where Amiberry stores `.uae` configuration files.
 **Linux**
 - `AMIBERRY_CONFIG_DIR` if it is set
 - Otherwise `$HOME/Amiberry/conf`
-- Fallback: current directory + `/conf`
+- Fallback: executable directory + `/conf`
 
 **Windows**
-- `%USERPROFILE%\\Amiberry\\Configurations`
+- `AMIBERRY_HOME_DIR\\Configurations` if `AMIBERRY_HOME_DIR` is set
+- Otherwise `%USERPROFILE%\\Amiberry\\Configurations`
+- Portable mode: `<portable-root>\\conf`
 
 ### PLUGINS
 
 The PLUGINS directory is where optional shared-library plugins such as capsimage or FloppyBridge live.
 
-- **Linux:** `AMIBERRY_PLUGINS_DIR` is honored if it points to an existing directory. Otherwise Amiberry tries the install libdir, then `$HOME/Amiberry/plugins`, then the current directory + `/plugins`.
+- **Linux:** `AMIBERRY_PLUGINS_DIR` is honored if it is set and non-empty. Otherwise Amiberry tries the install libdir, then `$HOME/Amiberry/plugins`, then the executable directory + `/plugins`.
 - **macOS:** plugins are bundled inside the application at `Resources/plugins/`.
 - **Windows:** plugins are expected under the executable directory's `plugins` folder.
 
@@ -184,4 +191,4 @@ The bootstrap settings files (`amiberry.conf` and `amiberry.ini`) are stored sep
 
 If Amiberry imports bootstrap settings or visual assets from an older layout, it keeps the old files in place for safety first. A later launch can then offer to move those leftover legacy files and folders to Trash after the new layout has already been used successfully.
 
-This keeps Amiberry aligned with the host platform while still allowing portable mode, environment overrides, and a single-root Paths-panel override when needed.
+This keeps Amiberry aligned with the host platform while still allowing an explicit executable-relative portable mode, environment overrides, and a single-root Paths-panel override when needed.

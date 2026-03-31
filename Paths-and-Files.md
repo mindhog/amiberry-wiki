@@ -12,24 +12,36 @@ Environment-variable support is platform-specific:
 | macOS | `AMIBERRY_HOME_DIR` |
 | Windows | `AMIBERRY_HOME_DIR` |
 
+With the exception of Linux `AMIBERRY_DATA_DIR`, non-empty overrides are treated as explicit targets and can be created later by Amiberry. `AMIBERRY_DATA_DIR` still needs to point to an existing bundled `data` directory.
+
 ## Common paths
 
-| Purpose | Default (Linux) | Default (macOS) |
-|---|---|---|
-| HOME dir | `~/Amiberry` | `~/Documents/Amiberry` |
-| Config file (`amiberry.conf`) | `~/.config/amiberry/amiberry.conf` | `~/Library/Application Support/Amiberry/amiberry.conf` |
-| Configurations | `~/Amiberry/conf` | `~/Documents/Amiberry/Configurations` |
-| Visual assets | `~/Amiberry/visuals` | `~/Documents/Amiberry/Visuals` |
-| Kickstarts / ROMs | `~/Amiberry/roms` | `~/Documents/Amiberry/Roms` |
-| Floppies | `~/Amiberry/floppies` | `~/Documents/Amiberry/Floppies` |
-| Hard drives | `~/Amiberry/harddrives` | `~/Documents/Amiberry/Harddrives` |
-| CD-ROMs | `~/Amiberry/cdroms` | `~/Documents/Amiberry/CDROMs` |
-| Save states | `~/Amiberry/savestates` | `~/Documents/Amiberry/Savestates` |
-| Screenshots | `~/Amiberry/screenshots` | `~/Documents/Amiberry/Screenshots` |
-| Logfile | `~/Amiberry/amiberry.log` | `~/Documents/Amiberry/Amiberry.log` |
-| XDG data dir | `~/.local/share/amiberry` | n/a |
+| Purpose | Default (Linux) | Default (macOS) | Default (Windows) |
+|---|---|---|---|
+| HOME dir | `~/Amiberry` | `~/Documents/Amiberry` | `%USERPROFILE%\\Amiberry` |
+| Config file (`amiberry.conf`) | `~/.config/amiberry/amiberry.conf` | `~/Library/Application Support/Amiberry/amiberry.conf` | `%LOCALAPPDATA%\\Amiberry\\amiberry.conf` |
+| Configurations | `~/Amiberry/conf` | `~/Documents/Amiberry/Configurations` | `%USERPROFILE%\\Amiberry\\Configurations` |
+| Visual assets | `~/Amiberry/visuals` | `~/Documents/Amiberry/Visuals` | `%USERPROFILE%\\Amiberry\\Visuals` |
+| Kickstarts / ROMs | `~/Amiberry/roms` | `~/Documents/Amiberry/Roms` | `%USERPROFILE%\\Amiberry\\Roms` |
+| Floppies | `~/Amiberry/floppies` | `~/Documents/Amiberry/Floppies` | `%USERPROFILE%\\Amiberry\\Floppies` |
+| Hard drives | `~/Amiberry/harddrives` | `~/Documents/Amiberry/Harddrives` | `%USERPROFILE%\\Amiberry\\Harddrives` |
+| CD-ROMs | `~/Amiberry/cdroms` | `~/Documents/Amiberry/CDROMs` | `%USERPROFILE%\\Amiberry\\CDROMs` |
+| Save states | `~/Amiberry/savestates` | `~/Documents/Amiberry/Savestates` | `%USERPROFILE%\\Amiberry\\Savestates` |
+| Screenshots | `~/Amiberry/screenshots` | `~/Documents/Amiberry/Screenshots` | `%USERPROFILE%\\Amiberry\\Screenshots` |
+| Logfile | `~/Amiberry/amiberry.log` | `~/Documents/Amiberry/Amiberry.log` | `%USERPROFILE%\\Amiberry\\Amiberry.log` |
+| XDG data dir | `~/.local/share/amiberry` | n/a | n/a |
 
 > Note: On macOS, first launch imports legacy `amiberry.conf` / `amiberry.ini` files from older locations into `~/Library/Application Support/Amiberry`, and also merges compatible legacy `Themes` / `Shaders` / `Bezels` folders into the new `~/Documents/Amiberry/Visuals` layout without deleting the old copies. A later launch can then offer to move the leftover legacy files and folders to Trash once the new layout is already in use.
+
+## Windows portable ZIP
+
+Official Windows portable ZIP releases include an `amiberry.portable` marker next to `Amiberry.exe`.
+
+- The archive extracts into a single top-level portable folder
+- Portable bootstrap settings live in `<portable-root>\\Settings`
+- Portable `.uae` configs live in `<portable-root>\\conf`
+- Managed writable directories such as `Controllers`, `Whdboot`, `Roms`, `Floppies`, and `Savestates` stay next to `Amiberry.exe`
+- Portable mode is resolved from the executable directory, not the current working directory
 
 ## Base content folder
 

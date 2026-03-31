@@ -6,6 +6,18 @@ Configures the directories and files Amiberry uses to locate ROMs, configuration
 
 `amiberry.conf` and `amiberry.ini` are bootstrap settings files and are stored in Amiberry's platform settings location, not in the `Configuration files` path shown in this panel.
 
+## Portable mode
+
+On Windows and Linux desktop builds, the top of this panel includes a `Portable mode` toggle.
+
+* It creates or removes the `amiberry.portable` marker next to the executable
+* A restart is required before the full path layout changes over
+* Portable mode resolves writable managed paths relative to the executable directory, not the current working directory
+* The toggle is disabled if Amiberry cannot update files in the application directory
+* If you want a self-contained Windows install in that case, use the official portable ZIP release
+* Official Windows portable ZIP releases already include this marker by default
+* macOS shows the control disabled, and Android does not expose it
+
 ## Path Settings
 
 Each path entry shows a label, an editable text field, and a `...` browse button that opens a directory or file picker. Paths shown in red indicate the directory or file does not exist.
