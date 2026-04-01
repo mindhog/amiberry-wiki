@@ -7,10 +7,10 @@
  
 ## Performance & Graphics
 
-### Q: Why am I having performance issues when using Wayland (Raspberry Pi OS Bookworm)?
-**A:** SDL2 prefers X11 by default, even on Wayland. You can force the Wayland backend for better performance:
-Run with: `SDL_VIDEODRIVER=kmsdrm,wayland,x11 amiberry`
-Or set it globally in your profile: `export SDL_VIDEODRIVER=kmsdrm,wayland,x11`
+### Q: Why am I having performance and/or screen issues when using Wayland?
+**A:** SDL sometimes prefers X11 by default, even on Wayland. You can force the use of Wayland back-end for better performance:
+Run amiberry with: `SDL_VIDEO_DRIVER=kmsdrm,wayland,x11 amiberry`
+Or set it globally in your profile: `export SDL_VIDEO_DRIVER=kmsdrm,wayland,x11`
 
 ### Q: Amiberry on Pi4 is slow (30 FPS/Audio Stuttering). What's wrong?
 **A:** If you are connected to a 4K TV, the Pi might be outputting 4k@30Hz. Amiberry syncs to the monitor refresh rate.
