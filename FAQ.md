@@ -8,7 +8,7 @@
 ## Performance & Graphics
 
 ### Q: Why am I having performance and/or screen issues when using Wayland?
-**A:** SDL sometimes prefers X11 by default, even on Wayland. You can force the use of Wayland back-end for better performance:
+**A:** Some versions of SDL prefers X11 by default, even when running on Wayland. You can force the use of Wayland back-end for better performance:
 Run amiberry with: `SDL_VIDEO_DRIVER=kmsdrm,wayland,x11 amiberry`
 Or set it globally in your profile: `export SDL_VIDEO_DRIVER=kmsdrm,wayland,x11`
 
