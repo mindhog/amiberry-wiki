@@ -53,6 +53,12 @@ This panel configures input devices for the Amiga's joystick ports, the emulated
 ### Mouse/Joystick autoswitching
 * Automatically switch Port 1 and Port 2 device assignments based on which device is being actively used
 
+### Multi-mouse support
+* Default: **off**. All mouse input (whether from a trackpad, USB mouse, Bluetooth mouse, etc.) is merged into a single logical "System mouse" device. This is the most reliable option and works identically on all platforms
+* When **enabled**, each physical mouse SDL detects is listed as a separate device, so you can assign a different mouse to each Amiga port. Intended for 2-player mouse games (e.g., Lemmings)
+* On X11/XWayland, virtual aggregator devices (such as "Virtual core pointer" and XTEST slaves) are filtered out automatically. If no real mice remain after filtering, the setting falls back to the single System mouse entry
+* Toggling the checkbox re-enumerates mouse devices immediately; port assignments are preserved by index where possible (ports whose bound device no longer exists are reset to `<none>`)
+
 ## Emulated parallel port joystick adapter
 
 Configures devices for the Amiga's parallel port joystick adapter, which provides two additional joystick ports (Port 3 and Port 4).

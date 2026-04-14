@@ -52,6 +52,14 @@ Edit `amiberry.conf` and set: `read_config_descriptions=no`
 **A:** You likely have the "Keyboard as Joystick" option enabled (e.g., CD32 pad mapping).
 **Fix**: Go to **Input** panel and set Port 1 to `Mouse`, `Joystick`, or `None` instead of a Keyboard layout.
 
+### Q: Mouse doesn't work in DiagROM / my game / the Kickstart boot menu on Linux
+**A:** Before Amiberry 8.0.1, SDL3's multi-mouse enumeration could list virtual X11 devices (`Virtual core pointer`, `XTEST pointer`) alongside real mice, and the port sometimes got bound to one of the virtual entries so input went nowhere.
+
+**Fix:** The default mode in current Amiberry merges all host mice into a single `[Mouse] System mouse` entry, which receives every mouse event regardless of SDL device ID — this "just works" on every platform. If you previously enabled multi-mouse and are now seeing a wrong device selected, open the **Input** panel and untick **Multi-mouse support**.
+
+### Q: I want to play Lemmings with two physical mice (2-player mode)
+**A:** Open the **Input** panel, tick **Multi-mouse support**, and then select a different `[Mouse] …` entry for Port 1 and Port 2. See the [Input Mapping Guide](Input-Mapping-Guide#multi-mouse-2-player-mouse-games) for details.
+
 ## Q: I'm using a tiling window manager, and amiberry doesn't behave as it should
 
 **A:** On sway add this to your config file:

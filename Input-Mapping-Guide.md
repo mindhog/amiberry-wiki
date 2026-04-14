@@ -32,6 +32,18 @@ If using keyboard for joystick input:
 If you use mouse and joystick together, enable **Mouse/Joystick autoswitching** in the [Input panel](GUI-Input).
 See [Mouse/Joystick Autoswitching](Mouse-Joystick-autoswitch-option) for behavior details.
 
+## Multi-mouse (2-player mouse games)
+
+Amiberry merges all host mouse input into a single logical "System mouse" by default, which is the most reliable option on every platform.
+
+To assign a separate physical mouse to each Amiga port (for 2-player mouse games such as Lemmings):
+
+1. Open the [Input panel](GUI-Input).
+2. Tick **Multi-mouse support** (next to *Mouse/Joystick autoswitching*).
+3. The Port 1 / Port 2 device dropdowns will now list each detected physical mouse. Pick a different mouse per port.
+
+Virtual X11/Wayland aggregator devices (e.g., *Virtual core pointer*, *XTEST pointer*) are filtered automatically. If no real mice are detected after filtering, the setting falls back silently to the single System mouse — check the Amiberry log for a message like `multi-mouse enabled but all N detected devices look virtual` if this happens.
+
 ## Common tips
 
 - Use **Rescan Paths** after changing controller configs or moving files.
