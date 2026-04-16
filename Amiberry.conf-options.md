@@ -78,8 +78,11 @@ Auto-crop by default.
 * **Values**: `yes`, `no`
 
 ### `default_fullscreen_mode`
-Fullscreen mode selection.
-* **Values**: `0`, `1`, `2`
+Default screen mode for the emulator window. The value maps directly to the underlying SDL window mode used when the emulator window is created.
+* **Values**:
+  * `0` — **Windowed**. Regular resizable window on the desktop. No SDL fullscreen flag is set.
+  * `1` — **Fullscreen** (exclusive). SDL sets the window to `SDL_WINDOW_FULLSCREEN` with a specific `SDL_DisplayMode` chosen via `SDL_GetClosestFullscreenDisplayMode()`, so the monitor actually switches to match the emulator output resolution.
+  * `2` — **Full-window** (borderless desktop fullscreen). SDL sets the window to `SDL_WINDOW_FULLSCREEN` with no specific display mode (`SDL_SetWindowFullscreenMode(window, nullptr)`), so the window fills the entire desktop at the current monitor resolution without a mode change. Recommended for modern displays and for integer scaling.
 
 ### `default_horizontal_centering` / `default_vertical_centering`
 Enable centering by default.
