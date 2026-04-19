@@ -28,11 +28,12 @@ This panel configures how the emulated Amiga screen is rendered on your host dis
 
 ### Native VSync
 * Controls vertical sync for the native chipset display
-* **-**: VSync disabled
-* **Lagless**: Minimizes input lag while syncing to the display
-* **Lagless 50/60Hz**: Lagless mode with enforced 50 or 60 Hz refresh rate
+* **-**: VSync disabled (software frame pacing)
 * **Standard**: Waits for vertical blank before presenting the frame
 * **Standard 50/60Hz**: Standard VSync with enforced 50 or 60 Hz refresh rate
+* **Adaptive**: Uses VRR (FreeSync/G-SYNC) with late-swap tearing fallback on supported displays
+
+**Note on Standard VSync pacing**: When the host monitor refresh rate matches the Amiga target (`vblank_hz`) within ~1 Hz — for example a 50 Hz monitor + PAL game, or a 60 Hz monitor + NTSC game — Amiberry paces the emulator directly off the GPU's vblank (hardware pacing) for smooth scrolling. When the rates don't match (e.g. 60 Hz monitor + 50 Hz PAL game), Amiberry falls back to software timing so audio and emulation stay in sync. The decision is automatic, re-checked when display modes or windows change, and Adaptive/VRR always uses software timing.
 
 ### RTG
 * Controls the display mode for RTG (Picasso96 graphics card) output. Only available when an RTG board is configured
@@ -41,7 +42,7 @@ This panel configures how the emulated Amiga screen is rendered on your host dis
 ### RTG VSync
 * Controls vertical sync for the RTG display
 * **-**: VSync disabled
-* **Lagless**: Lagless VSync for RTG modes
+* **Standard**: Waits for vertical blank before presenting the frame (software-paced)
 
 ### Blacker than black
 * Enable proper black levels for displays that support it
