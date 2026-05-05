@@ -30,14 +30,22 @@ Under macOS, you will need to install the required libraries. For example by usi
 
 ### Windows
 
-Amiberry supports Windows x86_64 using MinGW-w64 (GCC). Dependencies are managed through [vcpkg](https://github.com/microsoft/vcpkg).
+Amiberry supports Windows x86_64 and ARM64, both built with [llvm-mingw](https://github.com/mstorsjo/llvm-mingw) (clang + lld + libc++ targeting the mingw-w64 ABI). Dependencies are managed through [vcpkg](https://github.com/microsoft/vcpkg).
+
+> The previous MinGW-w64 / GCC toolchain has been retired. CI and local builds now use llvm-mingw exclusively, matching the toolchain used for the Windows-on-Arm port.
 
 #### Prerequisites
 
-- MinGW-w64 (GCC)
-- CMake
+- llvm-mingw (clang) — see [Setting up llvm-mingw](#setting-up-llvm-mingw) below
+- CMake (≥ 3.21)
 - Ninja
 - vcpkg
+
+#### Setting up llvm-mingw
+
+**1. Download a release** from the [llvm-mingw releases page](https://github.com/mstorsjo/llvm-mingw/releases). Use the `ucrt-x86_64` flavor for x64 builds, or `ucrt-aarch64` for ARM64. Extract it somewhere stable, for example `C:\llvm-mingw`.
+
+**2. Set the `LLVM_MINGW_ROOT` environment variable** to the extracted directory (e.g. `C:\llvm-mingw`). The CMake toolchain file uses this to find the prefixed clang wrappers (`x86_64-w64-mingw32-clang`, `x86_64-w64-mingw32-clang++`, etc.) regardless of `PATH` ordering. You can also add `C:\llvm-mingw\bin` to your `PATH` to invoke `clang` directly.
 
 #### Setting up vcpkg
 
@@ -54,31 +62,34 @@ cd C:\vcpkg
 #### Building from the command line
 
 ```powershell
+$env:LLVM_MINGW_ROOT = "C:\llvm-mingw"
 $env:VCPKG_ROOT = "C:\vcpkg"
 cmake --preset windows-release
 cmake --build out/build/windows-release -j12
 ```
 
-#### Building with CLion
+The `windows-release` preset chainloads `cmake/Toolchain-x86_64-w64-mingw32.cmake` so vcpkg builds dependencies with the same llvm-mingw clang as the Amiberry binaries.
 
-CLion's bundled MinGW toolchain works well with Amiberry. After setting up vcpkg (see above):
+#### Building with CLion
 
 **1.** Open the Amiberry project in CLion.
 
-**2.** Go to **Settings → Build, Execution, Deployment → CMake**.
+**2.** Go to **Settings → Build, Execution, Deployment → Toolchains** and add a new toolchain pointing at `C:\llvm-mingw\bin\x86_64-w64-mingw32-clang.exe` (and `x86_64-w64-mingw32-clang++.exe` for C++). Set Make to `mingw32-make` from llvm-mingw or any GNU make on PATH (Ninja is used for the actual build).
 
-**3.** In the **CMake options** field, add:
+**3.** Go to **Settings → Build, Execution, Deployment → CMake** and select the new toolchain for your build profile.
+
+**4.** In the **CMake options** field, add:
 
 ```
--DCMAKE_TOOLCHAIN_FILE=C:/vcpkg/scripts/buildsystems/vcpkg.cmake -DVCPKG_TARGET_TRIPLET=x64-mingw-dynamic
+-DCMAKE_TOOLCHAIN_FILE=C:/vcpkg/scripts/buildsystems/vcpkg.cmake -DVCPKG_CHAINLOAD_TOOLCHAIN_FILE=${sourceDir}/cmake/Toolchain-x86_64-w64-mingw32.cmake -DVCPKG_TARGET_TRIPLET=x64-mingw-dynamic
 ```
 
 > [!NOTE]
-> Use `x64-mingw-dynamic` for dynamic linking or `x64-mingw-static` for static linking, depending on your preference.
+> Use `x64-mingw-dynamic` for dynamic linking or `x64-mingw-static` for static linking, depending on your preference. Both triplets work with llvm-mingw because vcpkg picks them up from the chainloaded toolchain file.
 
-**4.** Make sure `VCPKG_ROOT` is set — either as a system environment variable, or added in CLion's run/debug configuration environment variables.
+**5.** Make sure `VCPKG_ROOT` and `LLVM_MINGW_ROOT` are set — either as system environment variables, or added in CLion's run/debug configuration environment variables.
 
-**5.** CLion should now be able to configure and build the project using its built-in CMake integration.
+**6.** CLion should now be able to configure and build the project using its built-in CMake integration.
 
 ### Clone with submodules
 
