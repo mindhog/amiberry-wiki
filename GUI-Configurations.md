@@ -36,6 +36,7 @@ A scrollable list of all `.uae` files found in the configured configurations dir
 * The file is saved in the configured configurations directory
 * If the name matches an existing file it is overwritten; if it is a new name a new file is created
 * The description in the Description field is written into the saved file
+* Managed Amiberry path entries are rewritten in canonical form, and duplicate or obsolete path entries are removed during save
 
 ### Save As...
 * Opens a native file dialog (or built-in file browser on systems without a desktop environment) to save the configuration to any location with any filename

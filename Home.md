@@ -38,7 +38,7 @@ sudo apt install amiberry      # Debian / Ubuntu / Raspberry Pi OS
 sudo dnf install amiberry      # Fedora
 ```
 
-The repository at [packages.amiberry.com](https://packages.amiberry.com) supports Ubuntu 22.04/24.04/25.10, Debian 12/13, and Fedora. Once set up, `apt upgrade` or `dnf update` will deliver future releases automatically.
+The repository at [packages.amiberry.com](https://packages.amiberry.com) supports Ubuntu 22.04 LTS (Jammy), 24.04 LTS (Noble), 25.10 (Questing), 26.04 LTS (Resolute), Debian 12/13, and Fedora. Once set up, `apt upgrade` or `dnf update` will deliver future releases automatically.
 
 **Via Ubuntu PPA:**
 ```bash
@@ -67,7 +67,7 @@ Download the latest `.deb` or `.rpm` from the **[Releases](https://github.com/Bl
 
 ### macOS 🍎
 
-Amiberry supports both Intel (x86_64) and Apple Silicon (M1/M2/M3).
+Amiberry supports both Intel (x86_64) and Apple Silicon.
 
 **Via Homebrew:**
 ```bash
@@ -80,6 +80,21 @@ brew install --cask amiberry
 3.  Drag `Amiberry.app` to your `Applications` folder.
 
 > **Note**: For development builds, file associations for `.uae`, `.adf`, and `.lha` are set up automatically.
+
+### Windows 🪟
+
+Amiberry supports Windows x64 and Windows ARM64.
+
+**Via installer:**
+1.  Download the latest Windows installer from [Releases](https://github.com/BlitterStudio/amiberry/releases).
+2.  Run the installer and launch Amiberry from the Start Menu.
+
+**Via portable ZIP:**
+1.  Download the latest Windows portable ZIP for your architecture from [Releases](https://github.com/BlitterStudio/amiberry/releases).
+2.  Extract it to a writable folder.
+3.  Launch `Amiberry.exe`.
+
+Official portable ZIP releases include the `amiberry.portable` marker, so settings and managed content stay inside the extracted folder.
 
 ### Android 🤖
 

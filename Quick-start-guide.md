@@ -6,7 +6,7 @@ Amiberry comes in two flavors:
 *   **Amiberry-Lite**: Optimized for older/slower hardware (RPi 3 or older). Lacks some advanced features but is faster on limited devices.
 
 ## Requirements
-*   **OS**: Linux (Debian Bullseye+, Ubuntu 20.04+, Fedora, Arch) or macOS (10.15+).
+*   **OS**: Linux (Debian Bullseye+, Ubuntu 20.04+, Fedora, Arch), macOS (10.15+), or Windows 10/11.
 *   **ROMs**: You need Amiga Kickstart ROM files (e.g., from Amiga Forever or Cloanto).
 
 ## Installation
@@ -46,6 +46,19 @@ brew install --cask amiberry
 #### DMG Application
 1.  Download the `.dmg` from [Releases](https://github.com/BlitterStudio/amiberry/releases).
 2.  Open it and drag `Amiberry.app` to your `Applications` folder.
+
+### Windows 🪟
+
+#### Installer
+1.  Download the latest Windows installer for your architecture from [Releases](https://github.com/BlitterStudio/amiberry/releases).
+2.  Run the installer and launch Amiberry from the Start Menu.
+
+#### Portable ZIP
+1.  Download the latest Windows portable ZIP for your architecture from [Releases](https://github.com/BlitterStudio/amiberry/releases).
+2.  Extract it to a writable folder.
+3.  Run `Amiberry.exe`.
+
+Official portable ZIP releases include the `amiberry.portable` marker, so settings and managed content stay inside the extracted folder.
 
 ## First Run & Setup
 

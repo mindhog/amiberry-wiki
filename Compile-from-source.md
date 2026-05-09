@@ -64,11 +64,17 @@ cd C:\vcpkg
 ```powershell
 $env:LLVM_MINGW_ROOT = "C:\llvm-mingw"
 $env:VCPKG_ROOT = "C:\vcpkg"
+
+# x64
 cmake --preset windows-release
 cmake --build out/build/windows-release -j12
+
+# ARM64
+cmake --preset windows-arm64-release
+cmake --build out/build/windows-arm64-release -j12
 ```
 
-The `windows-release` preset chainloads `cmake/Toolchain-x86_64-w64-mingw32.cmake` so vcpkg builds dependencies with the same llvm-mingw clang as the Amiberry binaries.
+The `windows-release` preset chainloads `cmake/Toolchain-x86_64-w64-mingw32.cmake`; the `windows-arm64-release` preset chainloads `cmake/Toolchain-aarch64-w64-mingw32.cmake`. Both make vcpkg build dependencies with the same llvm-mingw clang as the Amiberry binaries.
 
 #### Building with CLion
 
@@ -85,7 +91,7 @@ The `windows-release` preset chainloads `cmake/Toolchain-x86_64-w64-mingw32.cmak
 ```
 
 > [!NOTE]
-> Use `x64-mingw-dynamic` for dynamic linking or `x64-mingw-static` for static linking, depending on your preference. Both triplets work with llvm-mingw because vcpkg picks them up from the chainloaded toolchain file.
+> Use `x64-mingw-dynamic` for x64 or `arm64-mingw-dynamic` for ARM64. The matching static triplets also work with llvm-mingw because vcpkg picks them up from the chainloaded toolchain file.
 
 **5.** Make sure `VCPKG_ROOT` and `LLVM_MINGW_ROOT` are set — either as system environment variables, or added in CLion's run/debug configuration environment variables.
 
