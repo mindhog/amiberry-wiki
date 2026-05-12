@@ -28,6 +28,28 @@ Under macOS, you will need to install the required libraries. For example by usi
 
         brew install cmake sdl3 mpg123 sdl3_image flac libmpeg2 libserialport portmidi enet libpcap zstd dylibbundler nlohmann-json
 
+#### macOS code signing
+
+The macOS CMake build creates an `.app` bundle and signs the local/intermediate bundle after `dylibbundler` has copied dependencies and `install_name_tool` has adjusted load commands. This is enabled by default with:
+
+        -DMACOS_CODESIGN_BUNDLE=ON
+
+For normal local builds, an empty `MACOS_CODESIGN_IDENTITY` uses ad-hoc signing (`-`). To sign with a real certificate, pass the identity explicitly:
+
+        cmake -B build -DMACOS_CODESIGN_IDENTITY="Developer ID Application: Name (TEAMID)"
+
+You can pass hardened-runtime options when needed:
+
+        cmake -B build -DMACOS_CODESIGN_IDENTITY="Developer ID Application: Name (TEAMID)" -DMACOS_CODESIGN_OPTIONS=runtime,hard
+
+If signing is not wanted for a local troubleshooting build, disable it:
+
+        cmake -B build -DMACOS_CODESIGN_BUNDLE=OFF
+
+Mac App Store builds (`-DMACOS_APP_STORE=ON`) require `MACOS_CODESIGN_IDENTITY` to be set explicitly. Use a real signing identity for distribution; `-` should only be used deliberately for local smoke tests.
+
+The automated macOS CI still re-signs the final universal bundle after the x86_64 and arm64 bundles have been merged with `lipo`, before notarization.
+
 ### Windows
 
 Amiberry supports Windows x86_64 and ARM64, both built with [llvm-mingw](https://github.com/mstorsjo/llvm-mingw) (clang + lld + libc++ targeting the mingw-w64 ABI). Dependencies are managed through [vcpkg](https://github.com/microsoft/vcpkg).
