@@ -67,7 +67,7 @@ This page lists common command-line patterns and the most used options. For the 
 - `-S <value>`: Sound parameter specification.
 - `-R <value>`: Output framerate in FPS.
 - `-l <value>`: Keyboard layout language (`de`, `dk`, `us`, `se`, `fr`, `it`, `es`).
-- `-J <xy>`: Specify joystick 0 (x) and 1 (y). Values: `0`/`1` for joystick, `M` for mouse, and `a`/`b`/`c`.
+- `-J <xy>`: Specify joystick 0 (x) and 1 (y). Values: `0`/`1` for joystick, `M` for mouse, and `a`/`b`/`c`/`d` for keyboard layouts A-D.
 
 ## Serial and parallel
 

@@ -15,6 +15,7 @@ This panel configures input devices for the Amiga's joystick ports, the emulated
 * **Keyboard Layout A**: Numpad directions, 0/5 = Fire, Decimal/DEL = 2nd Fire
 * **Keyboard Layout B**: Cursor keys, RCtrl/RAlt = Fire, RShift = 2nd Fire
 * **Keyboard Layout C**: WSAD keys, LAlt = Fire, LShift = 2nd Fire
+* **Keyboard Layout D**: Cursor keys, LCtrl/LAlt = Fire, LShift = 2nd Fire
 * **Keyrah Layout**: Cursor keys, Space/RAlt = Fire, RShift = 2nd Fire
 * **Retroarch KBD as Joystick Player 1–4**: Use keyboard as a RetroArch-style joystick for the specified player
 * Physical joystick and mouse devices detected by the system are listed after the keyboard layouts
