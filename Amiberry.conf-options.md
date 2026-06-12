@@ -46,6 +46,11 @@ Disables the Shutdown button in the GUI.
 Sets the visual theme for the GUI.
 * **Example**: `gui_theme=Default.theme`
 
+### `slow_host_warning`
+Enables the performance warning shown after sustained below-full-speed emulation. The warning offers to enable resolution autoswitching to reduce rendering cost.
+* **Values**: `yes`, `no`
+* **Default**: `yes`
+
 ## Display defaults
 
 ### `default_width` / `default_height`

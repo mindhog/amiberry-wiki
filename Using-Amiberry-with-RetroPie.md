@@ -43,7 +43,7 @@ If you see a `WHDLoad: Unknown Command` error:
 1.  Launch any Amiga game/emulator.
 2.  Open the Amiberry GUI (`F12` or `Hotkey + Triangle`).
 3.  Go to the **Paths** panel.
-4.  Click **Update WHDLoad Database/XML**.
+4.  Click **Update WHDBooter files**.
 5.  Quit and retry.
 
 ## Step 4: Configuration & Tips
@@ -53,12 +53,13 @@ Amiberry automatically selects the best settings (Chipset, CPU) for each game us
 *   **To override**: Open the GUI (`F12`), change settings (e.g., Controls), and go to **Configurations** -> **Save**. This creates a `.uae` file that overrides defaults.
 
 ### Host Preferences
-You can set global defaults (like which controller to use) by editing:
-`/opt/retropie/configs/amiga/amiberry/whdboot/hostprefs.conf`
+You can set global defaults (like which controller to use) in `amiberry.conf`. The old `hostprefs.conf` flow was folded into `amiberry.conf`.
 
 Common options:
 *   `default_controller1=joy0` (First Joystick)
 *   `default_mouse1=mouse` (Real Mouse)
+
+See [amiberry.conf options](Amiberry.conf-options) for the current option list and file locations.
 
 ## Feedback
 If you find a game with incorrect default settings (e.g., wrong screen size), you can contribute to the database:

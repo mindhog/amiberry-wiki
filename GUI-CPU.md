@@ -111,6 +111,14 @@ Selects the 680x0 processor to emulate:
 * Enables PowerPC CPU emulation for CyberStorm PPC or Blizzard PPC accelerator boards
 * Requires a 68040 or higher CPU model
 
+### PPC implementation
+* Selects the PPC backend.
+* **Automatic** tries QEMU first when QEMU-UAE plugin support is compiled in, then falls back to another available implementation.
+* **Dummy** provides a fallback implementation only.
+* **PearPC** uses the built-in PearPC-derived implementation when available.
+* **QEMU** requires a compatible external `qemu-uae` plugin in the configured plugins directory.
+* See [QEMU-UAE PPC Plugin](QEMU-UAE-PPC-Plugin) for plugin placement, build options, and troubleshooting.
+
 ### Stopped M68K CPU idle mode (slider)
 * Controls how much host CPU time is used when the M68K is stopped waiting for the PPC
 * Range: 0–10; only active when PPC emulation is enabled

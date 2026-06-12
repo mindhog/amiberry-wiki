@@ -171,14 +171,28 @@ The following options are enabled by default:
 - `USE_PORTMIDI `Use [PortMidi](https://portmedia.sourceforge.net/portmidi/) for MIDI emulation
 - `USE_LIBMPEG2 `- Use [libmpeg2](https://libmpeg2.sourceforge.io/) for MPEG2 decoding (CD32 FMV)
 - `USE_UAENET_PCAP `- Use [libpcap](https://www.tcpdump.org/) for uaenet.device emulation
+- `USE_PPC` - Enables PowerPC accelerator board support
+- `USE_QEMU_PPC` - Enables runtime loading of the optional QEMU-UAE PPC plugin
 
 The following CMake options are disabled by default. You can choose to enable them, if you want to use them (note that some require extra libraries):
 - `USE_GPIOD `- Use [libgpiod](https://libgpiod.readthedocs.io/en/latest/) to control GPIO LEDs (Power, HDD, Floppy). Only makes sense on boards that have GPIO pins (e.g. Raspberry Pi). You will obviously need the library installed as well, to make use of this.
 - `USE_DBUS `- Enable [D-BUS](https://www.freedesktop.org/wiki/Software/dbus/) to control the emulator from another application. Useful if you have another front-end that you want to use, instead of Amiberry's own GUI.
 - `USE_OPENGL `- Use the OpenGL back-end with shader support.
 - `USE_VULKAN `- Use the Vulkan back-end for rendering (experimental). Mutually exclusive with `USE_OPENGL` — only one can be enabled at a time.
+- `BUNDLE_SDL `- Bundle SDL3 shared libraries into Linux packages, useful for distributions that do not provide a new enough SDL3 package.
 - `WITH_OPTIMIZE `- Generates the most optimal march and/or mcpu flags for your cpu.
 - `WITH_LTO `- Uses Link Time Optimizations. Will take a lot of time. EXPERIMENTAL!
+
+#### QEMU-UAE PPC plugin
+
+Source builds do not download or build QEMU automatically. If you want to bundle a prebuilt QEMU-UAE PPC plugin into your install/package layout, pass it with `QEMU_UAE_PLUGIN`:
+
+```bash
+cmake -B build -DUSE_PPC=ON -DUSE_QEMU_PPC=ON -DQEMU_UAE_PLUGIN=/path/to/qemu-uae.so
+cmake --build build
+```
+
+`QEMU_UAE_PLUGIN` must point to an existing plugin artifact and requires both `USE_PPC=ON` and `USE_QEMU_PPC=ON`. See [QEMU-UAE PPC Plugin](QEMU-UAE-PPC-Plugin) for runtime placement and smoke tests.
 
 #### Debug build
 By default, the build type is `Release`, which creates optimized binaries without debug symbols. If you want to change that to Debug (useful if you want to use a debugger and troubleshoot something), add this when invoking the first CMake command:

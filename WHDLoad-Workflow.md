@@ -5,7 +5,7 @@ This page provides a quick, reliable setup flow for WHDLoad titles in Amiberry. 
 ## 1) Prepare prerequisites
 
 - Kickstart ROMs installed (see [Kickstart ROMs (BIOS)](Kickstart-ROMs-(BIOS))).
-- WHDLoad archives (`.lha`) available in your WHDLoad path.
+- WHDLoad archives (`.lha` recommended; some GUI/IPC paths also accept `.lzh` and `.lzx`) available in your WHDLoad path.
 - WHDLoad boot files available in the `whdboot` directory (Amiberry can download these if missing).
 
 ## 2) Set your paths
@@ -22,7 +22,7 @@ Click **Rescan Paths** after changes.
 Use any of the following:
 - [WHDLoad Panel](GUI-WHDLoad)
 - Quickstart (WHDLoad Auto-boot section)
-- Command line (`amiberry MyGame.lha`)
+- Command line (`amiberry MyGame.lha` or `amiberry --autoload MyGame.lha`)
 
 If recognized, Amiberry will auto-populate fields and apply recommended settings from the WHDLoad XML database.
 

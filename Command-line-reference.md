@@ -23,8 +23,8 @@ This page lists common command-line patterns and the most used options. For the 
 
 ## Media loading
 
-- `amiberry <file>`: Auto-detect the file type and use the default action. Supported: `.uae` config files, `.lha` WHDLoad archives, CD images (`.cue`, `.iso`, `.chd`), disk images (`.adf`, `.adz`, `.dms`, `.ipf`, `.zip`), and save states (`.uss`). For floppy disk images, Amiberry also checks if a matching `.uae` config file exists and loads it automatically.
-- `--autoload <file>`: Load a WHDLoad `.lha` archive or a CD image (`.cue`, `.iso`, `.chd`) using the WHDBooter.
+- `amiberry <file>`: Auto-detect the file type and use the default action. Supported: `.uae` config files, `.lha` WHDLoad archives, CD images (`.cue`, `.iso`, `.chd`), disk images (`.adf`, `.adz`, `.dms`, `.ipf`, `.zip`, `.7z`), and save states (`.uss`). For floppy disk images, Amiberry also checks if a matching `.uae` config file exists and loads it automatically.
+- `--autoload <file>`: Load a WHDLoad `.lha` archive or a CD image (`.cue`, `.iso`, `.chd`) using the WHDBooter. `.lzh`/`.lzx` WHDLoad archives are supported by some GUI/IPC paths, but `--autoload` remains `.lha`-centric.
 - `--cdimage <file>`: Load a CD image on startup.
 - `--statefile <file>`: Load a save state file. If the file is not found at the given path, Amiberry also checks the configured savestates directory.
 

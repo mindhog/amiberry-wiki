@@ -6,9 +6,12 @@ This page collects common checks and links for diagnosing issues. If you do not 
 
 - Review the [FAQ](FAQ) performance entries first.
 - Check CPU and chipset settings in [CPU](GUI-CPU) and [Chipset](GUI-Chipset).
+- On slow systems, use the [Quickstart](GUI-Quickstart) **Compatibility** slider and try **Good compatibility (approximate)** before changing individual CPU/chipset settings.
 - If you use RTG, confirm the configuration in [RTG](GUI-RTG).
 - Try disabling JIT for compatibility testing or enabling it for speed, depending on the title.
-- On low-power devices, reduce display features (scanlines, high resolutions) in [Display](GUI-Display).
+- On low-power devices, reduce display features (scanlines, high resolutions) in [Display](GUI-Display), or enable auto resolution switching.
+- If Amiberry shows a **Performance Warning**, the measured frame timing is below full speed for a sustained period. The warning can enable resolution autoswitching for you; this lowers rendering cost when the displayed Amiga screen allows it without changing emulation accuracy.
+- The warning can be disabled from the popup, or manually in `amiberry.conf` with `slow_host_warning=no`.
 
 ### ARM64 JIT (Apple Silicon / AArch64 Linux / Android)
 

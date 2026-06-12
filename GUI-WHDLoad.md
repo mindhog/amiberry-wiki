@@ -7,7 +7,7 @@ The WHDLoad panel provides automatic configuration for WHDLoad game archives. Se
 ## WHDLoad auto-config
 
 ### Select file
-* Opens a file browser to choose a WHDLoad LHA archive (`.lha` or `.lzh`)
+* Opens a file browser to choose a WHDLoad archive (`.lha` or `.lzh`; `.lha` remains the recommended RetroPlay format)
 * After selection, Amiberry reads the archive's slave file and populates the fields below automatically
 
 ### Eject

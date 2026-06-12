@@ -2,6 +2,8 @@
 
 When RetroArch controller mapping is enabled, Amiberry can read HotKey bindings from a RetroArch controller `.cfg` and use them for common emulator actions.
 
+This page covers controller hotkeys for standalone Amiberry. For the RetroArch/libretro core's content loading and path behavior, see [Libretro Core](Libretro-Core).
+
 ## Prerequisites
 
 - RetroArch controller mapping enabled (see [Setting up Input Controllers](Setting-up-Input-Controllers)).

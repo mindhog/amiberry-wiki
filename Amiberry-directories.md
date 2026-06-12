@@ -92,11 +92,13 @@ The CONFIG directory is where Amiberry stores `.uae` configuration files.
 
 ### PLUGINS
 
-The PLUGINS directory is where optional shared-library plugins such as capsimage or FloppyBridge live.
+The PLUGINS directory is where optional shared-library plugins such as capsimage, FloppyBridge, or the QEMU-UAE PPC plugin live.
 
 - **Linux:** `AMIBERRY_PLUGINS_DIR` is honored if it is set and non-empty. Otherwise Amiberry tries the install libdir, then `$HOME/Amiberry/plugins`, then the executable directory + `/plugins`.
 - **macOS:** plugins are bundled inside the application at `Resources/plugins/`.
 - **Windows:** plugins are expected under the executable directory's `plugins` folder.
+
+The QEMU-UAE PPC plugin is named `qemu-uae.so` on Linux/FreeBSD, `qemu-uae.dylib` on macOS, and `qemu-uae.dll` on Windows. See [QEMU-UAE PPC Plugin](QEMU-UAE-PPC-Plugin) for setup details.
 
 ## Base content folder (`base_content_path`)
 

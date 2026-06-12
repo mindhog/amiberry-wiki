@@ -6,7 +6,7 @@ Amiberry comes in two flavors:
 *   **Amiberry-Lite**: Optimized for older/slower hardware (RPi 3 or older). Lacks some advanced features but is faster on limited devices.
 
 ## Requirements
-*   **OS**: Linux (Debian Bullseye+, Ubuntu 20.04+, Fedora, Arch), macOS (10.15+), or Windows 10/11.
+*   **OS**: Linux (Debian 12/13, Ubuntu 22.04 LTS or newer, Fedora, Arch), macOS, Windows 10/11, or Android.
 *   **ROMs**: You need Amiga Kickstart ROM files (e.g., from Amiga Forever or Cloanto).
 
 ## Installation
@@ -14,6 +14,15 @@ Amiberry comes in two flavors:
 ### Linux 🐧
 
 #### Debian / Ubuntu / Raspberry Pi OS
+Recommended package repository setup:
+
+```bash
+curl -fsSL https://packages.amiberry.com/install.sh | sudo sh
+sudo apt install amiberry
+```
+
+Manual package install:
+
 ```bash
 sudo apt update
 sudo apt install ./amiberry_*.deb
@@ -64,10 +73,11 @@ Official portable ZIP releases include the `amiberry.portable` marker, so settin
 
 1.  **Launch**: Open Amiberry from your menu or Applications folder.
 2.  **Kickstarts**: Copy your Kickstart ROMs to the `kickstarts` directory (see [[Amiberry directories|Amiberry-directories]]).
-    *   Go to **Paths** -> **Rescan ROMs**.
+    *   Go to **Paths** -> **Rescan Paths**.
 3.  **Quickstart**: Go to the **Quickstart** panel.
     *   Select a Model (e.g., A1200 or A500).
-    *   Insert a disk image (ADF/LHA) or CD image.
+    *   On slower systems, set **Compatibility** to **Good compatibility (approximate)** if the default cycle-exact setting cannot keep full speed.
+    *   Insert a disk image (`.adf`, `.zip`, `.7z`, etc.), WHDLoad archive (`.lha` recommended), or CD image.
     *   Click **Start**.
 
 For more details on directories, see [[Amiberry directories]].

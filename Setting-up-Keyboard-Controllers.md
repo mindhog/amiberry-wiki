@@ -10,24 +10,16 @@ To use a regular controller as a joystick device, follow the details on the [Set
 
 # Selecting a Keyboard Control Device
 
-Under the Amiberry Input Panel, you can select any of the Amiga ports to  `Keyboard as Joystick [Default]` to use this function.
+Under the Amiberry Input panel, select one of the keyboard layouts in any Amiga port's **Device** dropdown.
 
-The default layout for the keyboard mapping is as follows;
+Built-in layouts are:
 
-- North Button = Left Shift;
-- East Button = Left Control
-- South Button = Left Alt
-- West Button = Spacebar
-- D-pad Left = Cursor Left
-- D-pad right = Cursor Right
-- D-pad up = Cursor Up
-- D-pad down = Cursor Down
-- Left Shoulder Button = Z
-- Right Shoulder Button = X
-- Select Button = 1
-- Start Button = 2
-- Left 'Stick' Button = F1
-- Right 'Stick' Button = F2
+- **Keyboard Layout A**: Numpad directions, `0`/`5` = Fire, Decimal/DEL = 2nd Fire
+- **Keyboard Layout B**: Cursor keys, Right Ctrl/Right Alt = Fire, Right Shift = 2nd Fire
+- **Keyboard Layout C**: WSAD, Left Alt = Fire, Left Shift = 2nd Fire
+- **Keyboard Layout D**: Cursor keys, Left Ctrl/Left Alt = Fire, Left Shift = 2nd Fire
+- **Keyrah Layout**: Cursor keys, Space/Right Alt = Fire, Right Shift = 2nd Fire
+- **Retroarch KBD as Joystick Player 1-4**: use keyboard bindings from the configured RetroArch `.cfg` file
 
 
 # Customising the Keyboard Control Device

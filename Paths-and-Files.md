@@ -92,3 +92,5 @@ These paths are stored in `amiberry.conf` and managed through the [Paths panel](
 - `bezels_path`
 
 If you need to move or customize these, update them in the Paths panel and click **Rescan Paths** to create any missing folders and refresh the related resources.
+
+The `plugins_dir` entry is also where optional shared-library plugins are discovered, including the QEMU-UAE PPC plugin (`qemu-uae.so`, `qemu-uae.dylib`, or `qemu-uae.dll`). See [QEMU-UAE PPC Plugin](QEMU-UAE-PPC-Plugin).

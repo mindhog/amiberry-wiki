@@ -31,7 +31,7 @@ By default, the Amiberry XML database assigns controllers based on the game type
 
 ### Updating the Game Database (XML)
 Amiberry uses `whdload_db.xml` to know which settings to use for each game.
-*   Go to **Paths** panel -> Click **Update WHDLoad XML** to download the latest version.
+*   Go to the **Paths** panel and click **Update WHDBooter files** to download the latest game database and WHDLoad boot files.
 *   The community maintains the database here: [Amiberry XML Builder](https://github.com/HoraceAndTheSpider/Amiberry-XML-Builder/)
 
 ### Can I pass custom WHDLoad options (e.g., Trainers)?

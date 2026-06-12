@@ -54,7 +54,9 @@
 
 ### Advanced & Integration
 - [Host Directory Filesystem Metadata](https://github.com/BlitterStudio/amiberry/wiki/Host-Directory-Filesystem-Metadata)
+- [Libretro Core](https://github.com/BlitterStudio/amiberry/wiki/Libretro-Core)
 - [Shaders](https://github.com/BlitterStudio/amiberry/wiki/Shaders)
+- [QEMU-UAE PPC Plugin](https://github.com/BlitterStudio/amiberry/wiki/QEMU-UAE-PPC-Plugin)
 - [amiberry.conf options](https://github.com/BlitterStudio/amiberry/wiki/Amiberry.conf-options)
 - [Command Line Reference](https://github.com/BlitterStudio/amiberry/wiki/Command-line-reference)
 - [D-Bus Support](https://github.com/BlitterStudio/amiberry/wiki/DBUS-support)

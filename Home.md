@@ -20,9 +20,10 @@
 
 -   **High Performance JIT**: Custom Just-In-Time compiler for extreme speed on ARM64 (macOS, Linux, Android) and x86.
 -   **WHDLoad BOOTER**: Native support for launching WHDLoad titles directly, handling all configuration automatically.
--   **RetroArch Integration**: Seamless mapping for RetroArch controllers.
+-   **RetroArch / Libretro Integration**: Controller mapping, hotkeys, WHDLoad loading, and archive image support for compatible frontends.
 -   **Host Tools Integration**: Launch host applications directly from the emulation.
--   **Dynamic File Handling**: Drag-and-drop support for floppies, hardfiles, and config files.
+-   **Dynamic File Handling**: Drag-and-drop support for floppies, hardfiles, archive images, and config files.
+-   **PowerPC Accelerator Support**: CyberStorm PPC and Blizzard PPC emulation, with optional QEMU-UAE plugin support on desktop platforms.
 -   **Custom Bezel Overlays**: Use your own bezel PNG images (e.g., CRT monitor frames) with any shader. The emulator output is automatically fitted to the bezel's transparent screen area.
 -   **Native GUI**: A responsive, feature-rich interface designed for both mouse and controller navigation.
 -   **Auto-Update**: Built-in update checker that detects new releases and downloads them directly — with SHA256 verification.

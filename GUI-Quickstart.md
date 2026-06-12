@@ -15,6 +15,13 @@ The Quickstart panel provides a fast way to start emulating an Amiga by selectin
 * Selects a sub-configuration variant for the chosen model (e.g., different memory or chipset options)
 * Available options depend on the selected model
 
+### Compatibility
+* Trades emulation accuracy for lower host CPU usage.
+* **Best compatibility (cycle-exact)** is the most accurate and usually the heaviest option.
+* **Good compatibility (approximate)** keeps broad compatibility while reducing CPU load; this is the recommended first step on slower systems such as Raspberry Pi 4.
+* Faster settings reduce compatibility further, and A1200/CD32-style models can also expose a JIT option.
+* Changing this slider immediately reapplies the Quickstart hardware defaults for the selected model and configuration.
+
 ### NTSC
 * Enables NTSC video mode (60 Hz) instead of the default PAL (50 Hz)
 
@@ -22,7 +29,7 @@ The Quickstart panel provides a fast way to start emulating an Amiga by selectin
 
 ### DF0 / DF1 (Floppy Drives)
 * Checkbox enables or disables the drive
-* **Select file** — opens a file browser to choose a floppy disk image (`.adf`, `.adz`, `.dms`, `.ipf`, `.zip`, `.7z`, `.lha`, `.fdi`, `.scp`, and others)
+* **Select file** — opens a file browser to choose a floppy disk image (`.adf`, `.adz`, `.dms`, `.ipf`, `.zip`, `.7z`, `.lha`, `.lzh`, `.lzx`, `.fdi`, `.scp`, `.wrp`, `.dsq`, `.gz`, `.xz`, `.hdf`, `.img`, and others)
 * Drive type combo — selects the floppy drive type (e.g., 3.5" DD, 3.5" HD, or FloppyBridge variants)
 * **Write-protected** — marks the inserted disk as read-only
 * **?** — displays information about the currently inserted disk image

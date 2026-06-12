@@ -45,7 +45,7 @@ Each path entry shows a label, an editable text field, and a `...` browse button
 * Directory for non-volatile RAM files used by CD32 and CDTV emulation
 
 ### Plugin files
-* Directory for plugin files (for example FloppyBridge drivers)
+* Directory for plugin files (for example capsimage, FloppyBridge drivers, and the optional `qemu-uae` PPC plugin)
 
 ### Screenshots
 * Directory where screenshots are saved when using the screenshot function
