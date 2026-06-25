@@ -51,6 +51,11 @@ Enables the performance warning shown after sustained below-full-speed emulation
 * **Values**: `yes`, `no`
 * **Default**: `yes`
 
+### `use_adpf`
+Android only. Tunes the emulation thread(s) for sustained performance on big.LITTLE devices. On Android 12+ (API 31) it opens an [ADPF](https://developer.android.com/games/optimize/adpf) performance-hint session so the OS can raise the CPU frequency and keep the work on the performance ("big") cores to meet each frame's deadline. Where ADPF is unavailable it falls back to pinning the thread to the big cores and raising its CPU-frequency floor (uclamp). Has no effect on other platforms. See the [Android CPU performance](Troubleshooting#android-cpu-performance-handhelds--biglittle) notes for the cases this cannot fix. Disable only if you suspect it is interfering with the device's own power management.
+* **Values**: `yes`, `no`
+* **Default**: `yes`
+
 ## Display defaults
 
 ### `default_width` / `default_height`
