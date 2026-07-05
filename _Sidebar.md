@@ -48,6 +48,7 @@
   - [Virtual Keyboard](https://github.com/BlitterStudio/amiberry/wiki/GUI-Vkbd)
 - **System & Runtime**
   - [Miscellaneous](https://github.com/BlitterStudio/amiberry/wiki/GUI-Misc)
+  - [Global Settings](https://github.com/BlitterStudio/amiberry/wiki/GUI-Global-Settings)
   - [Priority](https://github.com/BlitterStudio/amiberry/wiki/GUI-Priority)
 
 ### Input & Controllers
