@@ -17,7 +17,7 @@ This section is disabled while emulation is running.
   * `Custom / Other`
   * `PCI Bridge Boards`
   * `x86 Bridge Boards`
-  * `RTG Graphics Cards`
+  * `RTG Graphics Cards` — includes emulated ZZ9000 RTG variants (Zorro II and Zorro III), see [ZZ9000 RTG Card](ZZ9000-RTG-Card) for details
   * `Sound Cards`
   * `Network Cards`
   * `Floppy Controllers`

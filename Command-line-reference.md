@@ -23,8 +23,8 @@ This page lists common command-line patterns and the most used options. For the 
 
 ## Media loading
 
-- `amiberry <file>`: Auto-detect the file type and use the default action. Supported: `.uae` config files, `.lha` WHDLoad archives, CD images (`.cue`, `.iso`, `.chd`), disk images (`.adf`, `.adz`, `.dms`, `.ipf`, `.zip`, `.7z`), and save states (`.uss`). For floppy disk images, Amiberry also checks if a matching `.uae` config file exists and loads it automatically.
-- `--autoload <file>`: Load a WHDLoad `.lha` archive or a CD image (`.cue`, `.iso`, `.chd`) using the WHDBooter. `.lzh`/`.lzx` WHDLoad archives are supported by some GUI/IPC paths, but `--autoload` remains `.lha`-centric.
+- `amiberry <file>`: Auto-detect the file type and use the default action. Supported: `.uae` config files, `.lha` WHDLoad archives, CD images (`.cue`, `.iso`, `.chd`), disk images (`.adf`, `.adz`, `.dms`, `.ipf`, `.zip`, `.7z`), save states (`.uss`), and RP9 packages (`.rp9`). For floppy disk images, Amiberry also checks if a matching `.uae` config file exists and loads it automatically.
+- `--autoload <file>`: Load a WHDLoad `.lha` archive, a CD image (`.cue`, `.iso`, `.chd`), or an RP9 package (`.rp9`) using the WHDBooter / RP9 loader. `.lzh`/`.lzx` WHDLoad archives are supported by some GUI/IPC paths, but `--autoload` remains `.lha`-centric for WHDLoad. When loading an `.rp9` file, Amiberry parses the embedded manifest and applies the described hardware configuration automatically.
 - `--cdimage <file>`: Load a CD image on startup.
 - `--statefile <file>`: Load a save state file. If the file is not found at the given path, Amiberry also checks the configured savestates directory.
 
@@ -71,7 +71,7 @@ This page lists common command-line patterns and the most used options. For the 
 
 ## Serial and parallel
 
-- `-p <printer>`: Set the printer device name.
+- `-p <printer>`: Set the printer device name. Use `-p none` to disable printing entirely (default). Pass a file path (e.g., `-p /tmp/printout.txt`) to enable print-to-file — any data written by the emulated Amiga to its printer port is appended to that file. Useful for capturing text output from Amiga applications without physical hardware.
 - `-d <value>`: Serial/parallel on demand. Include `S` or `s` for serial on demand, `P` or `p` for parallel on demand.
 
 ## Debugging

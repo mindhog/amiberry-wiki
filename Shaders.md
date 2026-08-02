@@ -152,6 +152,15 @@ Parameters are exposed in the GUI via the **Shader Parameters** button in the Fi
 
 Parameters are supported for both single-pass `.glsl` shaders and multi-pass `.glslp` presets. For presets, parameters from all passes are collected and shown together.
 
+### Parameter Persistence Across Sessions
+
+Adjusted shader parameter values are **saved automatically** and persist across emulator sessions. Each parameter is stored independently per-shader and per-display-type:
+
+* **Native chipset modes** — parameters saved under `shader_parameter=0|<name>|...`
+* **RTG/Picasso96 modes** — parameters saved under `shader_parameter=1|<name>|...`
+
+This means you can have completely independent parameter sets for your native shader and your RTG shader. Switching between display types or changing shaders preserves each configuration separately. Values are written to `amiberry.conf` as `shader_parameter` entries (see [Amiberry.conf options](Amiberry.conf-options#shader_parameter)).
+
 ## Troubleshooting
 
 ### Shader Not Loading

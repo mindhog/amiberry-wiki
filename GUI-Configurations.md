@@ -8,6 +8,11 @@ Manages Amiberry configuration files (`.uae`). A configuration stores all emulat
 
 A scrollable list of all `.uae` files found in the configured configurations directory. Each entry shows the filename and, if present, its description in parentheses. Click an entry to select it; double-click to load it immediately and close the GUI.
 
+### Category Grouping
+* Configurations can be organized into collapsible category groups via the left-hand navigation panel. Categories are defined by subdirectories inside the configurations directory — each folder becomes a collapsible section header.
+* To create a category, place `.uae` files in a subdirectory (e.g., `config_path/Action/`, `config_path/Racing/`). The GUI displays these as expandable/collapsible groups in the left nav.
+* Configurations placed directly in the root of the configurations directory appear under an "Uncategorized" group or at the top level depending on theme settings.
+
 ## Search
 
 ### Search

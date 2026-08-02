@@ -11,6 +11,7 @@
 - [How to Enable Integer Scaling](https://github.com/BlitterStudio/amiberry/wiki/Howto-Enable-Integer-Scaling)
 
 ### Loading Amiga Programs
+- [RP9 Packages](https://github.com/BlitterStudio/amiberry/wiki/RP9-Packages)
 - [WHDLoad Auto-booting](https://github.com/BlitterStudio/amiberry/wiki/WHDLoad-Auto-booting)
 - [WHDLoad Workflow](https://github.com/BlitterStudio/amiberry/wiki/WHDLoad-Workflow)
 - [WHDLoad Booter FAQ](https://github.com/BlitterStudio/amiberry/wiki/WHDLoad-Booter-FAQ)
@@ -30,6 +31,7 @@
   - [RAM](https://github.com/BlitterStudio/amiberry/wiki/GUI-RAM)
   - [Expansions](https://github.com/BlitterStudio/amiberry/wiki/GUI-Expansions)
   - [RTG Board](https://github.com/BlitterStudio/amiberry/wiki/GUI-RTG)
+  - [ZZ9000 RTG Card](https://github.com/BlitterStudio/amiberry/wiki/ZZ9000-RTG-Card)
   - [Hardware Info](https://github.com/BlitterStudio/amiberry/wiki/GUI-HardwareInfo)
 - **Media & Storage**
   - [Floppy Drives](https://github.com/BlitterStudio/amiberry/wiki/GUI-Floppy)
@@ -68,6 +70,8 @@
 - [Command Line Reference](https://github.com/BlitterStudio/amiberry/wiki/Command-line-reference)
 - [D-Bus Support](https://github.com/BlitterStudio/amiberry/wiki/DBUS-support)
 - [Using GPIO pins for LEDs](https://github.com/BlitterStudio/amiberry/wiki/Using-GPIO-pins-for-LEDs)
+- [IPC Socket Support](https://github.com/BlitterStudio/amiberry/wiki/IPC-Socket-support)
+- [GUI Themes](https://github.com/BlitterStudio/amiberry/wiki/GUI-Themes)
 - [Version History](https://github.com/BlitterStudio/amiberry/wiki/Version-history)
 
 ### Development

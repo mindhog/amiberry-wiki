@@ -8,12 +8,12 @@ This panel configures the Kickstart ROM files used by the emulated Amiga, includ
 
 ### Main ROM File
 * The Kickstart ROM image loaded at startup. This is required for the Amiga to boot.
-* Select from the dropdown (populated from your configured ROMs directory) or click `...` to browse for a file.
+* **Checkbox list** — available ROMs are shown as a scrollable list of checkboxes (one per detected ROM). Check the box next to the ROM you want to use, or click `...` to browse for a file manually.
 * Supported formats: `.rom`, `.bin`, `.a500`, `.a600`, `.a1200`, `.a3000`, `.a4000`, `.cdtv`, `.cd32`
 
 ### Extended ROM File
 * An optional secondary ROM used by CD32 and CDTV machines (e.g., the CD32 extended ROM containing the CD filesystem).
-* Select from the dropdown or click `...` to browse.
+* **Checkbox list** — same checkbox-based selection as Main ROM, or click `...` to browse.
 
 ### MapROM emulation
 * Maps the Kickstart ROM into fast RAM at address `0x0F000000` for faster access.

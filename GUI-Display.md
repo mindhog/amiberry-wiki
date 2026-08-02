@@ -35,6 +35,8 @@ This panel configures how the emulated Amiga screen is rendered on your host dis
 
 **Note on Standard VSync pacing**: When the host monitor refresh rate matches the Amiga target (`vblank_hz`) within ~1 Hz — for example a 50 Hz monitor + PAL game, or a 60 Hz monitor + NTSC game — Amiberry paces the emulator directly off the GPU's vblank (hardware pacing) for smooth scrolling. When the rates don't match (e.g. 60 Hz monitor + 50 Hz PAL game), Amiberry falls back to software timing so audio and emulation stay in sync. The decision is automatic, re-checked when display modes or windows change, and Adaptive/VRR always uses software timing.
 
+**KMSDRM / DRM-KMS mode**: On Linux with direct display server access (no X11/Wayland), Amiberry can use KMSDRM to drive the display directly. This mode supports hardware VSync pacing at native refresh rates and is useful for embedded/headless setups. Improved stability and mode-switching reliability were added in recent builds.
+
 ### RTG
 * Controls the display mode for RTG (Picasso96 graphics card) output. Only available when an RTG board is configured
 * **Windowed**, **Fullscreen**, **Full-window**: Same options as Native above
@@ -105,6 +107,9 @@ This panel configures how the emulated Amiga screen is rendered on your host dis
 * Automatically center the display vertically on screen. Only available when Overscan is set to Overscan or lower
 
 ## Aspect ratio
+
+### Correct aspect ratio
+* Applies 4:3 letterboxing so native Amiga output maintains its original pixel aspect ratio regardless of window or display dimensions. When disabled, the image stretches to fill the viewport (which may distort pixels on non-4\:3 displays).
 
 ### Auto integer scaling
 * Automatically select an integer scaling factor based on resolution, line mode, and doublescan settings to maintain the correct pixel aspect ratio

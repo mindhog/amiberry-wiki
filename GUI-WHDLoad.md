@@ -64,3 +64,7 @@ Settings that apply to all WHDLoad games.
 
 ### Quit on Exit
 * Returns to the emulator GUI when the game exits via WHDLoad's quit mechanism
+
+## Shader parameters in WHDLoad panel
+
+When a WHDLoad archive is loaded and the active shader exposes adjustable parameters, a **Shader Parameters** button appears in this panel. This gives you direct access to tweak CRT shader settings (curvature, scanline intensity, etc.) without leaving the WHDLoad workflow — useful for per-game visual tuning before launching.

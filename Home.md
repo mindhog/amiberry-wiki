@@ -20,12 +20,17 @@
 
 -   **High Performance JIT**: Custom Just-In-Time compiler for extreme speed on ARM64 (macOS, Linux, Android) and x86.
 -   **WHDLoad BOOTER**: Native support for launching WHDLoad titles directly, handling all configuration automatically.
--   **RetroArch / Libretro Integration**: Controller mapping, hotkeys, WHDLoad loading, and archive image support for compatible frontends.
+-   **RP9 Package Support**: Load self-contained `.rp9` packages that bundle game content with an XML manifest — Amiberry auto-configures hardware, ROMs, memory, and peripherals on load. See [RP9 Packages](RP9-Packages).
+-   **ZZ9000 RTG Emulation**: Full RTG emulation of the MNT ZZ9000 expansion card (Zorro II with 4 MB VRAM, Zorro III with 128 MB VRAM + PIP/off-screen surfaces). See [ZZ9000 RTG Card](ZZ9000-RTG-Card).
+-   **RetroArch / Libretro Integration**: Controller mapping, hotkeys, WHDLoad loading, RP9 packages, and archive image support for compatible frontends.
 -   **Host Tools Integration**: Launch host applications directly from the emulation.
--   **Dynamic File Handling**: Drag-and-drop support for floppies, hardfiles, archive images, and config files.
+-   **Dynamic File Handling**: Drag-and-drop support for floppies, hardfiles, archive images, config files, and RP9 packages.
 -   **PowerPC Accelerator Support**: CyberStorm PPC and Blizzard PPC emulation, with optional QEMU-UAE plugin support on desktop platforms.
+-   **Print-to-file Printer**: Capture parallel port output from Amiga applications to a host text file — useful for debugging and logging without physical hardware.
+-   **Shader Parameter Persistence**: Adjusted CRT shader parameters are saved per-shader, per-display-type (native vs RTG) and persist across sessions automatically.
 -   **Custom Bezel Overlays**: Use your own bezel PNG images (e.g., CRT monitor frames) with any shader. The emulator output is automatically fitted to the bezel's transparent screen area.
--   **Native GUI**: A responsive, feature-rich interface designed for both mouse and controller navigation.
+-   **Native GUI**: A responsive, feature-rich interface designed for both mouse and controller navigation, with category-grouped configurations and checkbox-based ROM selection.
+-   **KMSDRM / DRM-KMS Mode**: Direct display server access on Linux (no X11/Wayland) with improved stability and hardware VSync pacing — ideal for embedded/headless setups.
 -   **Auto-Update**: Built-in update checker that detects new releases and downloads them directly — with SHA256 verification.
 
 ## 🚀 Getting Amiberry

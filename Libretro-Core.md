@@ -10,6 +10,8 @@ The core advertises these loadable extensions to the frontend:
 
 Recent builds support direct 7z disk loading through the libretro path as well as the standalone file browsers.
 
+**RP9 packages (`.rp9`)** can be loaded directly — the core parses the embedded manifest and applies hardware configuration automatically, just like the standalone GUI build. Use your frontend's content browser to select an `.rp9` file.
+
 ## WHDLoad
 
 WHDLoad `.lha` content can be loaded directly by the core. The core uses the frontend save directory for writable data, and prepares the WHDLoad save folders there.
@@ -27,3 +29,15 @@ If your licensed ROM set uses Cloanto encryption, place `rom.key` alongside the 
 The core maps the frontend save directory to `AMIBERRY_HOME_DIR` so writable Amiberry files stay under the frontend-managed save area. If the frontend does not provide a save directory, the core falls back to the system directory when possible.
 
 Standalone path overrides from `amiberry.conf` are ignored in libretro builds, because host paths must stay derived from the frontend-provided directories.
+
+## Core options
+
+### Statusline
+The core supports RetroArch's statusline overlay — a text-based HUD that displays emulation state information (frame rate, CPU usage, etc.) overlaid on the emulated screen. Enable via your frontend's core options menu.
+
+### Crop overscan
+Controls whether the emulator crops the overscan border area of the native Amiga display output. Available as a libretro core option:
+* **disabled** — show full display including overscan borders (default)
+* **enabled** — crop overscan to show only the active content area
+
+This is independent of the GUI's "Auto Crop" setting and applies specifically when running under RetroArch or compatible frontends.

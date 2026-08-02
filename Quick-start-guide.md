@@ -77,7 +77,8 @@ Official portable ZIP releases include the `amiberry.portable` marker, so settin
 3.  **Quickstart**: Go to the **Quickstart** panel.
     *   Select a Model (e.g., A1200 or A500).
     *   On slower systems, set **Compatibility** to **Good compatibility (approximate)** if the default cycle-exact setting cannot keep full speed.
-    *   Insert a disk image (`.adf`, `.zip`, `.7z`, etc.), WHDLoad archive (`.lha` recommended), or CD image.
+    *   Insert media: disk image (`.adf`, `.zip`, `.7z`), WHDLoad archive (`.lha` recommended), CD image, or an RP9 package (`.rp9`).
+    *   **RP9 packages** — if you load a `.rp9` file, Amiberry reads the embedded manifest and automatically configures hardware model, ROMs, memory, expansion boards, and peripherals. No manual setup required. See [RP9 Packages](RP9-Packages) for details.
     *   Click **Start**.
 
 For more details on directories, see [[Amiberry directories]].

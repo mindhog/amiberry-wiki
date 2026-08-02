@@ -33,7 +33,7 @@ The left column is a scrollable list of checkboxes.
 * Shares the clipboard between the emulated Amiga and the host operating system
 
 ### Allow native code
-* Permits execution of native host code via the JIT compiler; requires JIT to be enabled
+* Permits execution of native host code via the JIT compiler; requires JIT to be enabled. Several host integration features (clipboard sharing, on-screen display overlays, and some IPC functionality) are gated behind this option — if disabled, those features will not function even if individually enabled.
 
 ### Native on-screen display
 * Shows the status line with LED indicators (power, drives, etc.) when running in native chipset display modes
@@ -61,6 +61,11 @@ The left column is a scrollable list of checkboxes.
 
 ### Master harddrive write protection
 * Enables write protection on all hard drive images, preventing any writes regardless of individual drive settings
+
+## Printer
+
+### Print-to-file printer
+* Routes any data written by the emulated Amiga to its parallel printer port into a text file on the host system. Enable this option and specify an output path (or use the default) to capture print output from Amiga applications — useful for debugging, logging, or capturing text without physical hardware. The file path is configured via the `-p` command-line flag or the `printer_type` config option.
 
 ### Hide all UAE autoconfig boards
 * Hides all UAE expansion boards from the Amiga's autoconfig system

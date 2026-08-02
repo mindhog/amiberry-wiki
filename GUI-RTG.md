@@ -10,6 +10,8 @@ This panel configures the RTG (Retargetable Graphics) card emulation, which prov
 * Selects the RTG graphics card to emulate.
 * Select `-` to disable RTG.
 * Available boards include UAE software RTG (Zorro II and Zorro III) and emulated hardware cards.
+* **ZZ9000 [Zorro II]** — Emulates the ZZ9000 RTG with 4 MB VRAM, basic RTG features (modes, pixel formats, panning, palettes, accelerated drawing/blits, hardware sprites, screen split). Equivalent to `gfxcard_type=ZZ9000_Z2`, `gfxcard_size=4`. See [ZZ9000 RTG Card](ZZ9000-RTG-Card) for full details.
+* **ZZ9000 [Zorro III]** — Full ZZ9000 RTG emulation with 128 MB VRAM, plus off-screen surface allocator, `WriteYUVRect`, and Picasso96 video-window/PIP support. Equivalent to `gfxcard_type=ZZ9000_Z3`, `gfxcard_size=128`.
 
 ### Monitor
 * Assigns this RTG board to a logical Amiga monitor (Monitor 1 through Monitor 4).
@@ -64,6 +66,11 @@ These options are only available for UAE software RTG boards (not hardware board
 
 ### Integer scaling
 * Scales the display by whole number multiples only (2x, 3x, etc.) for sharp, pixel-perfect output.
+* When combined with **Full-window** mode (borderless desktop fullscreen), integer scaling works without requiring an exact monitor mode switch — the window fills the desktop and scales to the largest whole-number multiple that fits.
+
+### rtg_autoscale
+* Automatically adjusts RTG resolution when the selected mode exceeds rendering performance thresholds on the host device.
+* Works together with `slow_host_warning` — if autoscaling is enabled, Amiberry will silently drop to a lower RTG resolution instead of showing a warning dialog.
 
 ### Zero Copy (Buffer sharing)
 * Shares display buffers directly between the emulation and the renderer for improved performance.

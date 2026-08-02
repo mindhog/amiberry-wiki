@@ -124,3 +124,13 @@ Configures devices for the Amiga's parallel port joystick adapter, which provide
 * **Disabled**: Tablet mode off
 * **MouseHack**: Absolute mouse positioning using the MouseHack method
 * **Real Tablet**: Full pressure-sensitive pen and tablet input via SDL3
+
+## On-screen keyboard (OSK) settings
+
+### OSK Numpad
+* Enables a numeric keypad section on the on-screen keyboard. Useful for Amiga applications that require numpad input (e.g., financial software, calculators). Saved as `osk_numpad` in the configuration file.
+* **Values**: `yes`, `no`
+
+## Controller hotplug
+
+Controllers connected or disconnected while emulation is running are now automatically detected and reconnected without requiring a restart. Amiberry monitors device changes via SDL's hotplug events and updates port assignments dynamically. If a previously assigned controller disconnects, the port falls back to `<none>` until it reconnects or you assign a different device.

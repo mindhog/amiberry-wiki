@@ -225,6 +225,13 @@ Shader to use for RTG (Picasso96) modes. Accepts the same values as `shader`.
 Force mobile-optimized shaders.
 * **Values**: `yes`, `no`
 
+### `shader_parameter`
+Persist shader parameter values across sessions. Each line stores one parameter for a specific shader and display type (native or RTG). Amiberry writes these entries automatically when you adjust parameters in the Filter panel — no manual editing required. Multiple entries are supported, one per parameter:
+* **Format**: `shader_parameter=<rtg>|<shader_name>|<param_name>|<value>`
+* `<rtg>`: `1` for RTG modes, `0` for native chipset modes
+* **Example**: `shader_parameter=0|crt-pi.glsl|curvature|0.35`
+* **Example**: `shader_parameter=1|none|scanline_intensity|0.5`
+
 ## Bezels
 
 ### `use_custom_bezel`

@@ -56,7 +56,8 @@ This panel controls display scaling, cropping, CRT shaders, and bezel overlays a
 * Rescans the Shaders and Bezels directories to pick up any newly added files
 
 ### Shader Parameters...
-* Opens a popup window to adjust the parameters of the currently active shader. Only visible when the active shader exposes adjustable parameters. Each parameter has a slider and shows its current value. A "Reset to Defaults" button restores all parameters to their default values
+* Opens a popup window to adjust the parameters of the currently active shader. Only visible when the active shader exposes adjustable parameters. Each parameter has a slider and shows its current value. A "Reset to Defaults" button restores all parameters to their default values.
+* **Parameter persistence** — adjusted values are saved per-shader, per-display-type (native chipset vs RTG) and persist across sessions. Changing shaders or switching between native/RTG modes preserves each shader's last-used parameter set independently. Saved as `shader_parameter` entries in `amiberry.conf`.
 
 ### Save Settings
 * Saves the current filter and shader settings to the Amiberry configuration file
