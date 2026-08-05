@@ -65,20 +65,47 @@ This panel configures how the emulated Amiga screen is rendered on your host dis
 * Blank the screen briefly when the display mode changes to prevent visual artifacts during mode switches
 
 ### Resolution
-* Sets the horizontal rendering resolution. Disabled when Resolution autoswitch is active
-* **LowRes**: 320 pixels wide
-* **HighRes (normal)**: 640 pixels wide
-* **SuperHighRes**: 1280 pixels wide
+
+* Sets the internal rendering pipeline's pixel mapping relative to the
+  Amiga's video output. This controls how the emulator's renderer processes
+  pixels at each Amiga resolution — it does **not** change the host display
+  resolution or the Amiga's screen mode. Disabled when Resolution
+  autoswitch is active.
+* **LowRes**: Every rendered pixel equals 1 Amiga lores pixel. If the
+  Amiga displays hires content, it gets half-resolution rendering.
+  Primarily a legacy performance optimization from very early UAE versions.
+* **HighRes (normal)**: Lores pixels are rendered as 2 hires pixels
+  internally; hires pixels map 1:1. Provides full-quality output for both
+  lores and hires Amiga screens. **Recommended for all modern systems.**
+* **SuperHighRes**: Rarely needed. Most useful for doubled-scanned AGA
+  modes where total horizontal pixels ≈ hires anyway. Not recommended
+  as a default.
 
 ### Overscan
 * Controls how much of the display border area is shown
 * **TV Narrow** through **Ultra CSync**: Progressively wider visible areas, from a narrow TV crop up to extreme overscan including composite sync borders
 
 ### Resolution autoswitch
-* Automatically switch resolution based on the Amiga display mode in use
-* **Disabled**: Fixed resolution, no automatic switching
-* **Always On**: Always follow the Amiga's current display mode
-* **10% / 33% / 66%**: Switch only when the percentage of lines using a different resolution exceeds the threshold
+
+* Automatically matches the internal render resolution to the Amiga's
+  current screen mode each frame.
+* **Disabled**: Uses the fixed resolution from the dropdown above.
+* **Always On**: Immediately follows whichever resolution appears in
+  the frame.
+* **10% / 33% / 66%**: Only switches when the dominant resolution
+  covers at least that percentage of the frame. Lower thresholds
+  switch more readily.
+
+**Caveats:**
+* Mode switches take one frame to take effect, which appears as a
+  brief visual glitch on resolution changes.
+* Screenshots are captured at whichever resolution was active at that
+  moment, so autoswitch may produce inconsistently-sized screenshots.
+* AGA chipset modes can emit "hires" pixels even when the overall
+  screen is lores, which may trigger unexpected resolution switching.
+* Some shaders and post-processing effects depend on a fixed
+  resolution and may behave differently when autoswitch changes it
+  mid-session.
 
 ### Refresh
 * Frame skip rate: 1 = every frame (no skip), 2 = every other frame, and so on. Disabled in cycle-exact CPU mode
