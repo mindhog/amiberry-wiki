@@ -3,7 +3,7 @@
 Amiberry requires original Amiga Kickstart ROM images to function correctly. While a built-in AROS ROM is provided as a fallback, it has low compatibility.
 
 ## Usage
-Copy your Kickstart ROM files into the defined **Kickstarts** path (default: `kickstarts/`). Amiberry scans this directory recursively.
+Copy your Kickstart ROM files into the defined **ROMs** path (default: `roms/`). Amiberry scans this directory recursively.
 
 > [!IMPORTANT]
 > **WHDLoad Auto-Booter Requirements**
